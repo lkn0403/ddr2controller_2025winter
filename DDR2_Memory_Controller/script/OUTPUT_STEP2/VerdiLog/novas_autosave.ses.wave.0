@@ -1,0 +1,86 @@
+Magic 271485
+Revision Verdi_V-2023.12-SP2-1
+
+; Window Layout <x> <y> <width> <height> <signalwidth> <valuewidth>
+viewPort 0 25 1701 639 285 65
+
+; File list:
+; openDirFile [-d delimiter] [-s time_offset] [-rf auto_bus_rule_file] path_name file_name
+openDirFile -d / "" "/home/urp03/lkn/DDR2_Memory_Controller/script/OUTPUT_STEP2/inter.fsdb"
+
+; file time scale:
+; fileTimeScale ### s|ms|us|ns|ps
+
+; signal spacing:
+signalSpacing 5
+
+; windowTimeUnit is used for zoom, cursor & marker
+; waveform viewport range
+zoom 0.000000 878.768021
+cursor 0.000000
+marker 0.000000
+
+; user define markers
+; userMarker time_pos marker_name color linestyle
+; visible top row signal index
+top 1
+; marker line index
+markerPos 33
+
+; event list
+; addEvent event_name event_expression
+; curEvent event_name
+
+
+
+COMPLEX_EVENT_BEGIN
+
+
+COMPLEX_EVENT_END
+
+
+
+; toolbar current search type
+; curSTATUS search_type
+curSTATUS ByChange
+
+
+addGroup "u_sched"
+activeDirFile "" "/home/urp03/lkn/DDR2_Memory_Controller/script/OUTPUT_STEP2/inter.fsdb"
+addSignal -h 15 /SAL_TB_TOP/u_dram_ctrl/u_sched/clk
+addSignal -h 15 /SAL_TB_TOP/u_dram_ctrl/u_sched/rst_n
+addSignal -h 15 -UNSIGNED -HEX /SAL_TB_TOP/u_dram_ctrl/u_sched/timing_if/t_rc_m1[4:0]
+addSignal -h 15 -UNSIGNED -HEX /SAL_TB_TOP/u_dram_ctrl/u_sched/timing_if/t_rcd_m1[2:0]
+addSignal -h 15 -UNSIGNED -HEX /SAL_TB_TOP/u_dram_ctrl/u_sched/timing_if/t_rp_m1[2:0]
+addSignal -h 15 -UNSIGNED -HEX /SAL_TB_TOP/u_dram_ctrl/u_sched/timing_if/t_ras_m1[4:0]
+addSignal -h 15 -UNSIGNED -HEX /SAL_TB_TOP/u_dram_ctrl/u_sched/timing_if/t_rfc_m1[7:0]
+addSignal -h 15 -UNSIGNED -HEX /SAL_TB_TOP/u_dram_ctrl/u_sched/timing_if/t_rtp_m1[2:0]
+addSignal -h 15 -UNSIGNED -HEX /SAL_TB_TOP/u_dram_ctrl/u_sched/timing_if/t_wtp_m1[3:0]
+addSignal -h 15 -UNSIGNED -HEX /SAL_TB_TOP/u_dram_ctrl/u_sched/timing_if/row_open_cnt[5:0]
+addSignal -h 15 -UNSIGNED -HEX /SAL_TB_TOP/u_dram_ctrl/u_sched/timing_if/t_rcd_m2[2:0]
+addSignal -h 15 -UNSIGNED -HEX /SAL_TB_TOP/u_dram_ctrl/u_sched/timing_if/t_rp_m2[2:0]
+addSignal -h 15 -UNSIGNED -HEX /SAL_TB_TOP/u_dram_ctrl/u_sched/timing_if/t_rfc_m2[7:0]
+addSignal -h 15 -UNSIGNED -HEX /SAL_TB_TOP/u_dram_ctrl/u_sched/timing_if/t_rrd_m1[3:0]
+addSignal -h 15 -UNSIGNED -HEX /SAL_TB_TOP/u_dram_ctrl/u_sched/timing_if/t_ccd_m1[1:0]
+addSignal -h 15 -UNSIGNED -HEX /SAL_TB_TOP/u_dram_ctrl/u_sched/timing_if/t_wtr_m1[7:0]
+addSignal -h 15 -UNSIGNED -HEX /SAL_TB_TOP/u_dram_ctrl/u_sched/timing_if/t_rtw_m1[7:0]
+addSignal -h 15 -UNSIGNED -HEX /SAL_TB_TOP/u_dram_ctrl/u_sched/timing_if/dfi_wren_lat[3:0]
+addSignal -h 15 -UNSIGNED -HEX /SAL_TB_TOP/u_dram_ctrl/u_sched/timing_if/dfi_rden_lat[3:0]
+addSignal -h 15 -UNSIGNED -HEX /SAL_TB_TOP/u_dram_ctrl/u_sched/timing_if/burst_cycle_m2[1:0]
+addSignal -h 15 /SAL_TB_TOP/u_dram_ctrl/u_sched/bk_if/reqs[3:0]
+addSignal -h 15 /SAL_TB_TOP/u_dram_ctrl/u_sched/bk_if/gnts[3:0]
+addSignal -h 15 -UNSIGNED -HEX /SAL_TB_TOP/u_dram_ctrl/u_sched/sched_if/ba[1:0]
+addSignal -h 15 -UNSIGNED -HEX /SAL_TB_TOP/u_dram_ctrl/u_sched/sched_if/ra[13:0]
+addSignal -h 15 -UNSIGNED -HEX /SAL_TB_TOP/u_dram_ctrl/u_sched/sched_if/ca[9:0]
+addSignal -h 15 -UNSIGNED -HEX /SAL_TB_TOP/u_dram_ctrl/u_sched/sched_if/id[3:0]
+addSignal -h 15 -UNSIGNED -HEX /SAL_TB_TOP/u_dram_ctrl/u_sched/sched_if/len[3:0]
+addSignal -h 15 /SAL_TB_TOP/u_dram_ctrl/u_sched/sched_if/act_gnt
+addSignal -h 15 /SAL_TB_TOP/u_dram_ctrl/u_sched/sched_if/rd_gnt
+addSignal -h 15 /SAL_TB_TOP/u_dram_ctrl/u_sched/sched_if/wr_gnt
+addSignal -h 15 /SAL_TB_TOP/u_dram_ctrl/u_sched/sched_if/pre_gnt
+addSignal -h 15 /SAL_TB_TOP/u_dram_ctrl/u_sched/sched_if/ref_gnt
+addGroup "BK[0]"
+
+; getSignalForm Scope Hierarchy Status
+; active file of getSignalForm
+

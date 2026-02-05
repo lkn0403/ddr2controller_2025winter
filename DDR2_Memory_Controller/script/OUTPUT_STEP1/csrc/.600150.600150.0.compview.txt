@@ -1,0 +1,9 @@
+{"vcs1":{"timestamp_begin":1769188895.741417231, "rt":0.74, "ut":0.62, "st":0.12}}
+{"vcselab":{"timestamp_begin":1769188896.561690497, "rt":0.28, "ut":0.16, "st":0.06}}
+{"link":{"timestamp_begin":1769188896.899723610, "rt":0.16, "ut":0.11, "st":0.05}}
+{"SNPS_VCS_INTERNAL_ROOT_START_TIME": 1769188895.382517615}
+{"VCS_COMP_START_TIME": 1769188895.382517615}
+{"VCS_COMP_END_TIME": 1769188897.184706360}
+{"VCS_USER_OPTIONS": "-full64 -sverilog -debug_access+all -kdb +lint=PCWM -LDFLAGS -Wl,--no-as-needed +incdir+/home/urp03/lkn/DDR2_Memory_Controller/script/../STEP1/RTL+/home/urp03/lkn/DDR2_Memory_Controller/script/../STEP1/SIM/DDRPHY+/home/urp03/lkn/DDR2_Memory_Controller/script/../STEP1/SIM/DRAM+/home/urp03/lkn/DDR2_Memory_Controller/script/../STEP1/SIM/TB -f /home/urp03/lkn/DDR2_Memory_Controller/script/../script/filelist_step1.f"}
+{"vcs1": {"peak_mem": 453076}}
+{"vcselab": {"peak_mem": 166976}}

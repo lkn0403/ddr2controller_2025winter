@@ -1,0 +1,28 @@
+Invoking simulator...
+Verdi>simv -sml=verdi +fsdb+gate=off -ucli2Proc -ucli
+*Verdi* Loading libsscore_vcs202312.so
+FSDB Dumper for VCS, Release Verdi_V-2023.12-SP2-1, Linux x86_64/64bit, 07/15/2024
+(C) 1996 - 2024 by Synopsys, Inc.
+*Verdi* : Create FSDB file '/home/urp03/lkn/DDR2_Memory_Controller/script/OUTPUT_STEP2/inter.fsdb'
+*Verdi* : Flush all FSDB Files at 0 ps.
+*Verdi* : Enable RPC Server(3292308)
+Info: [VCS_SAVE_RESTORE_INFO] ASLR (Address Space Layout Randomization) is detected on the machine. To enable $save functionality, ASLR will be switched off and simv re-executed.
+Please use '-no_save' simv switch to avoid re-execution or '-suppress=ASLR_DETECTED_INFO' to suppress this message.
+Chronologic VCS simulator copyright 1991-2023
+Contains Synopsys proprietary information.
+Compiler version V-2023.12-SP2_Full64; Runtime version V-2023.12-SP2_Full64;  Jan 26 09:06 2026
+Verdi>fsdbDumpvars 0 "SAL_TB_TOP.u_dram_ctrl.u_sched"  +all +trace_process;fsdbDumpvars 0 "\[geneScope\] SAL_TB_TOP.u_dram_ctrl.BK\[0\]"  +all +trace_process;fsdbDumpflush 
+
+*Verdi* : Begin traversing the scope (SAL_TB_TOP.u_dram_ctrl.u_sched), layer (0).
+*Verdi* : Enable +trace_process and +all dumping.
+*Verdi* : End of traversing.
+*Verdi* : Begin traversing the scope (SAL_TB_TOP.u_dram_ctrl.BK[0]), layer (0).
+*Verdi* : Enable +trace_process and +all dumping.
+*Verdi* : End of traversing.
+*Verdi* : Flush all FSDB Files at 0 ps.
+
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 0 ps
+CPU Time:      0.260 seconds;       Data structure size:   1.1Mb
+Mon Jan 26 10:14:44 2026
+debExit

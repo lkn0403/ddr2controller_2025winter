@@ -1,0 +1,1223 @@
+Cleaning up the old directory
+Creating a new directory
+Compiling
+
+Warning-[LNX_OS_VERUN] Unsupported Linux version
+  Linux version 'PRETTY_NAME=Ubuntu' is not supported on '22.04.5' officially,
+  assuming linux compatibility by default. Set VCS_ARCH_OVERRIDE to linux or 
+  suse32 to override.
+  Please refer to release notes for information on supported platforms.
+  The error message report included the following additional information: LTS 
+  NAME=Ubuntu VERSION_ID=22.04 VERSION=22.04.5 LTS Jammy Jellyfish 
+  VERSION_CODENAME=jammy ID=ubuntu ID_LIKE=debian 
+  HOME_URL=https://www.ubuntu.com/ SUPPORT_URL=https://help.ubuntu.com/ 
+  BUG_REPORT_URL=https://bugs.launchpad.net/ubuntu/ 
+  PRIVACY_POLICY_URL=https://www.ubuntu.com/legal/terms-and-policies/privacy-policy
+  UBUNTU_CODENAME=jammy x86_64 
+
+                         Chronologic VCS (TM)
+       Version V-2023.12-SP2_Full64 -- Sun Jan 18 09:19:15 2026
+
+                    Copyright (c) 1991 - 2024 Synopsys, Inc.
+   This software and the associated documentation are proprietary to Synopsys,
+ Inc. This software may only be used in accordance with the terms and conditions
+ of a written license agreement with Synopsys, Inc. All other use, reproduction,
+   or distribution of this software is strictly prohibited.  Licensed Products
+     communicate with Synopsys servers for the purpose of providing software
+    updates, detecting software piracy and verifying that customers are using
+    Licensed Products in conformity with the applicable License Key for such
+  Licensed Products. Synopsys will use information gathered in connection with
+    this process to deliver software updates and pursue software pirates and
+                                   infringers.
+
+ Inclusivity & Diversity - Visit SolvNetPlus to read the "Synopsys Statement on
+            Inclusivity and Diversity" (Refer to article 000036315 at
+                        https://solvnetplus.synopsys.com)
+
+Parsing design file '/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/AMBA_INTF.sv'
+Parsing included file '/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/TIME_SCALE.svh'.
+Back to file '/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/AMBA_INTF.sv'.
+Parsing included file '/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/SAL_DDR_PARAMS.svh'.
+Parsing included file '/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/ddr2_model_parameters.vh'.
+Back to file '/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/SAL_DDR_PARAMS.svh'.
+Back to file '/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/AMBA_INTF.sv'.
+Parsing design file '/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/ddr2_model_parameters.vh'
+Parsing design file '/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/DDR_INTF.sv'
+Parsing included file '/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/TIME_SCALE.svh'.
+Back to file '/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/DDR_INTF.sv'.
+Parsing included file '/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/SAL_DDR_PARAMS.svh'.
+Back to file '/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/DDR_INTF.sv'.
+Parsing design file '/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/DFI_INTF.sv'
+Parsing included file '/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/TIME_SCALE.svh'.
+Back to file '/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/DFI_INTF.sv'.
+Parsing included file '/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/SAL_DDR_PARAMS.svh'.
+Back to file '/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/DFI_INTF.sv'.
+Parsing design file '/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/MC_INTF.sv'
+Parsing included file '/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/TIME_SCALE.svh'.
+Back to file '/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/MC_INTF.sv'.
+Parsing included file '/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/SAL_DDR_PARAMS.svh'.
+Back to file '/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/MC_INTF.sv'.
+Parsing design file '/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/SAL_ADDR_DECODER.sv'
+Parsing included file '/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/TIME_SCALE.svh'.
+Back to file '/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/SAL_ADDR_DECODER.sv'.
+Parsing included file '/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/SAL_DDR_PARAMS.svh'.
+Back to file '/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/SAL_ADDR_DECODER.sv'.
+Parsing design file '/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/SAL_BK_CTRL.sv'
+Parsing included file '/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/TIME_SCALE.svh'.
+Back to file '/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/SAL_BK_CTRL.sv'.
+Parsing included file '/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/SAL_DDR_PARAMS.svh'.
+Back to file '/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/SAL_BK_CTRL.sv'.
+Parsing design file '/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/SAL_CFG.sv'
+Parsing included file '/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/TIME_SCALE.svh'.
+Back to file '/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/SAL_CFG.sv'.
+Parsing included file '/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/SAL_DDR_PARAMS.svh'.
+Back to file '/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/SAL_CFG.sv'.
+Parsing design file '/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/SAL_CTRL_ENCODER.sv'
+Parsing included file '/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/TIME_SCALE.svh'.
+Back to file '/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/SAL_CTRL_ENCODER.sv'.
+Parsing included file '/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/SAL_DDR_PARAMS.svh'.
+Back to file '/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/SAL_CTRL_ENCODER.sv'.
+Parsing design file '/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/SAL_DDR_CTRL.sv'
+Parsing included file '/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/TIME_SCALE.svh'.
+Back to file '/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/SAL_DDR_CTRL.sv'.
+Parsing included file '/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/SAL_DDR_PARAMS.svh'.
+Back to file '/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/SAL_DDR_CTRL.sv'.
+Parsing design file '/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/SAL_DDR_PARAMS.svh'
+Parsing design file '/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/SAL_FIFO.sv'
+Parsing design file '/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/SAL_RD_CTRL.sv'
+Parsing included file '/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/TIME_SCALE.svh'.
+Back to file '/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/SAL_RD_CTRL.sv'.
+Parsing included file '/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/SAL_DDR_PARAMS.svh'.
+Back to file '/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/SAL_RD_CTRL.sv'.
+Parsing design file '/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/SAL_SCHED.sv'
+Parsing included file '/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/TIME_SCALE.svh'.
+Back to file '/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/SAL_SCHED.sv'.
+Parsing included file '/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/SAL_DDR_PARAMS.svh'.
+Back to file '/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/SAL_SCHED.sv'.
+Parsing design file '/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/SAL_TIMING_CNTR.sv'
+Parsing design file '/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/SAL_WR_CTRL.sv'
+Parsing included file '/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/TIME_SCALE.svh'.
+Back to file '/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/SAL_WR_CTRL.sv'.
+Parsing included file '/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/SAL_DDR_PARAMS.svh'.
+Back to file '/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/SAL_WR_CTRL.sv'.
+Parsing design file '/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/sead32nm_simple.v'
+Parsing design file '/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/TIME_SCALE.svh'
+Parsing design file '/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/SIM/DDRPHY/DDRPHY.sv'
+Parsing included file '/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/TIME_SCALE.svh'.
+Back to file '/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/SIM/DDRPHY/DDRPHY.sv'.
+Parsing included file '/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/SAL_DDR_PARAMS.svh'.
+Back to file '/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/SIM/DDRPHY/DDRPHY.sv'.
+Parsing design file '/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/SIM/DRAM/ddr2_dimm.sv'
+Parsing included file '/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/TIME_SCALE.svh'.
+Back to file '/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/SIM/DRAM/ddr2_dimm.sv'.
+Parsing included file '/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/SAL_DDR_PARAMS.svh'.
+Back to file '/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/SIM/DRAM/ddr2_dimm.sv'.
+Parsing design file '/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/SIM/DRAM/ddr2_model.v'
+Parsing included file '/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/ddr2_model_parameters.vh'.
+Back to file '/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/SIM/DRAM/ddr2_model.v'.
+Parsing design file '/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/SIM/TB/SAL_TB_TOP.sv'
+Parsing included file '/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/TIME_SCALE.svh'.
+Back to file '/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/SIM/TB/SAL_TB_TOP.sv'.
+Parsing included file '/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/SAL_DDR_PARAMS.svh'.
+Back to file '/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/SIM/TB/SAL_TB_TOP.sv'.
+Top Level Modules:
+       INV
+       AND2
+       AND3
+       NAND2
+       NAND3
+       OR2
+       OR3
+       NOR2
+       NOR3
+       XOR2
+       XOR3
+       XNOR2
+       XNOR3
+       MUX21
+       DFF
+       SAL_TB_TOP
+TimeScale is 1 ps / 1 ps
+
+Warning-[ICPSD_W] Illegal combination of drivers
+/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/AMBA_INTF.sv, 15
+  Illegal combination of structural and procedural drivers.
+  Variable "avalid" is driven by an invalid combination of structural and 
+  procedural drivers. Variables driven by a structural driver cannot have any 
+  other drivers.
+  This variable is declared at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/AMBA_INTF.sv", 15: 
+  logic avalid;
+  The first driver is at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/SAL_WR_CTRL.sv", 116: 
+  assign axi_aw2_if.avalid = ((~aw_fifo_empty) & (w_trans_cnt != 5'b0));
+  The second driver is at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/AMBA_INTF.sv", 39: 
+  output avalid = avalid;
+  
+  This warning will be upgraded to error in future releases
+  
+
+
+Warning-[ICPSD_W] Illegal combination of drivers
+/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/AMBA_INTF.sv, 16
+  Illegal combination of structural and procedural drivers.
+  Variable "aready" is driven by an invalid combination of structural and 
+  procedural drivers. Variables driven by a structural driver cannot have any 
+  other drivers.
+  This variable is declared at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/AMBA_INTF.sv", 16: 
+  logic aready;
+  The first driver is at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/SAL_ADDR_DECODER.sv", 
+  89: assign axi_ar_if.aready = ((!wr) & (|ready_bit_vector));
+  The second driver is at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/AMBA_INTF.sv", 47: 
+  output aready = aready;
+  
+  This warning will be upgraded to error in future releases
+  
+
+
+Warning-[ICPSD_W] Illegal combination of drivers
+/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/AMBA_INTF.sv, 16
+  Illegal combination of structural and procedural drivers.
+  Variable "aready" is driven by an invalid combination of structural and 
+  procedural drivers. Variables driven by a structural driver cannot have any 
+  other drivers.
+  This variable is declared at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/AMBA_INTF.sv", 16: 
+  logic aready;
+  The first driver is at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/SAL_WR_CTRL.sv", 60: 
+  assign axi_aw_if.aready = (~aw_fifo_full);
+  The second driver is at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/AMBA_INTF.sv", 47: 
+  output aready = aready;
+  
+  This warning will be upgraded to error in future releases
+  
+
+
+Warning-[ICPSD_W] Illegal combination of drivers
+/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/AMBA_INTF.sv, 16
+  Illegal combination of structural and procedural drivers.
+  Variable "aready" is driven by an invalid combination of structural and 
+  procedural drivers. Variables driven by a structural driver cannot have any 
+  other drivers.
+  This variable is declared at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/AMBA_INTF.sv", 16: 
+  logic aready;
+  The first driver is at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/SAL_ADDR_DECODER.sv", 
+  88: assign axi_aw_if.aready = (wr & (|ready_bit_vector));
+  The second driver is at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/AMBA_INTF.sv", 47: 
+  output aready = aready;
+  
+  This warning will be upgraded to error in future releases
+  
+
+
+Warning-[ICPSD_W] Illegal combination of drivers
+/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/AMBA_INTF.sv, 17
+  Illegal combination of structural and procedural drivers.
+  Variable "aid" is driven by an invalid combination of structural and 
+  procedural drivers. Variables driven by a structural driver cannot have any 
+  other drivers.
+  This variable is declared at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/AMBA_INTF.sv", 17: 
+  logic[3:0] aid;
+  The first driver is at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/SAL_WR_CTRL.sv", 38: 
+  SAL_FIFO #(2, ((((4 + 32) + 4) + 3) + 2), , , ) aw_fifo( .clk (clk),  .rst_n
+  (rst_n),  .full_o (aw_fifo_full),  .wren_i ((axi_aw_if.avalid & 
+  axi_aw_if.aready) ...
+  Port Connection:  .rdata_o ({axi_aw2_if.aid, axi_aw2_if.aaddr, 
+  axi_aw2_if.alen, axi_aw2_if.asize, axi_aw2_if.aburst})
+  The second driver is at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/AMBA_INTF.sv", 39: 
+  output aid = aid;
+  
+  This warning will be upgraded to error in future releases
+  
+
+
+Warning-[ICPSD_W] Illegal combination of drivers
+/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/AMBA_INTF.sv, 18
+  Illegal combination of structural and procedural drivers.
+  Variable "aaddr" is driven by an invalid combination of structural and 
+  procedural drivers. Variables driven by a structural driver cannot have any 
+  other drivers.
+  This variable is declared at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/AMBA_INTF.sv", 18: 
+  logic[31:0] aaddr;
+  The first driver is at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/SAL_WR_CTRL.sv", 38: 
+  SAL_FIFO #(2, ((((4 + 32) + 4) + 3) + 2), , , ) aw_fifo( .clk (clk),  .rst_n
+  (rst_n),  .full_o (aw_fifo_full),  .wren_i ((axi_aw_if.avalid & 
+  axi_aw_if.aready) ...
+  Port Connection:  .rdata_o ({axi_aw2_if.aid, axi_aw2_if.aaddr, 
+  axi_aw2_if.alen, axi_aw2_if.asize, axi_aw2_if.aburst})
+  The second driver is at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/AMBA_INTF.sv", 39: 
+  output aaddr = aaddr;
+  
+  This warning will be upgraded to error in future releases
+  
+
+
+Warning-[ICPSD_W] Illegal combination of drivers
+/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/AMBA_INTF.sv, 19
+  Illegal combination of structural and procedural drivers.
+  Variable "alen" is driven by an invalid combination of structural and 
+  procedural drivers. Variables driven by a structural driver cannot have any 
+  other drivers.
+  This variable is declared at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/AMBA_INTF.sv", 19: 
+  logic[3:0] alen;
+  The first driver is at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/SAL_WR_CTRL.sv", 38: 
+  SAL_FIFO #(2, ((((4 + 32) + 4) + 3) + 2), , , ) aw_fifo( .clk (clk),  .rst_n
+  (rst_n),  .full_o (aw_fifo_full),  .wren_i ((axi_aw_if.avalid & 
+  axi_aw_if.aready) ...
+  Port Connection:  .rdata_o ({axi_aw2_if.aid, axi_aw2_if.aaddr, 
+  axi_aw2_if.alen, axi_aw2_if.asize, axi_aw2_if.aburst})
+  The second driver is at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/AMBA_INTF.sv", 39: 
+  output alen = alen;
+  
+  This warning will be upgraded to error in future releases
+  
+
+
+Warning-[ICPSD_W] Illegal combination of drivers
+/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/AMBA_INTF.sv, 20
+  Illegal combination of structural and procedural drivers.
+  Variable "asize" is driven by an invalid combination of structural and 
+  procedural drivers. Variables driven by a structural driver cannot have any 
+  other drivers.
+  This variable is declared at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/AMBA_INTF.sv", 20: 
+  logic[2:0] asize;
+  The first driver is at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/SAL_WR_CTRL.sv", 38: 
+  SAL_FIFO #(2, ((((4 + 32) + 4) + 3) + 2), , , ) aw_fifo( .clk (clk),  .rst_n
+  (rst_n),  .full_o (aw_fifo_full),  .wren_i ((axi_aw_if.avalid & 
+  axi_aw_if.aready) ...
+  Port Connection:  .rdata_o ({axi_aw2_if.aid, axi_aw2_if.aaddr, 
+  axi_aw2_if.alen, axi_aw2_if.asize, axi_aw2_if.aburst})
+  The second driver is at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/AMBA_INTF.sv", 39: 
+  output asize = asize;
+  
+  This warning will be upgraded to error in future releases
+  
+
+
+Warning-[ICPSD_W] Illegal combination of drivers
+/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/AMBA_INTF.sv, 21
+  Illegal combination of structural and procedural drivers.
+  Variable "aburst" is driven by an invalid combination of structural and 
+  procedural drivers. Variables driven by a structural driver cannot have any 
+  other drivers.
+  This variable is declared at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/AMBA_INTF.sv", 21: 
+  logic[1:0] aburst;
+  The first driver is at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/SAL_WR_CTRL.sv", 38: 
+  SAL_FIFO #(2, ((((4 + 32) + 4) + 3) + 2), , , ) aw_fifo( .clk (clk),  .rst_n
+  (rst_n),  .full_o (aw_fifo_full),  .wren_i ((axi_aw_if.avalid & 
+  axi_aw_if.aready) ...
+  Port Connection:  .rdata_o ({axi_aw2_if.aid, axi_aw2_if.aaddr, 
+  axi_aw2_if.alen, axi_aw2_if.asize, axi_aw2_if.aburst})
+  The second driver is at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/AMBA_INTF.sv", 39: 
+  output aburst = aburst;
+  
+  This warning will be upgraded to error in future releases
+  
+
+
+Warning-[ICPSD_W] Illegal combination of drivers
+/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/AMBA_INTF.sv, 102
+  Illegal combination of structural and procedural drivers.
+  Variable "wready" is driven by an invalid combination of structural and 
+  procedural drivers. Variables driven by a structural driver cannot have any 
+  other drivers.
+  This variable is declared at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/AMBA_INTF.sv", 102: 
+  logic wready;
+  The first driver is at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/SAL_WR_CTRL.sv", 85: 
+  assign axi_w_if.wready = (~w_fifo_full);
+  The second driver is at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/AMBA_INTF.sv", 137: 
+  output wready = wready;
+  
+  This warning will be upgraded to error in future releases
+  
+
+
+Warning-[ICPSD_W] Illegal combination of drivers
+/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/AMBA_INTF.sv, 187
+  Illegal combination of structural and procedural drivers.
+  Variable "bvalid" is driven by an invalid combination of structural and 
+  procedural drivers. Variables driven by a structural driver cannot have any 
+  other drivers.
+  This variable is declared at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/AMBA_INTF.sv", 187: 
+  logic bvalid;
+  The first driver is at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/SAL_WR_CTRL.sv", 146: 
+  assign axi_b_if.bvalid = (~bid_fifo_empty);
+  The second driver is at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/AMBA_INTF.sv", 208: 
+  output bvalid = bvalid;
+  
+  This warning will be upgraded to error in future releases
+  
+
+
+Warning-[ICPSD_W] Illegal combination of drivers
+/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/AMBA_INTF.sv, 189
+  Illegal combination of structural and procedural drivers.
+  Variable "bid" is driven by an invalid combination of structural and 
+  procedural drivers. Variables driven by a structural driver cannot have any 
+  other drivers.
+  This variable is declared at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/AMBA_INTF.sv", 189: 
+  logic[3:0] bid;
+  The first driver is at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/SAL_WR_CTRL.sv", 130: 
+  SAL_FIFO #(3, 4, , , ) bid_fifo( .clk (clk),  .rst_n (rst_n),  .wren_i 
+  (((axi_w_if.wvalid & axi_w_if.wready) & axi_w_if.wlast)),  .wdata_i 
+  (axi_w_if.wid),  .e ...
+  Port Connection:  .rdata_o (axi_b_if.bid)
+  The second driver is at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/AMBA_INTF.sv", 208: 
+  output bid = bid;
+  
+  This warning will be upgraded to error in future releases
+  
+
+
+Warning-[ICPSD_W] Illegal combination of drivers
+/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/AMBA_INTF.sv, 190
+  Illegal combination of structural and procedural drivers.
+  Variable "bresp" is driven by an invalid combination of structural and 
+  procedural drivers. Variables driven by a structural driver cannot have any 
+  other drivers.
+  This variable is declared at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/AMBA_INTF.sv", 190: 
+  logic[1:0] bresp;
+  The first driver is at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/SAL_WR_CTRL.sv", 145: 
+  assign axi_b_if.bresp = 2'b0;
+  The second driver is at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/AMBA_INTF.sv", 208: 
+  output bresp = bresp;
+  
+  This warning will be upgraded to error in future releases
+  
+
+
+Warning-[ICPSD_W] Illegal combination of drivers
+/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/AMBA_INTF.sv, 256
+  Illegal combination of structural and procedural drivers.
+  Variable "rvalid" is driven by an invalid combination of structural and 
+  procedural drivers. Variables driven by a structural driver cannot have any 
+  other drivers.
+  This variable is declared at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/AMBA_INTF.sv", 256: 
+  logic rvalid;
+  The first driver is at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/SAL_RD_CTRL.sv", 126: 
+  assign axi_r_if.rvalid = (~rdata_fifo_empty);
+  The second driver is at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/AMBA_INTF.sv", 279: 
+  output rvalid = rvalid;
+  
+  This warning will be upgraded to error in future releases
+  
+
+
+Warning-[ICPSD_W] Illegal combination of drivers
+/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/AMBA_INTF.sv, 258
+  Illegal combination of structural and procedural drivers.
+  Variable "rid" is driven by an invalid combination of structural and 
+  procedural drivers. Variables driven by a structural driver cannot have any 
+  other drivers.
+  This variable is declared at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/AMBA_INTF.sv", 258: 
+  logic[3:0] rid;
+  The first driver is at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/SAL_RD_CTRL.sv", 59: 
+  SAL_FIFO #(4, (4 + 4), , , ) rid_fifo( .clk (clk),  .rst_n (rst_n),  .wren_i
+  (sched_if.rd_gnt),  .wdata_i ({sched_if.id, sched_if.len}),  .rden_i 
+  (((axi_r_if. ...
+  Port Connection:  .rdata_o ({axi_r_if.rid, rlen})
+  The second driver is at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/AMBA_INTF.sv", 279: 
+  output rid = rid;
+  
+  This warning will be upgraded to error in future releases
+  
+
+
+Warning-[ICPSD_W] Illegal combination of drivers
+/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/AMBA_INTF.sv, 259
+  Illegal combination of structural and procedural drivers.
+  Variable "rdata" is driven by an invalid combination of structural and 
+  procedural drivers. Variables driven by a structural driver cannot have any 
+  other drivers.
+  This variable is declared at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/AMBA_INTF.sv", 259: 
+  logic[127:0] rdata;
+  The first driver is at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/SAL_RD_CTRL.sv", 111: 
+  SAL_FIFO #(3, 128, , , ) rdata_fifo( .clk (clk),  .rst_n (rst_n),  .wren_i 
+  (rdvalid_d),  .wdata_i (buf_rdata),  .empty_o (rdata_fifo_empty),  .rden_i 
+  ((axi_r_ ...
+  Port Connection:  .rdata_o (axi_r_if.rdata)
+  The second driver is at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/AMBA_INTF.sv", 279: 
+  output rdata = rdata;
+  
+  This warning will be upgraded to error in future releases
+  
+
+
+Warning-[ICPSD_W] Illegal combination of drivers
+/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/AMBA_INTF.sv, 260
+  Illegal combination of structural and procedural drivers.
+  Variable "rresp" is driven by an invalid combination of structural and 
+  procedural drivers. Variables driven by a structural driver cannot have any 
+  other drivers.
+  This variable is declared at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/AMBA_INTF.sv", 260: 
+  logic[1:0] rresp;
+  The first driver is at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/SAL_RD_CTRL.sv", 125: 
+  assign axi_r_if.rresp = 2'b0;
+  The second driver is at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/AMBA_INTF.sv", 279: 
+  output rresp = rresp;
+  
+  This warning will be upgraded to error in future releases
+  
+
+
+Warning-[ICPSD_W] Illegal combination of drivers
+/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/AMBA_INTF.sv, 261
+  Illegal combination of structural and procedural drivers.
+  Variable "rlast" is driven by an invalid combination of structural and 
+  procedural drivers. Variables driven by a structural driver cannot have any 
+  other drivers.
+  This variable is declared at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/AMBA_INTF.sv", 261: 
+  logic rlast;
+  The first driver is at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/SAL_RD_CTRL.sv", 87: 
+  assign axi_r_if.rlast = (rdata_cnt == rlen);
+  The second driver is at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/AMBA_INTF.sv", 279: 
+  output rlast = rlast;
+  
+  This warning will be upgraded to error in future releases
+  
+
+
+Warning-[ICPSD_W] Illegal combination of drivers
+/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/MC_INTF.sv, 46
+  Illegal combination of structural and procedural drivers.
+  Variable "valid" is driven by an invalid combination of structural and 
+  procedural drivers. Variables driven by a structural driver cannot have any 
+  other drivers.
+  This variable is declared at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/MC_INTF.sv", 46: logic 
+  valid;
+  The first driver is at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/SAL_ADDR_DECODER.sv", 
+  81: assign req_if_arr[1].valid = (valid & (ba == 1));
+  The second driver is at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/MC_INTF.sv", 70: output
+  valid = valid;
+  
+  This warning will be upgraded to error in future releases
+  
+
+
+Warning-[ICPSD_W] Illegal combination of drivers
+/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/MC_INTF.sv, 46
+  Illegal combination of structural and procedural drivers.
+  Variable "valid" is driven by an invalid combination of structural and 
+  procedural drivers. Variables driven by a structural driver cannot have any 
+  other drivers.
+  This variable is declared at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/MC_INTF.sv", 46: logic 
+  valid;
+  The first driver is at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/SAL_ADDR_DECODER.sv", 
+  81: assign req_if_arr[2].valid = (valid & (ba == 2));
+  The second driver is at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/MC_INTF.sv", 70: output
+  valid = valid;
+  
+  This warning will be upgraded to error in future releases
+  
+
+
+Warning-[ICPSD_W] Illegal combination of drivers
+/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/MC_INTF.sv, 46
+  Illegal combination of structural and procedural drivers.
+  Variable "valid" is driven by an invalid combination of structural and 
+  procedural drivers. Variables driven by a structural driver cannot have any 
+  other drivers.
+  This variable is declared at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/MC_INTF.sv", 46: logic 
+  valid;
+  The first driver is at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/SAL_ADDR_DECODER.sv", 
+  81: assign req_if_arr[3].valid = (valid & (ba == 3));
+  The second driver is at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/MC_INTF.sv", 70: output
+  valid = valid;
+  
+  This warning will be upgraded to error in future releases
+  
+
+
+Warning-[ICPSD_W] Illegal combination of drivers
+/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/MC_INTF.sv, 46
+  Illegal combination of structural and procedural drivers.
+  Variable "valid" is driven by an invalid combination of structural and 
+  procedural drivers. Variables driven by a structural driver cannot have any 
+  other drivers.
+  This variable is declared at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/MC_INTF.sv", 46: logic 
+  valid;
+  The first driver is at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/SAL_ADDR_DECODER.sv", 
+  81: assign req_if_arr[0].valid = (valid & (ba == 0));
+  The second driver is at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/MC_INTF.sv", 70: output
+  valid = valid;
+  
+  This warning will be upgraded to error in future releases
+  
+
+
+Warning-[ICPD_W] Illegal combination of drivers
+/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/MC_INTF.sv, 47
+  Illegal combination of procedural drivers
+  Variable "ready" is driven by an invalid combination of procedural drivers. 
+  Variables written on left-hand of "always_comb" cannot be written to by any 
+  other processes, including other "always_comb" processes.
+  This variable is declared at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/MC_INTF.sv", 47: logic 
+  ready;
+  The first driver is at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/SAL_BK_CTRL.sv", 158: 
+  always_comb  begin
+  state_n = state;
+   ...
+  The second driver is at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/MC_INTF.sv", 78: output
+  ready = ready;
+  
+  This warning will be upgraded to error in future releases
+  
+
+
+Warning-[ICPD_W] Illegal combination of drivers
+/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/MC_INTF.sv, 47
+  Illegal combination of procedural drivers
+  Variable "ready" is driven by an invalid combination of procedural drivers. 
+  Variables written on left-hand of "always_comb" cannot be written to by any 
+  other processes, including other "always_comb" processes.
+  This variable is declared at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/MC_INTF.sv", 47: logic 
+  ready;
+  The first driver is at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/SAL_BK_CTRL.sv", 158: 
+  always_comb  begin
+  state_n = state;
+   ...
+  The second driver is at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/MC_INTF.sv", 78: output
+  ready = ready;
+  
+  This warning will be upgraded to error in future releases
+  
+
+
+Warning-[ICPD_W] Illegal combination of drivers
+/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/MC_INTF.sv, 47
+  Illegal combination of procedural drivers
+  Variable "ready" is driven by an invalid combination of procedural drivers. 
+  Variables written on left-hand of "always_comb" cannot be written to by any 
+  other processes, including other "always_comb" processes.
+  This variable is declared at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/MC_INTF.sv", 47: logic 
+  ready;
+  The first driver is at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/SAL_BK_CTRL.sv", 158: 
+  always_comb  begin
+  state_n = state;
+   ...
+  The second driver is at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/MC_INTF.sv", 78: output
+  ready = ready;
+  
+  This warning will be upgraded to error in future releases
+  
+
+
+Warning-[ICPD_W] Illegal combination of drivers
+/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/MC_INTF.sv, 47
+  Illegal combination of procedural drivers
+  Variable "ready" is driven by an invalid combination of procedural drivers. 
+  Variables written on left-hand of "always_comb" cannot be written to by any 
+  other processes, including other "always_comb" processes.
+  This variable is declared at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/MC_INTF.sv", 47: logic 
+  ready;
+  The first driver is at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/SAL_BK_CTRL.sv", 158: 
+  always_comb  begin
+  state_n = state;
+   ...
+  The second driver is at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/MC_INTF.sv", 78: output
+  ready = ready;
+  
+  This warning will be upgraded to error in future releases
+  
+
+
+Warning-[ICPSD_W] Illegal combination of drivers
+/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/MC_INTF.sv, 48
+  Illegal combination of structural and procedural drivers.
+  Variable "wr" is driven by an invalid combination of structural and 
+  procedural drivers. Variables driven by a structural driver cannot have any 
+  other drivers.
+  This variable is declared at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/MC_INTF.sv", 48: logic 
+  wr;
+  The first driver is at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/SAL_ADDR_DECODER.sv", 
+  73: assign req_if_arr[1].wr = wr;
+  The second driver is at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/MC_INTF.sv", 70: output
+  wr = wr;
+  
+  This warning will be upgraded to error in future releases
+  
+
+
+Warning-[ICPSD_W] Illegal combination of drivers
+/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/MC_INTF.sv, 48
+  Illegal combination of structural and procedural drivers.
+  Variable "wr" is driven by an invalid combination of structural and 
+  procedural drivers. Variables driven by a structural driver cannot have any 
+  other drivers.
+  This variable is declared at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/MC_INTF.sv", 48: logic 
+  wr;
+  The first driver is at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/SAL_ADDR_DECODER.sv", 
+  73: assign req_if_arr[2].wr = wr;
+  The second driver is at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/MC_INTF.sv", 70: output
+  wr = wr;
+  
+  This warning will be upgraded to error in future releases
+  
+
+
+Warning-[ICPSD_W] Illegal combination of drivers
+/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/MC_INTF.sv, 48
+  Illegal combination of structural and procedural drivers.
+  Variable "wr" is driven by an invalid combination of structural and 
+  procedural drivers. Variables driven by a structural driver cannot have any 
+  other drivers.
+  This variable is declared at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/MC_INTF.sv", 48: logic 
+  wr;
+  The first driver is at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/SAL_ADDR_DECODER.sv", 
+  73: assign req_if_arr[3].wr = wr;
+  The second driver is at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/MC_INTF.sv", 70: output
+  wr = wr;
+  
+  This warning will be upgraded to error in future releases
+  
+
+
+Warning-[ICPSD_W] Illegal combination of drivers
+/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/MC_INTF.sv, 48
+  Illegal combination of structural and procedural drivers.
+  Variable "wr" is driven by an invalid combination of structural and 
+  procedural drivers. Variables driven by a structural driver cannot have any 
+  other drivers.
+  This variable is declared at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/MC_INTF.sv", 48: logic 
+  wr;
+  The first driver is at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/SAL_ADDR_DECODER.sv", 
+  73: assign req_if_arr[0].wr = wr;
+  The second driver is at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/MC_INTF.sv", 70: output
+  wr = wr;
+  
+  This warning will be upgraded to error in future releases
+  
+
+
+Warning-[ICPSD_W] Illegal combination of drivers
+/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/MC_INTF.sv, 49
+  Illegal combination of structural and procedural drivers.
+  Variable "id" is driven by an invalid combination of structural and 
+  procedural drivers. Variables driven by a structural driver cannot have any 
+  other drivers.
+  This variable is declared at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/MC_INTF.sv", 49: 
+  logic[3:0] id;
+  The first driver is at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/SAL_ADDR_DECODER.sv", 
+  74: assign req_if_arr[1].id = id;
+  The second driver is at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/MC_INTF.sv", 70: output
+  id = id;
+  
+  This warning will be upgraded to error in future releases
+  
+
+
+Warning-[ICPSD_W] Illegal combination of drivers
+/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/MC_INTF.sv, 49
+  Illegal combination of structural and procedural drivers.
+  Variable "id" is driven by an invalid combination of structural and 
+  procedural drivers. Variables driven by a structural driver cannot have any 
+  other drivers.
+  This variable is declared at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/MC_INTF.sv", 49: 
+  logic[3:0] id;
+  The first driver is at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/SAL_ADDR_DECODER.sv", 
+  74: assign req_if_arr[2].id = id;
+  The second driver is at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/MC_INTF.sv", 70: output
+  id = id;
+  
+  This warning will be upgraded to error in future releases
+  
+
+
+Warning-[ICPSD_W] Illegal combination of drivers
+/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/MC_INTF.sv, 49
+  Illegal combination of structural and procedural drivers.
+  Variable "id" is driven by an invalid combination of structural and 
+  procedural drivers. Variables driven by a structural driver cannot have any 
+  other drivers.
+  This variable is declared at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/MC_INTF.sv", 49: 
+  logic[3:0] id;
+  The first driver is at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/SAL_ADDR_DECODER.sv", 
+  74: assign req_if_arr[3].id = id;
+  The second driver is at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/MC_INTF.sv", 70: output
+  id = id;
+  
+  This warning will be upgraded to error in future releases
+  
+
+
+Warning-[ICPSD_W] Illegal combination of drivers
+/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/MC_INTF.sv, 49
+  Illegal combination of structural and procedural drivers.
+  Variable "id" is driven by an invalid combination of structural and 
+  procedural drivers. Variables driven by a structural driver cannot have any 
+  other drivers.
+  This variable is declared at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/MC_INTF.sv", 49: 
+  logic[3:0] id;
+  The first driver is at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/SAL_ADDR_DECODER.sv", 
+  74: assign req_if_arr[0].id = id;
+  The second driver is at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/MC_INTF.sv", 70: output
+  id = id;
+  
+  This warning will be upgraded to error in future releases
+  
+
+
+Warning-[ICPSD_W] Illegal combination of drivers
+/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/MC_INTF.sv, 50
+  Illegal combination of structural and procedural drivers.
+  Variable "len" is driven by an invalid combination of structural and 
+  procedural drivers. Variables driven by a structural driver cannot have any 
+  other drivers.
+  This variable is declared at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/MC_INTF.sv", 50: 
+  logic[3:0] len;
+  The first driver is at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/SAL_ADDR_DECODER.sv", 
+  75: assign req_if_arr[1].len = len;
+  The second driver is at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/MC_INTF.sv", 70: output
+  len = len;
+  
+  This warning will be upgraded to error in future releases
+  
+
+
+Warning-[ICPSD_W] Illegal combination of drivers
+/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/MC_INTF.sv, 50
+  Illegal combination of structural and procedural drivers.
+  Variable "len" is driven by an invalid combination of structural and 
+  procedural drivers. Variables driven by a structural driver cannot have any 
+  other drivers.
+  This variable is declared at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/MC_INTF.sv", 50: 
+  logic[3:0] len;
+  The first driver is at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/SAL_ADDR_DECODER.sv", 
+  75: assign req_if_arr[2].len = len;
+  The second driver is at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/MC_INTF.sv", 70: output
+  len = len;
+  
+  This warning will be upgraded to error in future releases
+  
+
+
+Warning-[ICPSD_W] Illegal combination of drivers
+/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/MC_INTF.sv, 50
+  Illegal combination of structural and procedural drivers.
+  Variable "len" is driven by an invalid combination of structural and 
+  procedural drivers. Variables driven by a structural driver cannot have any 
+  other drivers.
+  This variable is declared at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/MC_INTF.sv", 50: 
+  logic[3:0] len;
+  The first driver is at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/SAL_ADDR_DECODER.sv", 
+  75: assign req_if_arr[3].len = len;
+  The second driver is at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/MC_INTF.sv", 70: output
+  len = len;
+  
+  This warning will be upgraded to error in future releases
+  
+
+
+Warning-[ICPSD_W] Illegal combination of drivers
+/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/MC_INTF.sv, 50
+  Illegal combination of structural and procedural drivers.
+  Variable "len" is driven by an invalid combination of structural and 
+  procedural drivers. Variables driven by a structural driver cannot have any 
+  other drivers.
+  This variable is declared at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/MC_INTF.sv", 50: 
+  logic[3:0] len;
+  The first driver is at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/SAL_ADDR_DECODER.sv", 
+  75: assign req_if_arr[0].len = len;
+  The second driver is at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/MC_INTF.sv", 70: output
+  len = len;
+  
+  This warning will be upgraded to error in future releases
+  
+
+
+Warning-[ICPSD_W] Illegal combination of drivers
+/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/MC_INTF.sv, 51
+  Illegal combination of structural and procedural drivers.
+  Variable "seq_num" is driven by an invalid combination of structural and 
+  procedural drivers. Variables driven by a structural driver cannot have any 
+  other drivers.
+  This variable is declared at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/MC_INTF.sv", 51: 
+  logic[2:0] seq_num;
+  The first driver is at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/SAL_ADDR_DECODER.sv", 
+  76: assign req_if_arr[1].seq_num = seq_num;
+  The second driver is at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/MC_INTF.sv", 70: output
+  seq_num = seq_num;
+  
+  This warning will be upgraded to error in future releases
+  
+
+
+Warning-[ICPSD_W] Illegal combination of drivers
+/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/MC_INTF.sv, 51
+  Illegal combination of structural and procedural drivers.
+  Variable "seq_num" is driven by an invalid combination of structural and 
+  procedural drivers. Variables driven by a structural driver cannot have any 
+  other drivers.
+  This variable is declared at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/MC_INTF.sv", 51: 
+  logic[2:0] seq_num;
+  The first driver is at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/SAL_ADDR_DECODER.sv", 
+  76: assign req_if_arr[2].seq_num = seq_num;
+  The second driver is at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/MC_INTF.sv", 70: output
+  seq_num = seq_num;
+  
+  This warning will be upgraded to error in future releases
+  
+
+
+Warning-[ICPSD_W] Illegal combination of drivers
+/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/MC_INTF.sv, 51
+  Illegal combination of structural and procedural drivers.
+  Variable "seq_num" is driven by an invalid combination of structural and 
+  procedural drivers. Variables driven by a structural driver cannot have any 
+  other drivers.
+  This variable is declared at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/MC_INTF.sv", 51: 
+  logic[2:0] seq_num;
+  The first driver is at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/SAL_ADDR_DECODER.sv", 
+  76: assign req_if_arr[3].seq_num = seq_num;
+  The second driver is at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/MC_INTF.sv", 70: output
+  seq_num = seq_num;
+  
+  This warning will be upgraded to error in future releases
+  
+
+
+Warning-[ICPSD_W] Illegal combination of drivers
+/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/MC_INTF.sv, 51
+  Illegal combination of structural and procedural drivers.
+  Variable "seq_num" is driven by an invalid combination of structural and 
+  procedural drivers. Variables driven by a structural driver cannot have any 
+  other drivers.
+  This variable is declared at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/MC_INTF.sv", 51: 
+  logic[2:0] seq_num;
+  The first driver is at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/SAL_ADDR_DECODER.sv", 
+  76: assign req_if_arr[0].seq_num = seq_num;
+  The second driver is at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/MC_INTF.sv", 70: output
+  seq_num = seq_num;
+  
+  This warning will be upgraded to error in future releases
+  
+
+
+Warning-[ICPSD_W] Illegal combination of drivers
+/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/MC_INTF.sv, 52
+  Illegal combination of structural and procedural drivers.
+  Variable "ra" is driven by an invalid combination of structural and 
+  procedural drivers. Variables driven by a structural driver cannot have any 
+  other drivers.
+  This variable is declared at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/MC_INTF.sv", 52: 
+  logic[13:0] ra;
+  The first driver is at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/SAL_ADDR_DECODER.sv", 
+  77: assign req_if_arr[1].ra = ra;
+  The second driver is at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/MC_INTF.sv", 70: output
+  ra = ra;
+  
+  This warning will be upgraded to error in future releases
+  
+
+
+Warning-[ICPSD_W] Illegal combination of drivers
+/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/MC_INTF.sv, 52
+  Illegal combination of structural and procedural drivers.
+  Variable "ra" is driven by an invalid combination of structural and 
+  procedural drivers. Variables driven by a structural driver cannot have any 
+  other drivers.
+  This variable is declared at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/MC_INTF.sv", 52: 
+  logic[13:0] ra;
+  The first driver is at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/SAL_ADDR_DECODER.sv", 
+  77: assign req_if_arr[2].ra = ra;
+  The second driver is at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/MC_INTF.sv", 70: output
+  ra = ra;
+  
+  This warning will be upgraded to error in future releases
+  
+
+
+Warning-[ICPSD_W] Illegal combination of drivers
+/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/MC_INTF.sv, 52
+  Illegal combination of structural and procedural drivers.
+  Variable "ra" is driven by an invalid combination of structural and 
+  procedural drivers. Variables driven by a structural driver cannot have any 
+  other drivers.
+  This variable is declared at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/MC_INTF.sv", 52: 
+  logic[13:0] ra;
+  The first driver is at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/SAL_ADDR_DECODER.sv", 
+  77: assign req_if_arr[3].ra = ra;
+  The second driver is at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/MC_INTF.sv", 70: output
+  ra = ra;
+  
+  This warning will be upgraded to error in future releases
+  
+
+
+Warning-[ICPSD_W] Illegal combination of drivers
+/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/MC_INTF.sv, 52
+  Illegal combination of structural and procedural drivers.
+  Variable "ra" is driven by an invalid combination of structural and 
+  procedural drivers. Variables driven by a structural driver cannot have any 
+  other drivers.
+  This variable is declared at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/MC_INTF.sv", 52: 
+  logic[13:0] ra;
+  The first driver is at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/SAL_ADDR_DECODER.sv", 
+  77: assign req_if_arr[0].ra = ra;
+  The second driver is at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/MC_INTF.sv", 70: output
+  ra = ra;
+  
+  This warning will be upgraded to error in future releases
+  
+
+
+Warning-[ICPSD_W] Illegal combination of drivers
+/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/MC_INTF.sv, 53
+  Illegal combination of structural and procedural drivers.
+  Variable "ca" is driven by an invalid combination of structural and 
+  procedural drivers. Variables driven by a structural driver cannot have any 
+  other drivers.
+  This variable is declared at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/MC_INTF.sv", 53: 
+  logic[9:0] ca;
+  The first driver is at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/SAL_ADDR_DECODER.sv", 
+  78: assign req_if_arr[1].ca = ca;
+  The second driver is at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/MC_INTF.sv", 70: output
+  ca = ca;
+  
+  This warning will be upgraded to error in future releases
+  
+
+
+Warning-[ICPSD_W] Illegal combination of drivers
+/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/MC_INTF.sv, 53
+  Illegal combination of structural and procedural drivers.
+  Variable "ca" is driven by an invalid combination of structural and 
+  procedural drivers. Variables driven by a structural driver cannot have any 
+  other drivers.
+  This variable is declared at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/MC_INTF.sv", 53: 
+  logic[9:0] ca;
+  The first driver is at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/SAL_ADDR_DECODER.sv", 
+  78: assign req_if_arr[2].ca = ca;
+  The second driver is at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/MC_INTF.sv", 70: output
+  ca = ca;
+  
+  This warning will be upgraded to error in future releases
+  
+
+
+Warning-[ICPSD_W] Illegal combination of drivers
+/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/MC_INTF.sv, 53
+  Illegal combination of structural and procedural drivers.
+  Variable "ca" is driven by an invalid combination of structural and 
+  procedural drivers. Variables driven by a structural driver cannot have any 
+  other drivers.
+  This variable is declared at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/MC_INTF.sv", 53: 
+  logic[9:0] ca;
+  The first driver is at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/SAL_ADDR_DECODER.sv", 
+  78: assign req_if_arr[3].ca = ca;
+  The second driver is at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/MC_INTF.sv", 70: output
+  ca = ca;
+  
+  This warning will be upgraded to error in future releases
+  
+
+
+Warning-[ICPSD_W] Illegal combination of drivers
+/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/MC_INTF.sv, 53
+  Illegal combination of structural and procedural drivers.
+  Variable "ca" is driven by an invalid combination of structural and 
+  procedural drivers. Variables driven by a structural driver cannot have any 
+  other drivers.
+  This variable is declared at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/MC_INTF.sv", 53: 
+  logic[9:0] ca;
+  The first driver is at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/SAL_ADDR_DECODER.sv", 
+  78: assign req_if_arr[0].ca = ca;
+  The second driver is at 
+  "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/RTL/MC_INTF.sv", 70: output
+  ca = ca;
+  
+  This warning will be upgraded to error in future releases
+  
+
+Notice: Ports coerced to inout, use -notice for details
+Starting vcs inline pass...
+
+35 modules and 0 UDP read.
+recompiling module AXI_A_IF
+recompiling module AXI_W_IF
+recompiling module AXI_B_IF
+recompiling module AXI_R_IF
+recompiling module APB_IF
+recompiling module DDR_IF
+recompiling module DFI_CTRL_IF
+recompiling module DFI_WR_IF
+recompiling module DFI_RD_IF
+recompiling module TIMING_IF
+recompiling module REQ_IF
+recompiling module BK_CTRL_IF
+recompiling module SCHED_IF
+recompiling module SAL_BK_CTRL
+recompiling module SAL_CFG
+recompiling module SAL_CTRL_ENCODER
+recompiling module SAL_DDR_CTRL
+recompiling module INV
+recompiling module AND2
+recompiling module AND3
+recompiling module NAND2
+recompiling module NAND3
+recompiling module OR2
+recompiling module OR3
+recompiling module NOR2
+recompiling module NOR3
+recompiling module XOR2
+recompiling module XOR3
+recompiling module XNOR2
+recompiling module XNOR3
+recompiling module MUX21
+recompiling module DFF
+recompiling module ddr2_dimm
+recompiling module ddr2_model
+recompiling module SAL_TB_TOP
+All of 35 modules done
+rm -f _cuarc*.so _csrc*.so pre_vcsobj_*.so share_vcsobj_*.so
+if [ -x ../simv ]; then chmod a-x ../simv; fi
+g++  -o ../simv   -no-pie    -Wl,--no-as-needed -rdynamic  -Wl,-rpath='$ORIGIN'/simv.daidir -Wl,-rpath=./simv.daidir -Wl,-rpath=/usr/synopsys/vcs/V-2023.12-SP2/linux64/lib -L/usr/synopsys/vcs/V-2023.12-SP2/linux64/lib  -Wl,-rpath-link=./ -Wl,--no-as-needed   objs/amcQw_d.o   _2026683_archive_1.so   SIM_l.o       rmapats_mop.o rmapats.o rmar.o rmar_nd.o  rmar_llvm_0_1.o rmar_llvm_0_0.o            -lvirsim -lerrorinf -lsnpsmalloc -lvfs    -lvcsnew -lsimprofile -luclinative /usr/synopsys/vcs/V-2023.12-SP2/linux64/lib/vcs_tls.o   -Wl,-whole-archive  -lvcsucli    -Wl,-no-whole-archive        _vcs_pli_stub_.o   /usr/synopsys/vcs/V-2023.12-SP2/linux64/lib/vcs_save_restore_new.o /usr/synopsys/verdi/V-2023.12-SP2-1/share/PLI/VCS/LINUX64/pli.a -ldl  -lc -lm -lpthread -ldl 
+../simv up to date
+CPU time: 1.384 seconds to compile + .350 seconds to elab + .354 seconds to link
+Verdi KDB elaboration done and the database successfully generated: 0 error(s), 0 warning(s)

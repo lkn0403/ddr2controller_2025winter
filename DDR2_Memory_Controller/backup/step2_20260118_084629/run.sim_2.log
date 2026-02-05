@@ -1,0 +1,1382 @@
+Info: [VCS_SAVE_RESTORE_INFO] ASLR (Address Space Layout Randomization) is detected on the machine. To enable $save functionality, ASLR will be switched off and simv re-executed.
+Please use '-no_save' simv switch to avoid re-execution or '-suppress=ASLR_DETECTED_INFO' to suppress this message.
+Chronologic VCS simulator copyright 1991-2023
+Contains Synopsys proprietary information.
+Compiler version V-2023.12-SP2_Full64; Runtime version V-2023.12-SP2_Full64;  Jan 18 08:46 2026
+SAL_TB_TOP.u_rank0.u_dram0.cmd_task: at time 3750.0 ps WARNING: 200 us is required before CKE goes active.
+SAL_TB_TOP.u_rank0.u_dram1.cmd_task: at time 3750.0 ps WARNING: 200 us is required before CKE goes active.
+SAL_TB_TOP.u_rank0.u_dram2.cmd_task: at time 3750.0 ps WARNING: 200 us is required before CKE goes active.
+SAL_TB_TOP.u_rank0.u_dram3.cmd_task: at time 3750.0 ps WARNING: 200 us is required before CKE goes active.
+SAL_TB_TOP.u_rank0.u_dram4.cmd_task: at time 3750.0 ps WARNING: 200 us is required before CKE goes active.
+SAL_TB_TOP.u_rank0.u_dram5.cmd_task: at time 3750.0 ps WARNING: 200 us is required before CKE goes active.
+SAL_TB_TOP.u_rank0.u_dram6.cmd_task: at time 3750.0 ps WARNING: 200 us is required before CKE goes active.
+SAL_TB_TOP.u_rank0.u_dram7.cmd_task: at time 3750.0 ps WARNING: 200 us is required before CKE goes active.
+SAL_TB_TOP.u_rank1.u_dram0.cmd_task: at time 3750.0 ps WARNING: 200 us is required before CKE goes active.
+SAL_TB_TOP.u_rank1.u_dram1.cmd_task: at time 3750.0 ps WARNING: 200 us is required before CKE goes active.
+SAL_TB_TOP.u_rank1.u_dram2.cmd_task: at time 3750.0 ps WARNING: 200 us is required before CKE goes active.
+SAL_TB_TOP.u_rank1.u_dram3.cmd_task: at time 3750.0 ps WARNING: 200 us is required before CKE goes active.
+SAL_TB_TOP.u_rank1.u_dram4.cmd_task: at time 3750.0 ps WARNING: 200 us is required before CKE goes active.
+SAL_TB_TOP.u_rank1.u_dram5.cmd_task: at time 3750.0 ps WARNING: 200 us is required before CKE goes active.
+SAL_TB_TOP.u_rank1.u_dram6.cmd_task: at time 3750.0 ps WARNING: 200 us is required before CKE goes active.
+SAL_TB_TOP.u_rank1.u_dram7.cmd_task: at time 3750.0 ps WARNING: 200 us is required before CKE goes active.
+SAL_TB_TOP.u_rank0.u_dram0.initialize: at time 11250.0 ps INFO: Performing Initialization Sequence
+SAL_TB_TOP.u_rank0.u_dram0.cmd_task: at time 11250.0 ps INFO: Precharge All
+SAL_TB_TOP.u_rank0.u_dram0.cmd_task: at time 11250.0 ps INFO: Load Mode 3
+SAL_TB_TOP.u_rank0.u_dram0.cmd_task: at time 11250.0 ps INFO: Load Mode 2
+SAL_TB_TOP.u_rank0.u_dram0.cmd_task: at time 11250.0 ps INFO: Load Mode 2 High Temperature Self Refresh rate = 1X (0C-85C)
+SAL_TB_TOP.u_rank0.u_dram0.cmd_task: at time 11250.0 ps INFO: Load Mode 1
+SAL_TB_TOP.u_rank0.u_dram0.cmd_task: at time 11250.0 ps INFO: Load Mode 1 DLL Enable = Enabled
+SAL_TB_TOP.u_rank0.u_dram0.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Output Drive Strength = Full
+SAL_TB_TOP.u_rank0.u_dram0.cmd_task: at time 11250.0 ps INFO: Load Mode 1 ODT Rtt = Disabled
+SAL_TB_TOP.u_rank0.u_dram0.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Additive Latency =           0
+SAL_TB_TOP.u_rank0.u_dram0.cmd_task: at time 11250.0 ps INFO: Load Mode 1 OCD Program = OCD Exit
+SAL_TB_TOP.u_rank0.u_dram0.cmd_task: at time 11250.0 ps INFO: Load Mode 1 DQS_N Enable = Enabled
+SAL_TB_TOP.u_rank0.u_dram0.cmd_task: at time 11250.0 ps INFO: Load Mode 1 RDQS Enable = Disabled
+SAL_TB_TOP.u_rank0.u_dram0.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Output Enable = Enabled
+SAL_TB_TOP.u_rank0.u_dram0.cmd_task: at time 11250.0 ps INFO: Load Mode 0
+SAL_TB_TOP.u_rank0.u_dram0.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Burst Length =  4
+SAL_TB_TOP.u_rank0.u_dram0.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Burst Order = Sequential
+SAL_TB_TOP.u_rank0.u_dram0.cmd_task: at time 11250.0 ps INFO: Load Mode 0 CAS Latency =           5
+SAL_TB_TOP.u_rank0.u_dram0.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Test Mode = Normal
+SAL_TB_TOP.u_rank0.u_dram0.cmd_task: at time 11250.0 ps INFO: Load Mode 0 DLL Reset = Reset DLL
+SAL_TB_TOP.u_rank0.u_dram0.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Write Recovery =           6
+SAL_TB_TOP.u_rank0.u_dram0.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Power Down Mode = Fast Exit
+SAL_TB_TOP.u_rank0.u_dram0.cmd_task: at time 11250.0 ps INFO: Precharge All
+SAL_TB_TOP.u_rank0.u_dram0.cmd_task: at time 11250.0 ps INFO: Refresh  
+SAL_TB_TOP.u_rank0.u_dram0.cmd_task: at time 11250.0 ps INFO: Refresh  
+SAL_TB_TOP.u_rank0.u_dram0.cmd_task: at time 11250.0 ps INFO: Load Mode 0
+SAL_TB_TOP.u_rank0.u_dram0.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Burst Length =  4
+SAL_TB_TOP.u_rank0.u_dram0.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Burst Order = Sequential
+SAL_TB_TOP.u_rank0.u_dram0.cmd_task: at time 11250.0 ps INFO: Load Mode 0 CAS Latency =           5
+SAL_TB_TOP.u_rank0.u_dram0.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Test Mode = Normal
+SAL_TB_TOP.u_rank0.u_dram0.cmd_task: at time 11250.0 ps INFO: Load Mode 0 DLL Reset = Normal
+SAL_TB_TOP.u_rank0.u_dram0.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Write Recovery =           6
+SAL_TB_TOP.u_rank0.u_dram0.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Power Down Mode = Fast Exit
+SAL_TB_TOP.u_rank0.u_dram0.cmd_task: at time 11250.0 ps INFO: Load Mode 1
+SAL_TB_TOP.u_rank0.u_dram0.cmd_task: at time 11250.0 ps INFO: Load Mode 1 DLL Enable = Enabled
+SAL_TB_TOP.u_rank0.u_dram0.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Output Drive Strength = Full
+SAL_TB_TOP.u_rank0.u_dram0.cmd_task: at time 11250.0 ps INFO: Load Mode 1 ODT Rtt = Disabled
+SAL_TB_TOP.u_rank0.u_dram0.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Additive Latency =           0
+SAL_TB_TOP.u_rank0.u_dram0.cmd_task: at time 11250.0 ps INFO: Load Mode 1 OCD Program = OCD Default
+SAL_TB_TOP.u_rank0.u_dram0.cmd_task: at time 11250.0 ps INFO: Load Mode 1 DQS_N Enable = Enabled
+SAL_TB_TOP.u_rank0.u_dram0.cmd_task: at time 11250.0 ps INFO: Load Mode 1 RDQS Enable = Disabled
+SAL_TB_TOP.u_rank0.u_dram0.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Output Enable = Enabled
+SAL_TB_TOP.u_rank0.u_dram0.cmd_task: at time 11250.0 ps INFO: Load Mode 1
+SAL_TB_TOP.u_rank0.u_dram0.cmd_task: at time 11250.0 ps INFO: Load Mode 1 DLL Enable = Enabled
+SAL_TB_TOP.u_rank0.u_dram0.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Output Drive Strength = Full
+SAL_TB_TOP.u_rank0.u_dram0.cmd_task: at time 11250.0 ps INFO: Load Mode 1 ODT Rtt = Disabled
+SAL_TB_TOP.u_rank0.u_dram0.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Additive Latency =           0
+SAL_TB_TOP.u_rank0.u_dram0.cmd_task: at time 11250.0 ps INFO: Load Mode 1 OCD Program = OCD Exit
+SAL_TB_TOP.u_rank0.u_dram0.cmd_task: at time 11250.0 ps INFO: Load Mode 1 DQS_N Enable = Enabled
+SAL_TB_TOP.u_rank0.u_dram0.cmd_task: at time 11250.0 ps INFO: Load Mode 1 RDQS Enable = Disabled
+SAL_TB_TOP.u_rank0.u_dram0.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Output Enable = Enabled
+SAL_TB_TOP.u_rank0.u_dram0.cmd_task: at time 11250.0 ps INFO: Initialization Sequence is complete
+SAL_TB_TOP.u_rank0.u_dram0.cmd_task: at time 11250.0 ps INFO: Precharge Power Down Enter
+SAL_TB_TOP.u_rank0.u_dram1.initialize: at time 11250.0 ps INFO: Performing Initialization Sequence
+SAL_TB_TOP.u_rank0.u_dram1.cmd_task: at time 11250.0 ps INFO: Precharge All
+SAL_TB_TOP.u_rank0.u_dram1.cmd_task: at time 11250.0 ps INFO: Load Mode 3
+SAL_TB_TOP.u_rank0.u_dram1.cmd_task: at time 11250.0 ps INFO: Load Mode 2
+SAL_TB_TOP.u_rank0.u_dram1.cmd_task: at time 11250.0 ps INFO: Load Mode 2 High Temperature Self Refresh rate = 1X (0C-85C)
+SAL_TB_TOP.u_rank0.u_dram1.cmd_task: at time 11250.0 ps INFO: Load Mode 1
+SAL_TB_TOP.u_rank0.u_dram1.cmd_task: at time 11250.0 ps INFO: Load Mode 1 DLL Enable = Enabled
+SAL_TB_TOP.u_rank0.u_dram1.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Output Drive Strength = Full
+SAL_TB_TOP.u_rank0.u_dram1.cmd_task: at time 11250.0 ps INFO: Load Mode 1 ODT Rtt = Disabled
+SAL_TB_TOP.u_rank0.u_dram1.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Additive Latency =           0
+SAL_TB_TOP.u_rank0.u_dram1.cmd_task: at time 11250.0 ps INFO: Load Mode 1 OCD Program = OCD Exit
+SAL_TB_TOP.u_rank0.u_dram1.cmd_task: at time 11250.0 ps INFO: Load Mode 1 DQS_N Enable = Enabled
+SAL_TB_TOP.u_rank0.u_dram1.cmd_task: at time 11250.0 ps INFO: Load Mode 1 RDQS Enable = Disabled
+SAL_TB_TOP.u_rank0.u_dram1.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Output Enable = Enabled
+SAL_TB_TOP.u_rank0.u_dram1.cmd_task: at time 11250.0 ps INFO: Load Mode 0
+SAL_TB_TOP.u_rank0.u_dram1.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Burst Length =  4
+SAL_TB_TOP.u_rank0.u_dram1.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Burst Order = Sequential
+SAL_TB_TOP.u_rank0.u_dram1.cmd_task: at time 11250.0 ps INFO: Load Mode 0 CAS Latency =           5
+SAL_TB_TOP.u_rank0.u_dram1.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Test Mode = Normal
+SAL_TB_TOP.u_rank0.u_dram1.cmd_task: at time 11250.0 ps INFO: Load Mode 0 DLL Reset = Reset DLL
+SAL_TB_TOP.u_rank0.u_dram1.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Write Recovery =           6
+SAL_TB_TOP.u_rank0.u_dram1.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Power Down Mode = Fast Exit
+SAL_TB_TOP.u_rank0.u_dram1.cmd_task: at time 11250.0 ps INFO: Precharge All
+SAL_TB_TOP.u_rank0.u_dram1.cmd_task: at time 11250.0 ps INFO: Refresh  
+SAL_TB_TOP.u_rank0.u_dram1.cmd_task: at time 11250.0 ps INFO: Refresh  
+SAL_TB_TOP.u_rank0.u_dram1.cmd_task: at time 11250.0 ps INFO: Load Mode 0
+SAL_TB_TOP.u_rank0.u_dram1.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Burst Length =  4
+SAL_TB_TOP.u_rank0.u_dram1.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Burst Order = Sequential
+SAL_TB_TOP.u_rank0.u_dram1.cmd_task: at time 11250.0 ps INFO: Load Mode 0 CAS Latency =           5
+SAL_TB_TOP.u_rank0.u_dram1.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Test Mode = Normal
+SAL_TB_TOP.u_rank0.u_dram1.cmd_task: at time 11250.0 ps INFO: Load Mode 0 DLL Reset = Normal
+SAL_TB_TOP.u_rank0.u_dram1.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Write Recovery =           6
+SAL_TB_TOP.u_rank0.u_dram1.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Power Down Mode = Fast Exit
+SAL_TB_TOP.u_rank0.u_dram1.cmd_task: at time 11250.0 ps INFO: Load Mode 1
+SAL_TB_TOP.u_rank0.u_dram1.cmd_task: at time 11250.0 ps INFO: Load Mode 1 DLL Enable = Enabled
+SAL_TB_TOP.u_rank0.u_dram1.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Output Drive Strength = Full
+SAL_TB_TOP.u_rank0.u_dram1.cmd_task: at time 11250.0 ps INFO: Load Mode 1 ODT Rtt = Disabled
+SAL_TB_TOP.u_rank0.u_dram1.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Additive Latency =           0
+SAL_TB_TOP.u_rank0.u_dram1.cmd_task: at time 11250.0 ps INFO: Load Mode 1 OCD Program = OCD Default
+SAL_TB_TOP.u_rank0.u_dram1.cmd_task: at time 11250.0 ps INFO: Load Mode 1 DQS_N Enable = Enabled
+SAL_TB_TOP.u_rank0.u_dram1.cmd_task: at time 11250.0 ps INFO: Load Mode 1 RDQS Enable = Disabled
+SAL_TB_TOP.u_rank0.u_dram1.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Output Enable = Enabled
+SAL_TB_TOP.u_rank0.u_dram1.cmd_task: at time 11250.0 ps INFO: Load Mode 1
+SAL_TB_TOP.u_rank0.u_dram1.cmd_task: at time 11250.0 ps INFO: Load Mode 1 DLL Enable = Enabled
+SAL_TB_TOP.u_rank0.u_dram1.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Output Drive Strength = Full
+SAL_TB_TOP.u_rank0.u_dram1.cmd_task: at time 11250.0 ps INFO: Load Mode 1 ODT Rtt = Disabled
+SAL_TB_TOP.u_rank0.u_dram1.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Additive Latency =           0
+SAL_TB_TOP.u_rank0.u_dram1.cmd_task: at time 11250.0 ps INFO: Load Mode 1 OCD Program = OCD Exit
+SAL_TB_TOP.u_rank0.u_dram1.cmd_task: at time 11250.0 ps INFO: Load Mode 1 DQS_N Enable = Enabled
+SAL_TB_TOP.u_rank0.u_dram1.cmd_task: at time 11250.0 ps INFO: Load Mode 1 RDQS Enable = Disabled
+SAL_TB_TOP.u_rank0.u_dram1.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Output Enable = Enabled
+SAL_TB_TOP.u_rank0.u_dram1.cmd_task: at time 11250.0 ps INFO: Initialization Sequence is complete
+SAL_TB_TOP.u_rank0.u_dram1.cmd_task: at time 11250.0 ps INFO: Precharge Power Down Enter
+SAL_TB_TOP.u_rank0.u_dram2.initialize: at time 11250.0 ps INFO: Performing Initialization Sequence
+SAL_TB_TOP.u_rank0.u_dram2.cmd_task: at time 11250.0 ps INFO: Precharge All
+SAL_TB_TOP.u_rank0.u_dram2.cmd_task: at time 11250.0 ps INFO: Load Mode 3
+SAL_TB_TOP.u_rank0.u_dram2.cmd_task: at time 11250.0 ps INFO: Load Mode 2
+SAL_TB_TOP.u_rank0.u_dram2.cmd_task: at time 11250.0 ps INFO: Load Mode 2 High Temperature Self Refresh rate = 1X (0C-85C)
+SAL_TB_TOP.u_rank0.u_dram2.cmd_task: at time 11250.0 ps INFO: Load Mode 1
+SAL_TB_TOP.u_rank0.u_dram2.cmd_task: at time 11250.0 ps INFO: Load Mode 1 DLL Enable = Enabled
+SAL_TB_TOP.u_rank0.u_dram2.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Output Drive Strength = Full
+SAL_TB_TOP.u_rank0.u_dram2.cmd_task: at time 11250.0 ps INFO: Load Mode 1 ODT Rtt = Disabled
+SAL_TB_TOP.u_rank0.u_dram2.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Additive Latency =           0
+SAL_TB_TOP.u_rank0.u_dram2.cmd_task: at time 11250.0 ps INFO: Load Mode 1 OCD Program = OCD Exit
+SAL_TB_TOP.u_rank0.u_dram2.cmd_task: at time 11250.0 ps INFO: Load Mode 1 DQS_N Enable = Enabled
+SAL_TB_TOP.u_rank0.u_dram2.cmd_task: at time 11250.0 ps INFO: Load Mode 1 RDQS Enable = Disabled
+SAL_TB_TOP.u_rank0.u_dram2.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Output Enable = Enabled
+SAL_TB_TOP.u_rank0.u_dram2.cmd_task: at time 11250.0 ps INFO: Load Mode 0
+SAL_TB_TOP.u_rank0.u_dram2.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Burst Length =  4
+SAL_TB_TOP.u_rank0.u_dram2.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Burst Order = Sequential
+SAL_TB_TOP.u_rank0.u_dram2.cmd_task: at time 11250.0 ps INFO: Load Mode 0 CAS Latency =           5
+SAL_TB_TOP.u_rank0.u_dram2.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Test Mode = Normal
+SAL_TB_TOP.u_rank0.u_dram2.cmd_task: at time 11250.0 ps INFO: Load Mode 0 DLL Reset = Reset DLL
+SAL_TB_TOP.u_rank0.u_dram2.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Write Recovery =           6
+SAL_TB_TOP.u_rank0.u_dram2.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Power Down Mode = Fast Exit
+SAL_TB_TOP.u_rank0.u_dram2.cmd_task: at time 11250.0 ps INFO: Precharge All
+SAL_TB_TOP.u_rank0.u_dram2.cmd_task: at time 11250.0 ps INFO: Refresh  
+SAL_TB_TOP.u_rank0.u_dram2.cmd_task: at time 11250.0 ps INFO: Refresh  
+SAL_TB_TOP.u_rank0.u_dram2.cmd_task: at time 11250.0 ps INFO: Load Mode 0
+SAL_TB_TOP.u_rank0.u_dram2.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Burst Length =  4
+SAL_TB_TOP.u_rank0.u_dram2.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Burst Order = Sequential
+SAL_TB_TOP.u_rank0.u_dram2.cmd_task: at time 11250.0 ps INFO: Load Mode 0 CAS Latency =           5
+SAL_TB_TOP.u_rank0.u_dram2.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Test Mode = Normal
+SAL_TB_TOP.u_rank0.u_dram2.cmd_task: at time 11250.0 ps INFO: Load Mode 0 DLL Reset = Normal
+SAL_TB_TOP.u_rank0.u_dram2.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Write Recovery =           6
+SAL_TB_TOP.u_rank0.u_dram2.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Power Down Mode = Fast Exit
+SAL_TB_TOP.u_rank0.u_dram2.cmd_task: at time 11250.0 ps INFO: Load Mode 1
+SAL_TB_TOP.u_rank0.u_dram2.cmd_task: at time 11250.0 ps INFO: Load Mode 1 DLL Enable = Enabled
+SAL_TB_TOP.u_rank0.u_dram2.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Output Drive Strength = Full
+SAL_TB_TOP.u_rank0.u_dram2.cmd_task: at time 11250.0 ps INFO: Load Mode 1 ODT Rtt = Disabled
+SAL_TB_TOP.u_rank0.u_dram2.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Additive Latency =           0
+SAL_TB_TOP.u_rank0.u_dram2.cmd_task: at time 11250.0 ps INFO: Load Mode 1 OCD Program = OCD Default
+SAL_TB_TOP.u_rank0.u_dram2.cmd_task: at time 11250.0 ps INFO: Load Mode 1 DQS_N Enable = Enabled
+SAL_TB_TOP.u_rank0.u_dram2.cmd_task: at time 11250.0 ps INFO: Load Mode 1 RDQS Enable = Disabled
+SAL_TB_TOP.u_rank0.u_dram2.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Output Enable = Enabled
+SAL_TB_TOP.u_rank0.u_dram2.cmd_task: at time 11250.0 ps INFO: Load Mode 1
+SAL_TB_TOP.u_rank0.u_dram2.cmd_task: at time 11250.0 ps INFO: Load Mode 1 DLL Enable = Enabled
+SAL_TB_TOP.u_rank0.u_dram2.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Output Drive Strength = Full
+SAL_TB_TOP.u_rank0.u_dram2.cmd_task: at time 11250.0 ps INFO: Load Mode 1 ODT Rtt = Disabled
+SAL_TB_TOP.u_rank0.u_dram2.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Additive Latency =           0
+SAL_TB_TOP.u_rank0.u_dram2.cmd_task: at time 11250.0 ps INFO: Load Mode 1 OCD Program = OCD Exit
+SAL_TB_TOP.u_rank0.u_dram2.cmd_task: at time 11250.0 ps INFO: Load Mode 1 DQS_N Enable = Enabled
+SAL_TB_TOP.u_rank0.u_dram2.cmd_task: at time 11250.0 ps INFO: Load Mode 1 RDQS Enable = Disabled
+SAL_TB_TOP.u_rank0.u_dram2.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Output Enable = Enabled
+SAL_TB_TOP.u_rank0.u_dram2.cmd_task: at time 11250.0 ps INFO: Initialization Sequence is complete
+SAL_TB_TOP.u_rank0.u_dram2.cmd_task: at time 11250.0 ps INFO: Precharge Power Down Enter
+SAL_TB_TOP.u_rank0.u_dram3.initialize: at time 11250.0 ps INFO: Performing Initialization Sequence
+SAL_TB_TOP.u_rank0.u_dram3.cmd_task: at time 11250.0 ps INFO: Precharge All
+SAL_TB_TOP.u_rank0.u_dram3.cmd_task: at time 11250.0 ps INFO: Load Mode 3
+SAL_TB_TOP.u_rank0.u_dram3.cmd_task: at time 11250.0 ps INFO: Load Mode 2
+SAL_TB_TOP.u_rank0.u_dram3.cmd_task: at time 11250.0 ps INFO: Load Mode 2 High Temperature Self Refresh rate = 1X (0C-85C)
+SAL_TB_TOP.u_rank0.u_dram3.cmd_task: at time 11250.0 ps INFO: Load Mode 1
+SAL_TB_TOP.u_rank0.u_dram3.cmd_task: at time 11250.0 ps INFO: Load Mode 1 DLL Enable = Enabled
+SAL_TB_TOP.u_rank0.u_dram3.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Output Drive Strength = Full
+SAL_TB_TOP.u_rank0.u_dram3.cmd_task: at time 11250.0 ps INFO: Load Mode 1 ODT Rtt = Disabled
+SAL_TB_TOP.u_rank0.u_dram3.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Additive Latency =           0
+SAL_TB_TOP.u_rank0.u_dram3.cmd_task: at time 11250.0 ps INFO: Load Mode 1 OCD Program = OCD Exit
+SAL_TB_TOP.u_rank0.u_dram3.cmd_task: at time 11250.0 ps INFO: Load Mode 1 DQS_N Enable = Enabled
+SAL_TB_TOP.u_rank0.u_dram3.cmd_task: at time 11250.0 ps INFO: Load Mode 1 RDQS Enable = Disabled
+SAL_TB_TOP.u_rank0.u_dram3.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Output Enable = Enabled
+SAL_TB_TOP.u_rank0.u_dram3.cmd_task: at time 11250.0 ps INFO: Load Mode 0
+SAL_TB_TOP.u_rank0.u_dram3.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Burst Length =  4
+SAL_TB_TOP.u_rank0.u_dram3.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Burst Order = Sequential
+SAL_TB_TOP.u_rank0.u_dram3.cmd_task: at time 11250.0 ps INFO: Load Mode 0 CAS Latency =           5
+SAL_TB_TOP.u_rank0.u_dram3.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Test Mode = Normal
+SAL_TB_TOP.u_rank0.u_dram3.cmd_task: at time 11250.0 ps INFO: Load Mode 0 DLL Reset = Reset DLL
+SAL_TB_TOP.u_rank0.u_dram3.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Write Recovery =           6
+SAL_TB_TOP.u_rank0.u_dram3.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Power Down Mode = Fast Exit
+SAL_TB_TOP.u_rank0.u_dram3.cmd_task: at time 11250.0 ps INFO: Precharge All
+SAL_TB_TOP.u_rank0.u_dram3.cmd_task: at time 11250.0 ps INFO: Refresh  
+SAL_TB_TOP.u_rank0.u_dram3.cmd_task: at time 11250.0 ps INFO: Refresh  
+SAL_TB_TOP.u_rank0.u_dram3.cmd_task: at time 11250.0 ps INFO: Load Mode 0
+SAL_TB_TOP.u_rank0.u_dram3.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Burst Length =  4
+SAL_TB_TOP.u_rank0.u_dram3.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Burst Order = Sequential
+SAL_TB_TOP.u_rank0.u_dram3.cmd_task: at time 11250.0 ps INFO: Load Mode 0 CAS Latency =           5
+SAL_TB_TOP.u_rank0.u_dram3.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Test Mode = Normal
+SAL_TB_TOP.u_rank0.u_dram3.cmd_task: at time 11250.0 ps INFO: Load Mode 0 DLL Reset = Normal
+SAL_TB_TOP.u_rank0.u_dram3.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Write Recovery =           6
+SAL_TB_TOP.u_rank0.u_dram3.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Power Down Mode = Fast Exit
+SAL_TB_TOP.u_rank0.u_dram3.cmd_task: at time 11250.0 ps INFO: Load Mode 1
+SAL_TB_TOP.u_rank0.u_dram3.cmd_task: at time 11250.0 ps INFO: Load Mode 1 DLL Enable = Enabled
+SAL_TB_TOP.u_rank0.u_dram3.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Output Drive Strength = Full
+SAL_TB_TOP.u_rank0.u_dram3.cmd_task: at time 11250.0 ps INFO: Load Mode 1 ODT Rtt = Disabled
+SAL_TB_TOP.u_rank0.u_dram3.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Additive Latency =           0
+SAL_TB_TOP.u_rank0.u_dram3.cmd_task: at time 11250.0 ps INFO: Load Mode 1 OCD Program = OCD Default
+SAL_TB_TOP.u_rank0.u_dram3.cmd_task: at time 11250.0 ps INFO: Load Mode 1 DQS_N Enable = Enabled
+SAL_TB_TOP.u_rank0.u_dram3.cmd_task: at time 11250.0 ps INFO: Load Mode 1 RDQS Enable = Disabled
+SAL_TB_TOP.u_rank0.u_dram3.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Output Enable = Enabled
+SAL_TB_TOP.u_rank0.u_dram3.cmd_task: at time 11250.0 ps INFO: Load Mode 1
+SAL_TB_TOP.u_rank0.u_dram3.cmd_task: at time 11250.0 ps INFO: Load Mode 1 DLL Enable = Enabled
+SAL_TB_TOP.u_rank0.u_dram3.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Output Drive Strength = Full
+SAL_TB_TOP.u_rank0.u_dram3.cmd_task: at time 11250.0 ps INFO: Load Mode 1 ODT Rtt = Disabled
+SAL_TB_TOP.u_rank0.u_dram3.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Additive Latency =           0
+SAL_TB_TOP.u_rank0.u_dram3.cmd_task: at time 11250.0 ps INFO: Load Mode 1 OCD Program = OCD Exit
+SAL_TB_TOP.u_rank0.u_dram3.cmd_task: at time 11250.0 ps INFO: Load Mode 1 DQS_N Enable = Enabled
+SAL_TB_TOP.u_rank0.u_dram3.cmd_task: at time 11250.0 ps INFO: Load Mode 1 RDQS Enable = Disabled
+SAL_TB_TOP.u_rank0.u_dram3.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Output Enable = Enabled
+SAL_TB_TOP.u_rank0.u_dram3.cmd_task: at time 11250.0 ps INFO: Initialization Sequence is complete
+SAL_TB_TOP.u_rank0.u_dram3.cmd_task: at time 11250.0 ps INFO: Precharge Power Down Enter
+SAL_TB_TOP.u_rank0.u_dram4.initialize: at time 11250.0 ps INFO: Performing Initialization Sequence
+SAL_TB_TOP.u_rank0.u_dram4.cmd_task: at time 11250.0 ps INFO: Precharge All
+SAL_TB_TOP.u_rank0.u_dram4.cmd_task: at time 11250.0 ps INFO: Load Mode 3
+SAL_TB_TOP.u_rank0.u_dram4.cmd_task: at time 11250.0 ps INFO: Load Mode 2
+SAL_TB_TOP.u_rank0.u_dram4.cmd_task: at time 11250.0 ps INFO: Load Mode 2 High Temperature Self Refresh rate = 1X (0C-85C)
+SAL_TB_TOP.u_rank0.u_dram4.cmd_task: at time 11250.0 ps INFO: Load Mode 1
+SAL_TB_TOP.u_rank0.u_dram4.cmd_task: at time 11250.0 ps INFO: Load Mode 1 DLL Enable = Enabled
+SAL_TB_TOP.u_rank0.u_dram4.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Output Drive Strength = Full
+SAL_TB_TOP.u_rank0.u_dram4.cmd_task: at time 11250.0 ps INFO: Load Mode 1 ODT Rtt = Disabled
+SAL_TB_TOP.u_rank0.u_dram4.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Additive Latency =           0
+SAL_TB_TOP.u_rank0.u_dram4.cmd_task: at time 11250.0 ps INFO: Load Mode 1 OCD Program = OCD Exit
+SAL_TB_TOP.u_rank0.u_dram4.cmd_task: at time 11250.0 ps INFO: Load Mode 1 DQS_N Enable = Enabled
+SAL_TB_TOP.u_rank0.u_dram4.cmd_task: at time 11250.0 ps INFO: Load Mode 1 RDQS Enable = Disabled
+SAL_TB_TOP.u_rank0.u_dram4.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Output Enable = Enabled
+SAL_TB_TOP.u_rank0.u_dram4.cmd_task: at time 11250.0 ps INFO: Load Mode 0
+SAL_TB_TOP.u_rank0.u_dram4.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Burst Length =  4
+SAL_TB_TOP.u_rank0.u_dram4.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Burst Order = Sequential
+SAL_TB_TOP.u_rank0.u_dram4.cmd_task: at time 11250.0 ps INFO: Load Mode 0 CAS Latency =           5
+SAL_TB_TOP.u_rank0.u_dram4.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Test Mode = Normal
+SAL_TB_TOP.u_rank0.u_dram4.cmd_task: at time 11250.0 ps INFO: Load Mode 0 DLL Reset = Reset DLL
+SAL_TB_TOP.u_rank0.u_dram4.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Write Recovery =           6
+SAL_TB_TOP.u_rank0.u_dram4.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Power Down Mode = Fast Exit
+SAL_TB_TOP.u_rank0.u_dram4.cmd_task: at time 11250.0 ps INFO: Precharge All
+SAL_TB_TOP.u_rank0.u_dram4.cmd_task: at time 11250.0 ps INFO: Refresh  
+SAL_TB_TOP.u_rank0.u_dram4.cmd_task: at time 11250.0 ps INFO: Refresh  
+SAL_TB_TOP.u_rank0.u_dram4.cmd_task: at time 11250.0 ps INFO: Load Mode 0
+SAL_TB_TOP.u_rank0.u_dram4.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Burst Length =  4
+SAL_TB_TOP.u_rank0.u_dram4.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Burst Order = Sequential
+SAL_TB_TOP.u_rank0.u_dram4.cmd_task: at time 11250.0 ps INFO: Load Mode 0 CAS Latency =           5
+SAL_TB_TOP.u_rank0.u_dram4.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Test Mode = Normal
+SAL_TB_TOP.u_rank0.u_dram4.cmd_task: at time 11250.0 ps INFO: Load Mode 0 DLL Reset = Normal
+SAL_TB_TOP.u_rank0.u_dram4.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Write Recovery =           6
+SAL_TB_TOP.u_rank0.u_dram4.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Power Down Mode = Fast Exit
+SAL_TB_TOP.u_rank0.u_dram4.cmd_task: at time 11250.0 ps INFO: Load Mode 1
+SAL_TB_TOP.u_rank0.u_dram4.cmd_task: at time 11250.0 ps INFO: Load Mode 1 DLL Enable = Enabled
+SAL_TB_TOP.u_rank0.u_dram4.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Output Drive Strength = Full
+SAL_TB_TOP.u_rank0.u_dram4.cmd_task: at time 11250.0 ps INFO: Load Mode 1 ODT Rtt = Disabled
+SAL_TB_TOP.u_rank0.u_dram4.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Additive Latency =           0
+SAL_TB_TOP.u_rank0.u_dram4.cmd_task: at time 11250.0 ps INFO: Load Mode 1 OCD Program = OCD Default
+SAL_TB_TOP.u_rank0.u_dram4.cmd_task: at time 11250.0 ps INFO: Load Mode 1 DQS_N Enable = Enabled
+SAL_TB_TOP.u_rank0.u_dram4.cmd_task: at time 11250.0 ps INFO: Load Mode 1 RDQS Enable = Disabled
+SAL_TB_TOP.u_rank0.u_dram4.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Output Enable = Enabled
+SAL_TB_TOP.u_rank0.u_dram4.cmd_task: at time 11250.0 ps INFO: Load Mode 1
+SAL_TB_TOP.u_rank0.u_dram4.cmd_task: at time 11250.0 ps INFO: Load Mode 1 DLL Enable = Enabled
+SAL_TB_TOP.u_rank0.u_dram4.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Output Drive Strength = Full
+SAL_TB_TOP.u_rank0.u_dram4.cmd_task: at time 11250.0 ps INFO: Load Mode 1 ODT Rtt = Disabled
+SAL_TB_TOP.u_rank0.u_dram4.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Additive Latency =           0
+SAL_TB_TOP.u_rank0.u_dram4.cmd_task: at time 11250.0 ps INFO: Load Mode 1 OCD Program = OCD Exit
+SAL_TB_TOP.u_rank0.u_dram4.cmd_task: at time 11250.0 ps INFO: Load Mode 1 DQS_N Enable = Enabled
+SAL_TB_TOP.u_rank0.u_dram4.cmd_task: at time 11250.0 ps INFO: Load Mode 1 RDQS Enable = Disabled
+SAL_TB_TOP.u_rank0.u_dram4.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Output Enable = Enabled
+SAL_TB_TOP.u_rank0.u_dram4.cmd_task: at time 11250.0 ps INFO: Initialization Sequence is complete
+SAL_TB_TOP.u_rank0.u_dram4.cmd_task: at time 11250.0 ps INFO: Precharge Power Down Enter
+SAL_TB_TOP.u_rank0.u_dram5.initialize: at time 11250.0 ps INFO: Performing Initialization Sequence
+SAL_TB_TOP.u_rank0.u_dram5.cmd_task: at time 11250.0 ps INFO: Precharge All
+SAL_TB_TOP.u_rank0.u_dram5.cmd_task: at time 11250.0 ps INFO: Load Mode 3
+SAL_TB_TOP.u_rank0.u_dram5.cmd_task: at time 11250.0 ps INFO: Load Mode 2
+SAL_TB_TOP.u_rank0.u_dram5.cmd_task: at time 11250.0 ps INFO: Load Mode 2 High Temperature Self Refresh rate = 1X (0C-85C)
+SAL_TB_TOP.u_rank0.u_dram5.cmd_task: at time 11250.0 ps INFO: Load Mode 1
+SAL_TB_TOP.u_rank0.u_dram5.cmd_task: at time 11250.0 ps INFO: Load Mode 1 DLL Enable = Enabled
+SAL_TB_TOP.u_rank0.u_dram5.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Output Drive Strength = Full
+SAL_TB_TOP.u_rank0.u_dram5.cmd_task: at time 11250.0 ps INFO: Load Mode 1 ODT Rtt = Disabled
+SAL_TB_TOP.u_rank0.u_dram5.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Additive Latency =           0
+SAL_TB_TOP.u_rank0.u_dram5.cmd_task: at time 11250.0 ps INFO: Load Mode 1 OCD Program = OCD Exit
+SAL_TB_TOP.u_rank0.u_dram5.cmd_task: at time 11250.0 ps INFO: Load Mode 1 DQS_N Enable = Enabled
+SAL_TB_TOP.u_rank0.u_dram5.cmd_task: at time 11250.0 ps INFO: Load Mode 1 RDQS Enable = Disabled
+SAL_TB_TOP.u_rank0.u_dram5.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Output Enable = Enabled
+SAL_TB_TOP.u_rank0.u_dram5.cmd_task: at time 11250.0 ps INFO: Load Mode 0
+SAL_TB_TOP.u_rank0.u_dram5.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Burst Length =  4
+SAL_TB_TOP.u_rank0.u_dram5.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Burst Order = Sequential
+SAL_TB_TOP.u_rank0.u_dram5.cmd_task: at time 11250.0 ps INFO: Load Mode 0 CAS Latency =           5
+SAL_TB_TOP.u_rank0.u_dram5.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Test Mode = Normal
+SAL_TB_TOP.u_rank0.u_dram5.cmd_task: at time 11250.0 ps INFO: Load Mode 0 DLL Reset = Reset DLL
+SAL_TB_TOP.u_rank0.u_dram5.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Write Recovery =           6
+SAL_TB_TOP.u_rank0.u_dram5.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Power Down Mode = Fast Exit
+SAL_TB_TOP.u_rank0.u_dram5.cmd_task: at time 11250.0 ps INFO: Precharge All
+SAL_TB_TOP.u_rank0.u_dram5.cmd_task: at time 11250.0 ps INFO: Refresh  
+SAL_TB_TOP.u_rank0.u_dram5.cmd_task: at time 11250.0 ps INFO: Refresh  
+SAL_TB_TOP.u_rank0.u_dram5.cmd_task: at time 11250.0 ps INFO: Load Mode 0
+SAL_TB_TOP.u_rank0.u_dram5.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Burst Length =  4
+SAL_TB_TOP.u_rank0.u_dram5.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Burst Order = Sequential
+SAL_TB_TOP.u_rank0.u_dram5.cmd_task: at time 11250.0 ps INFO: Load Mode 0 CAS Latency =           5
+SAL_TB_TOP.u_rank0.u_dram5.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Test Mode = Normal
+SAL_TB_TOP.u_rank0.u_dram5.cmd_task: at time 11250.0 ps INFO: Load Mode 0 DLL Reset = Normal
+SAL_TB_TOP.u_rank0.u_dram5.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Write Recovery =           6
+SAL_TB_TOP.u_rank0.u_dram5.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Power Down Mode = Fast Exit
+SAL_TB_TOP.u_rank0.u_dram5.cmd_task: at time 11250.0 ps INFO: Load Mode 1
+SAL_TB_TOP.u_rank0.u_dram5.cmd_task: at time 11250.0 ps INFO: Load Mode 1 DLL Enable = Enabled
+SAL_TB_TOP.u_rank0.u_dram5.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Output Drive Strength = Full
+SAL_TB_TOP.u_rank0.u_dram5.cmd_task: at time 11250.0 ps INFO: Load Mode 1 ODT Rtt = Disabled
+SAL_TB_TOP.u_rank0.u_dram5.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Additive Latency =           0
+SAL_TB_TOP.u_rank0.u_dram5.cmd_task: at time 11250.0 ps INFO: Load Mode 1 OCD Program = OCD Default
+SAL_TB_TOP.u_rank0.u_dram5.cmd_task: at time 11250.0 ps INFO: Load Mode 1 DQS_N Enable = Enabled
+SAL_TB_TOP.u_rank0.u_dram5.cmd_task: at time 11250.0 ps INFO: Load Mode 1 RDQS Enable = Disabled
+SAL_TB_TOP.u_rank0.u_dram5.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Output Enable = Enabled
+SAL_TB_TOP.u_rank0.u_dram5.cmd_task: at time 11250.0 ps INFO: Load Mode 1
+SAL_TB_TOP.u_rank0.u_dram5.cmd_task: at time 11250.0 ps INFO: Load Mode 1 DLL Enable = Enabled
+SAL_TB_TOP.u_rank0.u_dram5.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Output Drive Strength = Full
+SAL_TB_TOP.u_rank0.u_dram5.cmd_task: at time 11250.0 ps INFO: Load Mode 1 ODT Rtt = Disabled
+SAL_TB_TOP.u_rank0.u_dram5.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Additive Latency =           0
+SAL_TB_TOP.u_rank0.u_dram5.cmd_task: at time 11250.0 ps INFO: Load Mode 1 OCD Program = OCD Exit
+SAL_TB_TOP.u_rank0.u_dram5.cmd_task: at time 11250.0 ps INFO: Load Mode 1 DQS_N Enable = Enabled
+SAL_TB_TOP.u_rank0.u_dram5.cmd_task: at time 11250.0 ps INFO: Load Mode 1 RDQS Enable = Disabled
+SAL_TB_TOP.u_rank0.u_dram5.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Output Enable = Enabled
+SAL_TB_TOP.u_rank0.u_dram5.cmd_task: at time 11250.0 ps INFO: Initialization Sequence is complete
+SAL_TB_TOP.u_rank0.u_dram5.cmd_task: at time 11250.0 ps INFO: Precharge Power Down Enter
+SAL_TB_TOP.u_rank0.u_dram6.initialize: at time 11250.0 ps INFO: Performing Initialization Sequence
+SAL_TB_TOP.u_rank0.u_dram6.cmd_task: at time 11250.0 ps INFO: Precharge All
+SAL_TB_TOP.u_rank0.u_dram6.cmd_task: at time 11250.0 ps INFO: Load Mode 3
+SAL_TB_TOP.u_rank0.u_dram6.cmd_task: at time 11250.0 ps INFO: Load Mode 2
+SAL_TB_TOP.u_rank0.u_dram6.cmd_task: at time 11250.0 ps INFO: Load Mode 2 High Temperature Self Refresh rate = 1X (0C-85C)
+SAL_TB_TOP.u_rank0.u_dram6.cmd_task: at time 11250.0 ps INFO: Load Mode 1
+SAL_TB_TOP.u_rank0.u_dram6.cmd_task: at time 11250.0 ps INFO: Load Mode 1 DLL Enable = Enabled
+SAL_TB_TOP.u_rank0.u_dram6.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Output Drive Strength = Full
+SAL_TB_TOP.u_rank0.u_dram6.cmd_task: at time 11250.0 ps INFO: Load Mode 1 ODT Rtt = Disabled
+SAL_TB_TOP.u_rank0.u_dram6.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Additive Latency =           0
+SAL_TB_TOP.u_rank0.u_dram6.cmd_task: at time 11250.0 ps INFO: Load Mode 1 OCD Program = OCD Exit
+SAL_TB_TOP.u_rank0.u_dram6.cmd_task: at time 11250.0 ps INFO: Load Mode 1 DQS_N Enable = Enabled
+SAL_TB_TOP.u_rank0.u_dram6.cmd_task: at time 11250.0 ps INFO: Load Mode 1 RDQS Enable = Disabled
+SAL_TB_TOP.u_rank0.u_dram6.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Output Enable = Enabled
+SAL_TB_TOP.u_rank0.u_dram6.cmd_task: at time 11250.0 ps INFO: Load Mode 0
+SAL_TB_TOP.u_rank0.u_dram6.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Burst Length =  4
+SAL_TB_TOP.u_rank0.u_dram6.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Burst Order = Sequential
+SAL_TB_TOP.u_rank0.u_dram6.cmd_task: at time 11250.0 ps INFO: Load Mode 0 CAS Latency =           5
+SAL_TB_TOP.u_rank0.u_dram6.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Test Mode = Normal
+SAL_TB_TOP.u_rank0.u_dram6.cmd_task: at time 11250.0 ps INFO: Load Mode 0 DLL Reset = Reset DLL
+SAL_TB_TOP.u_rank0.u_dram6.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Write Recovery =           6
+SAL_TB_TOP.u_rank0.u_dram6.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Power Down Mode = Fast Exit
+SAL_TB_TOP.u_rank0.u_dram6.cmd_task: at time 11250.0 ps INFO: Precharge All
+SAL_TB_TOP.u_rank0.u_dram6.cmd_task: at time 11250.0 ps INFO: Refresh  
+SAL_TB_TOP.u_rank0.u_dram6.cmd_task: at time 11250.0 ps INFO: Refresh  
+SAL_TB_TOP.u_rank0.u_dram6.cmd_task: at time 11250.0 ps INFO: Load Mode 0
+SAL_TB_TOP.u_rank0.u_dram6.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Burst Length =  4
+SAL_TB_TOP.u_rank0.u_dram6.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Burst Order = Sequential
+SAL_TB_TOP.u_rank0.u_dram6.cmd_task: at time 11250.0 ps INFO: Load Mode 0 CAS Latency =           5
+SAL_TB_TOP.u_rank0.u_dram6.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Test Mode = Normal
+SAL_TB_TOP.u_rank0.u_dram6.cmd_task: at time 11250.0 ps INFO: Load Mode 0 DLL Reset = Normal
+SAL_TB_TOP.u_rank0.u_dram6.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Write Recovery =           6
+SAL_TB_TOP.u_rank0.u_dram6.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Power Down Mode = Fast Exit
+SAL_TB_TOP.u_rank0.u_dram6.cmd_task: at time 11250.0 ps INFO: Load Mode 1
+SAL_TB_TOP.u_rank0.u_dram6.cmd_task: at time 11250.0 ps INFO: Load Mode 1 DLL Enable = Enabled
+SAL_TB_TOP.u_rank0.u_dram6.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Output Drive Strength = Full
+SAL_TB_TOP.u_rank0.u_dram6.cmd_task: at time 11250.0 ps INFO: Load Mode 1 ODT Rtt = Disabled
+SAL_TB_TOP.u_rank0.u_dram6.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Additive Latency =           0
+SAL_TB_TOP.u_rank0.u_dram6.cmd_task: at time 11250.0 ps INFO: Load Mode 1 OCD Program = OCD Default
+SAL_TB_TOP.u_rank0.u_dram6.cmd_task: at time 11250.0 ps INFO: Load Mode 1 DQS_N Enable = Enabled
+SAL_TB_TOP.u_rank0.u_dram6.cmd_task: at time 11250.0 ps INFO: Load Mode 1 RDQS Enable = Disabled
+SAL_TB_TOP.u_rank0.u_dram6.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Output Enable = Enabled
+SAL_TB_TOP.u_rank0.u_dram6.cmd_task: at time 11250.0 ps INFO: Load Mode 1
+SAL_TB_TOP.u_rank0.u_dram6.cmd_task: at time 11250.0 ps INFO: Load Mode 1 DLL Enable = Enabled
+SAL_TB_TOP.u_rank0.u_dram6.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Output Drive Strength = Full
+SAL_TB_TOP.u_rank0.u_dram6.cmd_task: at time 11250.0 ps INFO: Load Mode 1 ODT Rtt = Disabled
+SAL_TB_TOP.u_rank0.u_dram6.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Additive Latency =           0
+SAL_TB_TOP.u_rank0.u_dram6.cmd_task: at time 11250.0 ps INFO: Load Mode 1 OCD Program = OCD Exit
+SAL_TB_TOP.u_rank0.u_dram6.cmd_task: at time 11250.0 ps INFO: Load Mode 1 DQS_N Enable = Enabled
+SAL_TB_TOP.u_rank0.u_dram6.cmd_task: at time 11250.0 ps INFO: Load Mode 1 RDQS Enable = Disabled
+SAL_TB_TOP.u_rank0.u_dram6.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Output Enable = Enabled
+SAL_TB_TOP.u_rank0.u_dram6.cmd_task: at time 11250.0 ps INFO: Initialization Sequence is complete
+SAL_TB_TOP.u_rank0.u_dram6.cmd_task: at time 11250.0 ps INFO: Precharge Power Down Enter
+SAL_TB_TOP.u_rank0.u_dram7.initialize: at time 11250.0 ps INFO: Performing Initialization Sequence
+SAL_TB_TOP.u_rank0.u_dram7.cmd_task: at time 11250.0 ps INFO: Precharge All
+SAL_TB_TOP.u_rank0.u_dram7.cmd_task: at time 11250.0 ps INFO: Load Mode 3
+SAL_TB_TOP.u_rank0.u_dram7.cmd_task: at time 11250.0 ps INFO: Load Mode 2
+SAL_TB_TOP.u_rank0.u_dram7.cmd_task: at time 11250.0 ps INFO: Load Mode 2 High Temperature Self Refresh rate = 1X (0C-85C)
+SAL_TB_TOP.u_rank0.u_dram7.cmd_task: at time 11250.0 ps INFO: Load Mode 1
+SAL_TB_TOP.u_rank0.u_dram7.cmd_task: at time 11250.0 ps INFO: Load Mode 1 DLL Enable = Enabled
+SAL_TB_TOP.u_rank0.u_dram7.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Output Drive Strength = Full
+SAL_TB_TOP.u_rank0.u_dram7.cmd_task: at time 11250.0 ps INFO: Load Mode 1 ODT Rtt = Disabled
+SAL_TB_TOP.u_rank0.u_dram7.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Additive Latency =           0
+SAL_TB_TOP.u_rank0.u_dram7.cmd_task: at time 11250.0 ps INFO: Load Mode 1 OCD Program = OCD Exit
+SAL_TB_TOP.u_rank0.u_dram7.cmd_task: at time 11250.0 ps INFO: Load Mode 1 DQS_N Enable = Enabled
+SAL_TB_TOP.u_rank0.u_dram7.cmd_task: at time 11250.0 ps INFO: Load Mode 1 RDQS Enable = Disabled
+SAL_TB_TOP.u_rank0.u_dram7.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Output Enable = Enabled
+SAL_TB_TOP.u_rank0.u_dram7.cmd_task: at time 11250.0 ps INFO: Load Mode 0
+SAL_TB_TOP.u_rank0.u_dram7.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Burst Length =  4
+SAL_TB_TOP.u_rank0.u_dram7.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Burst Order = Sequential
+SAL_TB_TOP.u_rank0.u_dram7.cmd_task: at time 11250.0 ps INFO: Load Mode 0 CAS Latency =           5
+SAL_TB_TOP.u_rank0.u_dram7.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Test Mode = Normal
+SAL_TB_TOP.u_rank0.u_dram7.cmd_task: at time 11250.0 ps INFO: Load Mode 0 DLL Reset = Reset DLL
+SAL_TB_TOP.u_rank0.u_dram7.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Write Recovery =           6
+SAL_TB_TOP.u_rank0.u_dram7.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Power Down Mode = Fast Exit
+SAL_TB_TOP.u_rank0.u_dram7.cmd_task: at time 11250.0 ps INFO: Precharge All
+SAL_TB_TOP.u_rank0.u_dram7.cmd_task: at time 11250.0 ps INFO: Refresh  
+SAL_TB_TOP.u_rank0.u_dram7.cmd_task: at time 11250.0 ps INFO: Refresh  
+SAL_TB_TOP.u_rank0.u_dram7.cmd_task: at time 11250.0 ps INFO: Load Mode 0
+SAL_TB_TOP.u_rank0.u_dram7.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Burst Length =  4
+SAL_TB_TOP.u_rank0.u_dram7.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Burst Order = Sequential
+SAL_TB_TOP.u_rank0.u_dram7.cmd_task: at time 11250.0 ps INFO: Load Mode 0 CAS Latency =           5
+SAL_TB_TOP.u_rank0.u_dram7.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Test Mode = Normal
+SAL_TB_TOP.u_rank0.u_dram7.cmd_task: at time 11250.0 ps INFO: Load Mode 0 DLL Reset = Normal
+SAL_TB_TOP.u_rank0.u_dram7.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Write Recovery =           6
+SAL_TB_TOP.u_rank0.u_dram7.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Power Down Mode = Fast Exit
+SAL_TB_TOP.u_rank0.u_dram7.cmd_task: at time 11250.0 ps INFO: Load Mode 1
+SAL_TB_TOP.u_rank0.u_dram7.cmd_task: at time 11250.0 ps INFO: Load Mode 1 DLL Enable = Enabled
+SAL_TB_TOP.u_rank0.u_dram7.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Output Drive Strength = Full
+SAL_TB_TOP.u_rank0.u_dram7.cmd_task: at time 11250.0 ps INFO: Load Mode 1 ODT Rtt = Disabled
+SAL_TB_TOP.u_rank0.u_dram7.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Additive Latency =           0
+SAL_TB_TOP.u_rank0.u_dram7.cmd_task: at time 11250.0 ps INFO: Load Mode 1 OCD Program = OCD Default
+SAL_TB_TOP.u_rank0.u_dram7.cmd_task: at time 11250.0 ps INFO: Load Mode 1 DQS_N Enable = Enabled
+SAL_TB_TOP.u_rank0.u_dram7.cmd_task: at time 11250.0 ps INFO: Load Mode 1 RDQS Enable = Disabled
+SAL_TB_TOP.u_rank0.u_dram7.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Output Enable = Enabled
+SAL_TB_TOP.u_rank0.u_dram7.cmd_task: at time 11250.0 ps INFO: Load Mode 1
+SAL_TB_TOP.u_rank0.u_dram7.cmd_task: at time 11250.0 ps INFO: Load Mode 1 DLL Enable = Enabled
+SAL_TB_TOP.u_rank0.u_dram7.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Output Drive Strength = Full
+SAL_TB_TOP.u_rank0.u_dram7.cmd_task: at time 11250.0 ps INFO: Load Mode 1 ODT Rtt = Disabled
+SAL_TB_TOP.u_rank0.u_dram7.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Additive Latency =           0
+SAL_TB_TOP.u_rank0.u_dram7.cmd_task: at time 11250.0 ps INFO: Load Mode 1 OCD Program = OCD Exit
+SAL_TB_TOP.u_rank0.u_dram7.cmd_task: at time 11250.0 ps INFO: Load Mode 1 DQS_N Enable = Enabled
+SAL_TB_TOP.u_rank0.u_dram7.cmd_task: at time 11250.0 ps INFO: Load Mode 1 RDQS Enable = Disabled
+SAL_TB_TOP.u_rank0.u_dram7.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Output Enable = Enabled
+SAL_TB_TOP.u_rank0.u_dram7.cmd_task: at time 11250.0 ps INFO: Initialization Sequence is complete
+SAL_TB_TOP.u_rank0.u_dram7.cmd_task: at time 11250.0 ps INFO: Precharge Power Down Enter
+SAL_TB_TOP.u_rank1.u_dram0.initialize: at time 11250.0 ps INFO: Performing Initialization Sequence
+SAL_TB_TOP.u_rank1.u_dram0.cmd_task: at time 11250.0 ps INFO: Precharge All
+SAL_TB_TOP.u_rank1.u_dram0.cmd_task: at time 11250.0 ps INFO: Load Mode 3
+SAL_TB_TOP.u_rank1.u_dram0.cmd_task: at time 11250.0 ps INFO: Load Mode 2
+SAL_TB_TOP.u_rank1.u_dram0.cmd_task: at time 11250.0 ps INFO: Load Mode 2 High Temperature Self Refresh rate = 1X (0C-85C)
+SAL_TB_TOP.u_rank1.u_dram0.cmd_task: at time 11250.0 ps INFO: Load Mode 1
+SAL_TB_TOP.u_rank1.u_dram0.cmd_task: at time 11250.0 ps INFO: Load Mode 1 DLL Enable = Enabled
+SAL_TB_TOP.u_rank1.u_dram0.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Output Drive Strength = Full
+SAL_TB_TOP.u_rank1.u_dram0.cmd_task: at time 11250.0 ps INFO: Load Mode 1 ODT Rtt = Disabled
+SAL_TB_TOP.u_rank1.u_dram0.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Additive Latency =           0
+SAL_TB_TOP.u_rank1.u_dram0.cmd_task: at time 11250.0 ps INFO: Load Mode 1 OCD Program = OCD Exit
+SAL_TB_TOP.u_rank1.u_dram0.cmd_task: at time 11250.0 ps INFO: Load Mode 1 DQS_N Enable = Enabled
+SAL_TB_TOP.u_rank1.u_dram0.cmd_task: at time 11250.0 ps INFO: Load Mode 1 RDQS Enable = Disabled
+SAL_TB_TOP.u_rank1.u_dram0.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Output Enable = Enabled
+SAL_TB_TOP.u_rank1.u_dram0.cmd_task: at time 11250.0 ps INFO: Load Mode 0
+SAL_TB_TOP.u_rank1.u_dram0.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Burst Length =  4
+SAL_TB_TOP.u_rank1.u_dram0.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Burst Order = Sequential
+SAL_TB_TOP.u_rank1.u_dram0.cmd_task: at time 11250.0 ps INFO: Load Mode 0 CAS Latency =           5
+SAL_TB_TOP.u_rank1.u_dram0.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Test Mode = Normal
+SAL_TB_TOP.u_rank1.u_dram0.cmd_task: at time 11250.0 ps INFO: Load Mode 0 DLL Reset = Reset DLL
+SAL_TB_TOP.u_rank1.u_dram0.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Write Recovery =           6
+SAL_TB_TOP.u_rank1.u_dram0.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Power Down Mode = Fast Exit
+SAL_TB_TOP.u_rank1.u_dram0.cmd_task: at time 11250.0 ps INFO: Precharge All
+SAL_TB_TOP.u_rank1.u_dram0.cmd_task: at time 11250.0 ps INFO: Refresh  
+SAL_TB_TOP.u_rank1.u_dram0.cmd_task: at time 11250.0 ps INFO: Refresh  
+SAL_TB_TOP.u_rank1.u_dram0.cmd_task: at time 11250.0 ps INFO: Load Mode 0
+SAL_TB_TOP.u_rank1.u_dram0.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Burst Length =  4
+SAL_TB_TOP.u_rank1.u_dram0.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Burst Order = Sequential
+SAL_TB_TOP.u_rank1.u_dram0.cmd_task: at time 11250.0 ps INFO: Load Mode 0 CAS Latency =           5
+SAL_TB_TOP.u_rank1.u_dram0.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Test Mode = Normal
+SAL_TB_TOP.u_rank1.u_dram0.cmd_task: at time 11250.0 ps INFO: Load Mode 0 DLL Reset = Normal
+SAL_TB_TOP.u_rank1.u_dram0.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Write Recovery =           6
+SAL_TB_TOP.u_rank1.u_dram0.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Power Down Mode = Fast Exit
+SAL_TB_TOP.u_rank1.u_dram0.cmd_task: at time 11250.0 ps INFO: Load Mode 1
+SAL_TB_TOP.u_rank1.u_dram0.cmd_task: at time 11250.0 ps INFO: Load Mode 1 DLL Enable = Enabled
+SAL_TB_TOP.u_rank1.u_dram0.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Output Drive Strength = Full
+SAL_TB_TOP.u_rank1.u_dram0.cmd_task: at time 11250.0 ps INFO: Load Mode 1 ODT Rtt = Disabled
+SAL_TB_TOP.u_rank1.u_dram0.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Additive Latency =           0
+SAL_TB_TOP.u_rank1.u_dram0.cmd_task: at time 11250.0 ps INFO: Load Mode 1 OCD Program = OCD Default
+SAL_TB_TOP.u_rank1.u_dram0.cmd_task: at time 11250.0 ps INFO: Load Mode 1 DQS_N Enable = Enabled
+SAL_TB_TOP.u_rank1.u_dram0.cmd_task: at time 11250.0 ps INFO: Load Mode 1 RDQS Enable = Disabled
+SAL_TB_TOP.u_rank1.u_dram0.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Output Enable = Enabled
+SAL_TB_TOP.u_rank1.u_dram0.cmd_task: at time 11250.0 ps INFO: Load Mode 1
+SAL_TB_TOP.u_rank1.u_dram0.cmd_task: at time 11250.0 ps INFO: Load Mode 1 DLL Enable = Enabled
+SAL_TB_TOP.u_rank1.u_dram0.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Output Drive Strength = Full
+SAL_TB_TOP.u_rank1.u_dram0.cmd_task: at time 11250.0 ps INFO: Load Mode 1 ODT Rtt = Disabled
+SAL_TB_TOP.u_rank1.u_dram0.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Additive Latency =           0
+SAL_TB_TOP.u_rank1.u_dram0.cmd_task: at time 11250.0 ps INFO: Load Mode 1 OCD Program = OCD Exit
+SAL_TB_TOP.u_rank1.u_dram0.cmd_task: at time 11250.0 ps INFO: Load Mode 1 DQS_N Enable = Enabled
+SAL_TB_TOP.u_rank1.u_dram0.cmd_task: at time 11250.0 ps INFO: Load Mode 1 RDQS Enable = Disabled
+SAL_TB_TOP.u_rank1.u_dram0.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Output Enable = Enabled
+SAL_TB_TOP.u_rank1.u_dram0.cmd_task: at time 11250.0 ps INFO: Initialization Sequence is complete
+SAL_TB_TOP.u_rank1.u_dram0.cmd_task: at time 11250.0 ps INFO: Precharge Power Down Enter
+SAL_TB_TOP.u_rank1.u_dram1.initialize: at time 11250.0 ps INFO: Performing Initialization Sequence
+SAL_TB_TOP.u_rank1.u_dram1.cmd_task: at time 11250.0 ps INFO: Precharge All
+SAL_TB_TOP.u_rank1.u_dram1.cmd_task: at time 11250.0 ps INFO: Load Mode 3
+SAL_TB_TOP.u_rank1.u_dram1.cmd_task: at time 11250.0 ps INFO: Load Mode 2
+SAL_TB_TOP.u_rank1.u_dram1.cmd_task: at time 11250.0 ps INFO: Load Mode 2 High Temperature Self Refresh rate = 1X (0C-85C)
+SAL_TB_TOP.u_rank1.u_dram1.cmd_task: at time 11250.0 ps INFO: Load Mode 1
+SAL_TB_TOP.u_rank1.u_dram1.cmd_task: at time 11250.0 ps INFO: Load Mode 1 DLL Enable = Enabled
+SAL_TB_TOP.u_rank1.u_dram1.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Output Drive Strength = Full
+SAL_TB_TOP.u_rank1.u_dram1.cmd_task: at time 11250.0 ps INFO: Load Mode 1 ODT Rtt = Disabled
+SAL_TB_TOP.u_rank1.u_dram1.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Additive Latency =           0
+SAL_TB_TOP.u_rank1.u_dram1.cmd_task: at time 11250.0 ps INFO: Load Mode 1 OCD Program = OCD Exit
+SAL_TB_TOP.u_rank1.u_dram1.cmd_task: at time 11250.0 ps INFO: Load Mode 1 DQS_N Enable = Enabled
+SAL_TB_TOP.u_rank1.u_dram1.cmd_task: at time 11250.0 ps INFO: Load Mode 1 RDQS Enable = Disabled
+SAL_TB_TOP.u_rank1.u_dram1.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Output Enable = Enabled
+SAL_TB_TOP.u_rank1.u_dram1.cmd_task: at time 11250.0 ps INFO: Load Mode 0
+SAL_TB_TOP.u_rank1.u_dram1.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Burst Length =  4
+SAL_TB_TOP.u_rank1.u_dram1.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Burst Order = Sequential
+SAL_TB_TOP.u_rank1.u_dram1.cmd_task: at time 11250.0 ps INFO: Load Mode 0 CAS Latency =           5
+SAL_TB_TOP.u_rank1.u_dram1.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Test Mode = Normal
+SAL_TB_TOP.u_rank1.u_dram1.cmd_task: at time 11250.0 ps INFO: Load Mode 0 DLL Reset = Reset DLL
+SAL_TB_TOP.u_rank1.u_dram1.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Write Recovery =           6
+SAL_TB_TOP.u_rank1.u_dram1.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Power Down Mode = Fast Exit
+SAL_TB_TOP.u_rank1.u_dram1.cmd_task: at time 11250.0 ps INFO: Precharge All
+SAL_TB_TOP.u_rank1.u_dram1.cmd_task: at time 11250.0 ps INFO: Refresh  
+SAL_TB_TOP.u_rank1.u_dram1.cmd_task: at time 11250.0 ps INFO: Refresh  
+SAL_TB_TOP.u_rank1.u_dram1.cmd_task: at time 11250.0 ps INFO: Load Mode 0
+SAL_TB_TOP.u_rank1.u_dram1.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Burst Length =  4
+SAL_TB_TOP.u_rank1.u_dram1.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Burst Order = Sequential
+SAL_TB_TOP.u_rank1.u_dram1.cmd_task: at time 11250.0 ps INFO: Load Mode 0 CAS Latency =           5
+SAL_TB_TOP.u_rank1.u_dram1.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Test Mode = Normal
+SAL_TB_TOP.u_rank1.u_dram1.cmd_task: at time 11250.0 ps INFO: Load Mode 0 DLL Reset = Normal
+SAL_TB_TOP.u_rank1.u_dram1.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Write Recovery =           6
+SAL_TB_TOP.u_rank1.u_dram1.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Power Down Mode = Fast Exit
+SAL_TB_TOP.u_rank1.u_dram1.cmd_task: at time 11250.0 ps INFO: Load Mode 1
+SAL_TB_TOP.u_rank1.u_dram1.cmd_task: at time 11250.0 ps INFO: Load Mode 1 DLL Enable = Enabled
+SAL_TB_TOP.u_rank1.u_dram1.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Output Drive Strength = Full
+SAL_TB_TOP.u_rank1.u_dram1.cmd_task: at time 11250.0 ps INFO: Load Mode 1 ODT Rtt = Disabled
+SAL_TB_TOP.u_rank1.u_dram1.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Additive Latency =           0
+SAL_TB_TOP.u_rank1.u_dram1.cmd_task: at time 11250.0 ps INFO: Load Mode 1 OCD Program = OCD Default
+SAL_TB_TOP.u_rank1.u_dram1.cmd_task: at time 11250.0 ps INFO: Load Mode 1 DQS_N Enable = Enabled
+SAL_TB_TOP.u_rank1.u_dram1.cmd_task: at time 11250.0 ps INFO: Load Mode 1 RDQS Enable = Disabled
+SAL_TB_TOP.u_rank1.u_dram1.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Output Enable = Enabled
+SAL_TB_TOP.u_rank1.u_dram1.cmd_task: at time 11250.0 ps INFO: Load Mode 1
+SAL_TB_TOP.u_rank1.u_dram1.cmd_task: at time 11250.0 ps INFO: Load Mode 1 DLL Enable = Enabled
+SAL_TB_TOP.u_rank1.u_dram1.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Output Drive Strength = Full
+SAL_TB_TOP.u_rank1.u_dram1.cmd_task: at time 11250.0 ps INFO: Load Mode 1 ODT Rtt = Disabled
+SAL_TB_TOP.u_rank1.u_dram1.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Additive Latency =           0
+SAL_TB_TOP.u_rank1.u_dram1.cmd_task: at time 11250.0 ps INFO: Load Mode 1 OCD Program = OCD Exit
+SAL_TB_TOP.u_rank1.u_dram1.cmd_task: at time 11250.0 ps INFO: Load Mode 1 DQS_N Enable = Enabled
+SAL_TB_TOP.u_rank1.u_dram1.cmd_task: at time 11250.0 ps INFO: Load Mode 1 RDQS Enable = Disabled
+SAL_TB_TOP.u_rank1.u_dram1.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Output Enable = Enabled
+SAL_TB_TOP.u_rank1.u_dram1.cmd_task: at time 11250.0 ps INFO: Initialization Sequence is complete
+SAL_TB_TOP.u_rank1.u_dram1.cmd_task: at time 11250.0 ps INFO: Precharge Power Down Enter
+SAL_TB_TOP.u_rank1.u_dram2.initialize: at time 11250.0 ps INFO: Performing Initialization Sequence
+SAL_TB_TOP.u_rank1.u_dram2.cmd_task: at time 11250.0 ps INFO: Precharge All
+SAL_TB_TOP.u_rank1.u_dram2.cmd_task: at time 11250.0 ps INFO: Load Mode 3
+SAL_TB_TOP.u_rank1.u_dram2.cmd_task: at time 11250.0 ps INFO: Load Mode 2
+SAL_TB_TOP.u_rank1.u_dram2.cmd_task: at time 11250.0 ps INFO: Load Mode 2 High Temperature Self Refresh rate = 1X (0C-85C)
+SAL_TB_TOP.u_rank1.u_dram2.cmd_task: at time 11250.0 ps INFO: Load Mode 1
+SAL_TB_TOP.u_rank1.u_dram2.cmd_task: at time 11250.0 ps INFO: Load Mode 1 DLL Enable = Enabled
+SAL_TB_TOP.u_rank1.u_dram2.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Output Drive Strength = Full
+SAL_TB_TOP.u_rank1.u_dram2.cmd_task: at time 11250.0 ps INFO: Load Mode 1 ODT Rtt = Disabled
+SAL_TB_TOP.u_rank1.u_dram2.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Additive Latency =           0
+SAL_TB_TOP.u_rank1.u_dram2.cmd_task: at time 11250.0 ps INFO: Load Mode 1 OCD Program = OCD Exit
+SAL_TB_TOP.u_rank1.u_dram2.cmd_task: at time 11250.0 ps INFO: Load Mode 1 DQS_N Enable = Enabled
+SAL_TB_TOP.u_rank1.u_dram2.cmd_task: at time 11250.0 ps INFO: Load Mode 1 RDQS Enable = Disabled
+SAL_TB_TOP.u_rank1.u_dram2.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Output Enable = Enabled
+SAL_TB_TOP.u_rank1.u_dram2.cmd_task: at time 11250.0 ps INFO: Load Mode 0
+SAL_TB_TOP.u_rank1.u_dram2.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Burst Length =  4
+SAL_TB_TOP.u_rank1.u_dram2.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Burst Order = Sequential
+SAL_TB_TOP.u_rank1.u_dram2.cmd_task: at time 11250.0 ps INFO: Load Mode 0 CAS Latency =           5
+SAL_TB_TOP.u_rank1.u_dram2.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Test Mode = Normal
+SAL_TB_TOP.u_rank1.u_dram2.cmd_task: at time 11250.0 ps INFO: Load Mode 0 DLL Reset = Reset DLL
+SAL_TB_TOP.u_rank1.u_dram2.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Write Recovery =           6
+SAL_TB_TOP.u_rank1.u_dram2.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Power Down Mode = Fast Exit
+SAL_TB_TOP.u_rank1.u_dram2.cmd_task: at time 11250.0 ps INFO: Precharge All
+SAL_TB_TOP.u_rank1.u_dram2.cmd_task: at time 11250.0 ps INFO: Refresh  
+SAL_TB_TOP.u_rank1.u_dram2.cmd_task: at time 11250.0 ps INFO: Refresh  
+SAL_TB_TOP.u_rank1.u_dram2.cmd_task: at time 11250.0 ps INFO: Load Mode 0
+SAL_TB_TOP.u_rank1.u_dram2.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Burst Length =  4
+SAL_TB_TOP.u_rank1.u_dram2.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Burst Order = Sequential
+SAL_TB_TOP.u_rank1.u_dram2.cmd_task: at time 11250.0 ps INFO: Load Mode 0 CAS Latency =           5
+SAL_TB_TOP.u_rank1.u_dram2.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Test Mode = Normal
+SAL_TB_TOP.u_rank1.u_dram2.cmd_task: at time 11250.0 ps INFO: Load Mode 0 DLL Reset = Normal
+SAL_TB_TOP.u_rank1.u_dram2.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Write Recovery =           6
+SAL_TB_TOP.u_rank1.u_dram2.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Power Down Mode = Fast Exit
+SAL_TB_TOP.u_rank1.u_dram2.cmd_task: at time 11250.0 ps INFO: Load Mode 1
+SAL_TB_TOP.u_rank1.u_dram2.cmd_task: at time 11250.0 ps INFO: Load Mode 1 DLL Enable = Enabled
+SAL_TB_TOP.u_rank1.u_dram2.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Output Drive Strength = Full
+SAL_TB_TOP.u_rank1.u_dram2.cmd_task: at time 11250.0 ps INFO: Load Mode 1 ODT Rtt = Disabled
+SAL_TB_TOP.u_rank1.u_dram2.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Additive Latency =           0
+SAL_TB_TOP.u_rank1.u_dram2.cmd_task: at time 11250.0 ps INFO: Load Mode 1 OCD Program = OCD Default
+SAL_TB_TOP.u_rank1.u_dram2.cmd_task: at time 11250.0 ps INFO: Load Mode 1 DQS_N Enable = Enabled
+SAL_TB_TOP.u_rank1.u_dram2.cmd_task: at time 11250.0 ps INFO: Load Mode 1 RDQS Enable = Disabled
+SAL_TB_TOP.u_rank1.u_dram2.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Output Enable = Enabled
+SAL_TB_TOP.u_rank1.u_dram2.cmd_task: at time 11250.0 ps INFO: Load Mode 1
+SAL_TB_TOP.u_rank1.u_dram2.cmd_task: at time 11250.0 ps INFO: Load Mode 1 DLL Enable = Enabled
+SAL_TB_TOP.u_rank1.u_dram2.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Output Drive Strength = Full
+SAL_TB_TOP.u_rank1.u_dram2.cmd_task: at time 11250.0 ps INFO: Load Mode 1 ODT Rtt = Disabled
+SAL_TB_TOP.u_rank1.u_dram2.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Additive Latency =           0
+SAL_TB_TOP.u_rank1.u_dram2.cmd_task: at time 11250.0 ps INFO: Load Mode 1 OCD Program = OCD Exit
+SAL_TB_TOP.u_rank1.u_dram2.cmd_task: at time 11250.0 ps INFO: Load Mode 1 DQS_N Enable = Enabled
+SAL_TB_TOP.u_rank1.u_dram2.cmd_task: at time 11250.0 ps INFO: Load Mode 1 RDQS Enable = Disabled
+SAL_TB_TOP.u_rank1.u_dram2.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Output Enable = Enabled
+SAL_TB_TOP.u_rank1.u_dram2.cmd_task: at time 11250.0 ps INFO: Initialization Sequence is complete
+SAL_TB_TOP.u_rank1.u_dram2.cmd_task: at time 11250.0 ps INFO: Precharge Power Down Enter
+SAL_TB_TOP.u_rank1.u_dram3.initialize: at time 11250.0 ps INFO: Performing Initialization Sequence
+SAL_TB_TOP.u_rank1.u_dram3.cmd_task: at time 11250.0 ps INFO: Precharge All
+SAL_TB_TOP.u_rank1.u_dram3.cmd_task: at time 11250.0 ps INFO: Load Mode 3
+SAL_TB_TOP.u_rank1.u_dram3.cmd_task: at time 11250.0 ps INFO: Load Mode 2
+SAL_TB_TOP.u_rank1.u_dram3.cmd_task: at time 11250.0 ps INFO: Load Mode 2 High Temperature Self Refresh rate = 1X (0C-85C)
+SAL_TB_TOP.u_rank1.u_dram3.cmd_task: at time 11250.0 ps INFO: Load Mode 1
+SAL_TB_TOP.u_rank1.u_dram3.cmd_task: at time 11250.0 ps INFO: Load Mode 1 DLL Enable = Enabled
+SAL_TB_TOP.u_rank1.u_dram3.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Output Drive Strength = Full
+SAL_TB_TOP.u_rank1.u_dram3.cmd_task: at time 11250.0 ps INFO: Load Mode 1 ODT Rtt = Disabled
+SAL_TB_TOP.u_rank1.u_dram3.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Additive Latency =           0
+SAL_TB_TOP.u_rank1.u_dram3.cmd_task: at time 11250.0 ps INFO: Load Mode 1 OCD Program = OCD Exit
+SAL_TB_TOP.u_rank1.u_dram3.cmd_task: at time 11250.0 ps INFO: Load Mode 1 DQS_N Enable = Enabled
+SAL_TB_TOP.u_rank1.u_dram3.cmd_task: at time 11250.0 ps INFO: Load Mode 1 RDQS Enable = Disabled
+SAL_TB_TOP.u_rank1.u_dram3.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Output Enable = Enabled
+SAL_TB_TOP.u_rank1.u_dram3.cmd_task: at time 11250.0 ps INFO: Load Mode 0
+SAL_TB_TOP.u_rank1.u_dram3.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Burst Length =  4
+SAL_TB_TOP.u_rank1.u_dram3.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Burst Order = Sequential
+SAL_TB_TOP.u_rank1.u_dram3.cmd_task: at time 11250.0 ps INFO: Load Mode 0 CAS Latency =           5
+SAL_TB_TOP.u_rank1.u_dram3.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Test Mode = Normal
+SAL_TB_TOP.u_rank1.u_dram3.cmd_task: at time 11250.0 ps INFO: Load Mode 0 DLL Reset = Reset DLL
+SAL_TB_TOP.u_rank1.u_dram3.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Write Recovery =           6
+SAL_TB_TOP.u_rank1.u_dram3.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Power Down Mode = Fast Exit
+SAL_TB_TOP.u_rank1.u_dram3.cmd_task: at time 11250.0 ps INFO: Precharge All
+SAL_TB_TOP.u_rank1.u_dram3.cmd_task: at time 11250.0 ps INFO: Refresh  
+SAL_TB_TOP.u_rank1.u_dram3.cmd_task: at time 11250.0 ps INFO: Refresh  
+SAL_TB_TOP.u_rank1.u_dram3.cmd_task: at time 11250.0 ps INFO: Load Mode 0
+SAL_TB_TOP.u_rank1.u_dram3.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Burst Length =  4
+SAL_TB_TOP.u_rank1.u_dram3.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Burst Order = Sequential
+SAL_TB_TOP.u_rank1.u_dram3.cmd_task: at time 11250.0 ps INFO: Load Mode 0 CAS Latency =           5
+SAL_TB_TOP.u_rank1.u_dram3.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Test Mode = Normal
+SAL_TB_TOP.u_rank1.u_dram3.cmd_task: at time 11250.0 ps INFO: Load Mode 0 DLL Reset = Normal
+SAL_TB_TOP.u_rank1.u_dram3.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Write Recovery =           6
+SAL_TB_TOP.u_rank1.u_dram3.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Power Down Mode = Fast Exit
+SAL_TB_TOP.u_rank1.u_dram3.cmd_task: at time 11250.0 ps INFO: Load Mode 1
+SAL_TB_TOP.u_rank1.u_dram3.cmd_task: at time 11250.0 ps INFO: Load Mode 1 DLL Enable = Enabled
+SAL_TB_TOP.u_rank1.u_dram3.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Output Drive Strength = Full
+SAL_TB_TOP.u_rank1.u_dram3.cmd_task: at time 11250.0 ps INFO: Load Mode 1 ODT Rtt = Disabled
+SAL_TB_TOP.u_rank1.u_dram3.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Additive Latency =           0
+SAL_TB_TOP.u_rank1.u_dram3.cmd_task: at time 11250.0 ps INFO: Load Mode 1 OCD Program = OCD Default
+SAL_TB_TOP.u_rank1.u_dram3.cmd_task: at time 11250.0 ps INFO: Load Mode 1 DQS_N Enable = Enabled
+SAL_TB_TOP.u_rank1.u_dram3.cmd_task: at time 11250.0 ps INFO: Load Mode 1 RDQS Enable = Disabled
+SAL_TB_TOP.u_rank1.u_dram3.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Output Enable = Enabled
+SAL_TB_TOP.u_rank1.u_dram3.cmd_task: at time 11250.0 ps INFO: Load Mode 1
+SAL_TB_TOP.u_rank1.u_dram3.cmd_task: at time 11250.0 ps INFO: Load Mode 1 DLL Enable = Enabled
+SAL_TB_TOP.u_rank1.u_dram3.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Output Drive Strength = Full
+SAL_TB_TOP.u_rank1.u_dram3.cmd_task: at time 11250.0 ps INFO: Load Mode 1 ODT Rtt = Disabled
+SAL_TB_TOP.u_rank1.u_dram3.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Additive Latency =           0
+SAL_TB_TOP.u_rank1.u_dram3.cmd_task: at time 11250.0 ps INFO: Load Mode 1 OCD Program = OCD Exit
+SAL_TB_TOP.u_rank1.u_dram3.cmd_task: at time 11250.0 ps INFO: Load Mode 1 DQS_N Enable = Enabled
+SAL_TB_TOP.u_rank1.u_dram3.cmd_task: at time 11250.0 ps INFO: Load Mode 1 RDQS Enable = Disabled
+SAL_TB_TOP.u_rank1.u_dram3.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Output Enable = Enabled
+SAL_TB_TOP.u_rank1.u_dram3.cmd_task: at time 11250.0 ps INFO: Initialization Sequence is complete
+SAL_TB_TOP.u_rank1.u_dram3.cmd_task: at time 11250.0 ps INFO: Precharge Power Down Enter
+SAL_TB_TOP.u_rank1.u_dram4.initialize: at time 11250.0 ps INFO: Performing Initialization Sequence
+SAL_TB_TOP.u_rank1.u_dram4.cmd_task: at time 11250.0 ps INFO: Precharge All
+SAL_TB_TOP.u_rank1.u_dram4.cmd_task: at time 11250.0 ps INFO: Load Mode 3
+SAL_TB_TOP.u_rank1.u_dram4.cmd_task: at time 11250.0 ps INFO: Load Mode 2
+SAL_TB_TOP.u_rank1.u_dram4.cmd_task: at time 11250.0 ps INFO: Load Mode 2 High Temperature Self Refresh rate = 1X (0C-85C)
+SAL_TB_TOP.u_rank1.u_dram4.cmd_task: at time 11250.0 ps INFO: Load Mode 1
+SAL_TB_TOP.u_rank1.u_dram4.cmd_task: at time 11250.0 ps INFO: Load Mode 1 DLL Enable = Enabled
+SAL_TB_TOP.u_rank1.u_dram4.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Output Drive Strength = Full
+SAL_TB_TOP.u_rank1.u_dram4.cmd_task: at time 11250.0 ps INFO: Load Mode 1 ODT Rtt = Disabled
+SAL_TB_TOP.u_rank1.u_dram4.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Additive Latency =           0
+SAL_TB_TOP.u_rank1.u_dram4.cmd_task: at time 11250.0 ps INFO: Load Mode 1 OCD Program = OCD Exit
+SAL_TB_TOP.u_rank1.u_dram4.cmd_task: at time 11250.0 ps INFO: Load Mode 1 DQS_N Enable = Enabled
+SAL_TB_TOP.u_rank1.u_dram4.cmd_task: at time 11250.0 ps INFO: Load Mode 1 RDQS Enable = Disabled
+SAL_TB_TOP.u_rank1.u_dram4.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Output Enable = Enabled
+SAL_TB_TOP.u_rank1.u_dram4.cmd_task: at time 11250.0 ps INFO: Load Mode 0
+SAL_TB_TOP.u_rank1.u_dram4.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Burst Length =  4
+SAL_TB_TOP.u_rank1.u_dram4.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Burst Order = Sequential
+SAL_TB_TOP.u_rank1.u_dram4.cmd_task: at time 11250.0 ps INFO: Load Mode 0 CAS Latency =           5
+SAL_TB_TOP.u_rank1.u_dram4.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Test Mode = Normal
+SAL_TB_TOP.u_rank1.u_dram4.cmd_task: at time 11250.0 ps INFO: Load Mode 0 DLL Reset = Reset DLL
+SAL_TB_TOP.u_rank1.u_dram4.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Write Recovery =           6
+SAL_TB_TOP.u_rank1.u_dram4.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Power Down Mode = Fast Exit
+SAL_TB_TOP.u_rank1.u_dram4.cmd_task: at time 11250.0 ps INFO: Precharge All
+SAL_TB_TOP.u_rank1.u_dram4.cmd_task: at time 11250.0 ps INFO: Refresh  
+SAL_TB_TOP.u_rank1.u_dram4.cmd_task: at time 11250.0 ps INFO: Refresh  
+SAL_TB_TOP.u_rank1.u_dram4.cmd_task: at time 11250.0 ps INFO: Load Mode 0
+SAL_TB_TOP.u_rank1.u_dram4.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Burst Length =  4
+SAL_TB_TOP.u_rank1.u_dram4.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Burst Order = Sequential
+SAL_TB_TOP.u_rank1.u_dram4.cmd_task: at time 11250.0 ps INFO: Load Mode 0 CAS Latency =           5
+SAL_TB_TOP.u_rank1.u_dram4.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Test Mode = Normal
+SAL_TB_TOP.u_rank1.u_dram4.cmd_task: at time 11250.0 ps INFO: Load Mode 0 DLL Reset = Normal
+SAL_TB_TOP.u_rank1.u_dram4.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Write Recovery =           6
+SAL_TB_TOP.u_rank1.u_dram4.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Power Down Mode = Fast Exit
+SAL_TB_TOP.u_rank1.u_dram4.cmd_task: at time 11250.0 ps INFO: Load Mode 1
+SAL_TB_TOP.u_rank1.u_dram4.cmd_task: at time 11250.0 ps INFO: Load Mode 1 DLL Enable = Enabled
+SAL_TB_TOP.u_rank1.u_dram4.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Output Drive Strength = Full
+SAL_TB_TOP.u_rank1.u_dram4.cmd_task: at time 11250.0 ps INFO: Load Mode 1 ODT Rtt = Disabled
+SAL_TB_TOP.u_rank1.u_dram4.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Additive Latency =           0
+SAL_TB_TOP.u_rank1.u_dram4.cmd_task: at time 11250.0 ps INFO: Load Mode 1 OCD Program = OCD Default
+SAL_TB_TOP.u_rank1.u_dram4.cmd_task: at time 11250.0 ps INFO: Load Mode 1 DQS_N Enable = Enabled
+SAL_TB_TOP.u_rank1.u_dram4.cmd_task: at time 11250.0 ps INFO: Load Mode 1 RDQS Enable = Disabled
+SAL_TB_TOP.u_rank1.u_dram4.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Output Enable = Enabled
+SAL_TB_TOP.u_rank1.u_dram4.cmd_task: at time 11250.0 ps INFO: Load Mode 1
+SAL_TB_TOP.u_rank1.u_dram4.cmd_task: at time 11250.0 ps INFO: Load Mode 1 DLL Enable = Enabled
+SAL_TB_TOP.u_rank1.u_dram4.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Output Drive Strength = Full
+SAL_TB_TOP.u_rank1.u_dram4.cmd_task: at time 11250.0 ps INFO: Load Mode 1 ODT Rtt = Disabled
+SAL_TB_TOP.u_rank1.u_dram4.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Additive Latency =           0
+SAL_TB_TOP.u_rank1.u_dram4.cmd_task: at time 11250.0 ps INFO: Load Mode 1 OCD Program = OCD Exit
+SAL_TB_TOP.u_rank1.u_dram4.cmd_task: at time 11250.0 ps INFO: Load Mode 1 DQS_N Enable = Enabled
+SAL_TB_TOP.u_rank1.u_dram4.cmd_task: at time 11250.0 ps INFO: Load Mode 1 RDQS Enable = Disabled
+SAL_TB_TOP.u_rank1.u_dram4.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Output Enable = Enabled
+SAL_TB_TOP.u_rank1.u_dram4.cmd_task: at time 11250.0 ps INFO: Initialization Sequence is complete
+SAL_TB_TOP.u_rank1.u_dram4.cmd_task: at time 11250.0 ps INFO: Precharge Power Down Enter
+SAL_TB_TOP.u_rank1.u_dram5.initialize: at time 11250.0 ps INFO: Performing Initialization Sequence
+SAL_TB_TOP.u_rank1.u_dram5.cmd_task: at time 11250.0 ps INFO: Precharge All
+SAL_TB_TOP.u_rank1.u_dram5.cmd_task: at time 11250.0 ps INFO: Load Mode 3
+SAL_TB_TOP.u_rank1.u_dram5.cmd_task: at time 11250.0 ps INFO: Load Mode 2
+SAL_TB_TOP.u_rank1.u_dram5.cmd_task: at time 11250.0 ps INFO: Load Mode 2 High Temperature Self Refresh rate = 1X (0C-85C)
+SAL_TB_TOP.u_rank1.u_dram5.cmd_task: at time 11250.0 ps INFO: Load Mode 1
+SAL_TB_TOP.u_rank1.u_dram5.cmd_task: at time 11250.0 ps INFO: Load Mode 1 DLL Enable = Enabled
+SAL_TB_TOP.u_rank1.u_dram5.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Output Drive Strength = Full
+SAL_TB_TOP.u_rank1.u_dram5.cmd_task: at time 11250.0 ps INFO: Load Mode 1 ODT Rtt = Disabled
+SAL_TB_TOP.u_rank1.u_dram5.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Additive Latency =           0
+SAL_TB_TOP.u_rank1.u_dram5.cmd_task: at time 11250.0 ps INFO: Load Mode 1 OCD Program = OCD Exit
+SAL_TB_TOP.u_rank1.u_dram5.cmd_task: at time 11250.0 ps INFO: Load Mode 1 DQS_N Enable = Enabled
+SAL_TB_TOP.u_rank1.u_dram5.cmd_task: at time 11250.0 ps INFO: Load Mode 1 RDQS Enable = Disabled
+SAL_TB_TOP.u_rank1.u_dram5.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Output Enable = Enabled
+SAL_TB_TOP.u_rank1.u_dram5.cmd_task: at time 11250.0 ps INFO: Load Mode 0
+SAL_TB_TOP.u_rank1.u_dram5.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Burst Length =  4
+SAL_TB_TOP.u_rank1.u_dram5.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Burst Order = Sequential
+SAL_TB_TOP.u_rank1.u_dram5.cmd_task: at time 11250.0 ps INFO: Load Mode 0 CAS Latency =           5
+SAL_TB_TOP.u_rank1.u_dram5.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Test Mode = Normal
+SAL_TB_TOP.u_rank1.u_dram5.cmd_task: at time 11250.0 ps INFO: Load Mode 0 DLL Reset = Reset DLL
+SAL_TB_TOP.u_rank1.u_dram5.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Write Recovery =           6
+SAL_TB_TOP.u_rank1.u_dram5.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Power Down Mode = Fast Exit
+SAL_TB_TOP.u_rank1.u_dram5.cmd_task: at time 11250.0 ps INFO: Precharge All
+SAL_TB_TOP.u_rank1.u_dram5.cmd_task: at time 11250.0 ps INFO: Refresh  
+SAL_TB_TOP.u_rank1.u_dram5.cmd_task: at time 11250.0 ps INFO: Refresh  
+SAL_TB_TOP.u_rank1.u_dram5.cmd_task: at time 11250.0 ps INFO: Load Mode 0
+SAL_TB_TOP.u_rank1.u_dram5.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Burst Length =  4
+SAL_TB_TOP.u_rank1.u_dram5.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Burst Order = Sequential
+SAL_TB_TOP.u_rank1.u_dram5.cmd_task: at time 11250.0 ps INFO: Load Mode 0 CAS Latency =           5
+SAL_TB_TOP.u_rank1.u_dram5.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Test Mode = Normal
+SAL_TB_TOP.u_rank1.u_dram5.cmd_task: at time 11250.0 ps INFO: Load Mode 0 DLL Reset = Normal
+SAL_TB_TOP.u_rank1.u_dram5.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Write Recovery =           6
+SAL_TB_TOP.u_rank1.u_dram5.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Power Down Mode = Fast Exit
+SAL_TB_TOP.u_rank1.u_dram5.cmd_task: at time 11250.0 ps INFO: Load Mode 1
+SAL_TB_TOP.u_rank1.u_dram5.cmd_task: at time 11250.0 ps INFO: Load Mode 1 DLL Enable = Enabled
+SAL_TB_TOP.u_rank1.u_dram5.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Output Drive Strength = Full
+SAL_TB_TOP.u_rank1.u_dram5.cmd_task: at time 11250.0 ps INFO: Load Mode 1 ODT Rtt = Disabled
+SAL_TB_TOP.u_rank1.u_dram5.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Additive Latency =           0
+SAL_TB_TOP.u_rank1.u_dram5.cmd_task: at time 11250.0 ps INFO: Load Mode 1 OCD Program = OCD Default
+SAL_TB_TOP.u_rank1.u_dram5.cmd_task: at time 11250.0 ps INFO: Load Mode 1 DQS_N Enable = Enabled
+SAL_TB_TOP.u_rank1.u_dram5.cmd_task: at time 11250.0 ps INFO: Load Mode 1 RDQS Enable = Disabled
+SAL_TB_TOP.u_rank1.u_dram5.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Output Enable = Enabled
+SAL_TB_TOP.u_rank1.u_dram5.cmd_task: at time 11250.0 ps INFO: Load Mode 1
+SAL_TB_TOP.u_rank1.u_dram5.cmd_task: at time 11250.0 ps INFO: Load Mode 1 DLL Enable = Enabled
+SAL_TB_TOP.u_rank1.u_dram5.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Output Drive Strength = Full
+SAL_TB_TOP.u_rank1.u_dram5.cmd_task: at time 11250.0 ps INFO: Load Mode 1 ODT Rtt = Disabled
+SAL_TB_TOP.u_rank1.u_dram5.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Additive Latency =           0
+SAL_TB_TOP.u_rank1.u_dram5.cmd_task: at time 11250.0 ps INFO: Load Mode 1 OCD Program = OCD Exit
+SAL_TB_TOP.u_rank1.u_dram5.cmd_task: at time 11250.0 ps INFO: Load Mode 1 DQS_N Enable = Enabled
+SAL_TB_TOP.u_rank1.u_dram5.cmd_task: at time 11250.0 ps INFO: Load Mode 1 RDQS Enable = Disabled
+SAL_TB_TOP.u_rank1.u_dram5.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Output Enable = Enabled
+SAL_TB_TOP.u_rank1.u_dram5.cmd_task: at time 11250.0 ps INFO: Initialization Sequence is complete
+SAL_TB_TOP.u_rank1.u_dram5.cmd_task: at time 11250.0 ps INFO: Precharge Power Down Enter
+SAL_TB_TOP.u_rank1.u_dram6.initialize: at time 11250.0 ps INFO: Performing Initialization Sequence
+SAL_TB_TOP.u_rank1.u_dram6.cmd_task: at time 11250.0 ps INFO: Precharge All
+SAL_TB_TOP.u_rank1.u_dram6.cmd_task: at time 11250.0 ps INFO: Load Mode 3
+SAL_TB_TOP.u_rank1.u_dram6.cmd_task: at time 11250.0 ps INFO: Load Mode 2
+SAL_TB_TOP.u_rank1.u_dram6.cmd_task: at time 11250.0 ps INFO: Load Mode 2 High Temperature Self Refresh rate = 1X (0C-85C)
+SAL_TB_TOP.u_rank1.u_dram6.cmd_task: at time 11250.0 ps INFO: Load Mode 1
+SAL_TB_TOP.u_rank1.u_dram6.cmd_task: at time 11250.0 ps INFO: Load Mode 1 DLL Enable = Enabled
+SAL_TB_TOP.u_rank1.u_dram6.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Output Drive Strength = Full
+SAL_TB_TOP.u_rank1.u_dram6.cmd_task: at time 11250.0 ps INFO: Load Mode 1 ODT Rtt = Disabled
+SAL_TB_TOP.u_rank1.u_dram6.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Additive Latency =           0
+SAL_TB_TOP.u_rank1.u_dram6.cmd_task: at time 11250.0 ps INFO: Load Mode 1 OCD Program = OCD Exit
+SAL_TB_TOP.u_rank1.u_dram6.cmd_task: at time 11250.0 ps INFO: Load Mode 1 DQS_N Enable = Enabled
+SAL_TB_TOP.u_rank1.u_dram6.cmd_task: at time 11250.0 ps INFO: Load Mode 1 RDQS Enable = Disabled
+SAL_TB_TOP.u_rank1.u_dram6.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Output Enable = Enabled
+SAL_TB_TOP.u_rank1.u_dram6.cmd_task: at time 11250.0 ps INFO: Load Mode 0
+SAL_TB_TOP.u_rank1.u_dram6.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Burst Length =  4
+SAL_TB_TOP.u_rank1.u_dram6.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Burst Order = Sequential
+SAL_TB_TOP.u_rank1.u_dram6.cmd_task: at time 11250.0 ps INFO: Load Mode 0 CAS Latency =           5
+SAL_TB_TOP.u_rank1.u_dram6.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Test Mode = Normal
+SAL_TB_TOP.u_rank1.u_dram6.cmd_task: at time 11250.0 ps INFO: Load Mode 0 DLL Reset = Reset DLL
+SAL_TB_TOP.u_rank1.u_dram6.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Write Recovery =           6
+SAL_TB_TOP.u_rank1.u_dram6.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Power Down Mode = Fast Exit
+SAL_TB_TOP.u_rank1.u_dram6.cmd_task: at time 11250.0 ps INFO: Precharge All
+SAL_TB_TOP.u_rank1.u_dram6.cmd_task: at time 11250.0 ps INFO: Refresh  
+SAL_TB_TOP.u_rank1.u_dram6.cmd_task: at time 11250.0 ps INFO: Refresh  
+SAL_TB_TOP.u_rank1.u_dram6.cmd_task: at time 11250.0 ps INFO: Load Mode 0
+SAL_TB_TOP.u_rank1.u_dram6.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Burst Length =  4
+SAL_TB_TOP.u_rank1.u_dram6.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Burst Order = Sequential
+SAL_TB_TOP.u_rank1.u_dram6.cmd_task: at time 11250.0 ps INFO: Load Mode 0 CAS Latency =           5
+SAL_TB_TOP.u_rank1.u_dram6.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Test Mode = Normal
+SAL_TB_TOP.u_rank1.u_dram6.cmd_task: at time 11250.0 ps INFO: Load Mode 0 DLL Reset = Normal
+SAL_TB_TOP.u_rank1.u_dram6.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Write Recovery =           6
+SAL_TB_TOP.u_rank1.u_dram6.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Power Down Mode = Fast Exit
+SAL_TB_TOP.u_rank1.u_dram6.cmd_task: at time 11250.0 ps INFO: Load Mode 1
+SAL_TB_TOP.u_rank1.u_dram6.cmd_task: at time 11250.0 ps INFO: Load Mode 1 DLL Enable = Enabled
+SAL_TB_TOP.u_rank1.u_dram6.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Output Drive Strength = Full
+SAL_TB_TOP.u_rank1.u_dram6.cmd_task: at time 11250.0 ps INFO: Load Mode 1 ODT Rtt = Disabled
+SAL_TB_TOP.u_rank1.u_dram6.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Additive Latency =           0
+SAL_TB_TOP.u_rank1.u_dram6.cmd_task: at time 11250.0 ps INFO: Load Mode 1 OCD Program = OCD Default
+SAL_TB_TOP.u_rank1.u_dram6.cmd_task: at time 11250.0 ps INFO: Load Mode 1 DQS_N Enable = Enabled
+SAL_TB_TOP.u_rank1.u_dram6.cmd_task: at time 11250.0 ps INFO: Load Mode 1 RDQS Enable = Disabled
+SAL_TB_TOP.u_rank1.u_dram6.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Output Enable = Enabled
+SAL_TB_TOP.u_rank1.u_dram6.cmd_task: at time 11250.0 ps INFO: Load Mode 1
+SAL_TB_TOP.u_rank1.u_dram6.cmd_task: at time 11250.0 ps INFO: Load Mode 1 DLL Enable = Enabled
+SAL_TB_TOP.u_rank1.u_dram6.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Output Drive Strength = Full
+SAL_TB_TOP.u_rank1.u_dram6.cmd_task: at time 11250.0 ps INFO: Load Mode 1 ODT Rtt = Disabled
+SAL_TB_TOP.u_rank1.u_dram6.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Additive Latency =           0
+SAL_TB_TOP.u_rank1.u_dram6.cmd_task: at time 11250.0 ps INFO: Load Mode 1 OCD Program = OCD Exit
+SAL_TB_TOP.u_rank1.u_dram6.cmd_task: at time 11250.0 ps INFO: Load Mode 1 DQS_N Enable = Enabled
+SAL_TB_TOP.u_rank1.u_dram6.cmd_task: at time 11250.0 ps INFO: Load Mode 1 RDQS Enable = Disabled
+SAL_TB_TOP.u_rank1.u_dram6.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Output Enable = Enabled
+SAL_TB_TOP.u_rank1.u_dram6.cmd_task: at time 11250.0 ps INFO: Initialization Sequence is complete
+SAL_TB_TOP.u_rank1.u_dram6.cmd_task: at time 11250.0 ps INFO: Precharge Power Down Enter
+SAL_TB_TOP.u_rank1.u_dram7.initialize: at time 11250.0 ps INFO: Performing Initialization Sequence
+SAL_TB_TOP.u_rank1.u_dram7.cmd_task: at time 11250.0 ps INFO: Precharge All
+SAL_TB_TOP.u_rank1.u_dram7.cmd_task: at time 11250.0 ps INFO: Load Mode 3
+SAL_TB_TOP.u_rank1.u_dram7.cmd_task: at time 11250.0 ps INFO: Load Mode 2
+SAL_TB_TOP.u_rank1.u_dram7.cmd_task: at time 11250.0 ps INFO: Load Mode 2 High Temperature Self Refresh rate = 1X (0C-85C)
+SAL_TB_TOP.u_rank1.u_dram7.cmd_task: at time 11250.0 ps INFO: Load Mode 1
+SAL_TB_TOP.u_rank1.u_dram7.cmd_task: at time 11250.0 ps INFO: Load Mode 1 DLL Enable = Enabled
+SAL_TB_TOP.u_rank1.u_dram7.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Output Drive Strength = Full
+SAL_TB_TOP.u_rank1.u_dram7.cmd_task: at time 11250.0 ps INFO: Load Mode 1 ODT Rtt = Disabled
+SAL_TB_TOP.u_rank1.u_dram7.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Additive Latency =           0
+SAL_TB_TOP.u_rank1.u_dram7.cmd_task: at time 11250.0 ps INFO: Load Mode 1 OCD Program = OCD Exit
+SAL_TB_TOP.u_rank1.u_dram7.cmd_task: at time 11250.0 ps INFO: Load Mode 1 DQS_N Enable = Enabled
+SAL_TB_TOP.u_rank1.u_dram7.cmd_task: at time 11250.0 ps INFO: Load Mode 1 RDQS Enable = Disabled
+SAL_TB_TOP.u_rank1.u_dram7.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Output Enable = Enabled
+SAL_TB_TOP.u_rank1.u_dram7.cmd_task: at time 11250.0 ps INFO: Load Mode 0
+SAL_TB_TOP.u_rank1.u_dram7.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Burst Length =  4
+SAL_TB_TOP.u_rank1.u_dram7.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Burst Order = Sequential
+SAL_TB_TOP.u_rank1.u_dram7.cmd_task: at time 11250.0 ps INFO: Load Mode 0 CAS Latency =           5
+SAL_TB_TOP.u_rank1.u_dram7.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Test Mode = Normal
+SAL_TB_TOP.u_rank1.u_dram7.cmd_task: at time 11250.0 ps INFO: Load Mode 0 DLL Reset = Reset DLL
+SAL_TB_TOP.u_rank1.u_dram7.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Write Recovery =           6
+SAL_TB_TOP.u_rank1.u_dram7.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Power Down Mode = Fast Exit
+SAL_TB_TOP.u_rank1.u_dram7.cmd_task: at time 11250.0 ps INFO: Precharge All
+SAL_TB_TOP.u_rank1.u_dram7.cmd_task: at time 11250.0 ps INFO: Refresh  
+SAL_TB_TOP.u_rank1.u_dram7.cmd_task: at time 11250.0 ps INFO: Refresh  
+SAL_TB_TOP.u_rank1.u_dram7.cmd_task: at time 11250.0 ps INFO: Load Mode 0
+SAL_TB_TOP.u_rank1.u_dram7.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Burst Length =  4
+SAL_TB_TOP.u_rank1.u_dram7.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Burst Order = Sequential
+SAL_TB_TOP.u_rank1.u_dram7.cmd_task: at time 11250.0 ps INFO: Load Mode 0 CAS Latency =           5
+SAL_TB_TOP.u_rank1.u_dram7.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Test Mode = Normal
+SAL_TB_TOP.u_rank1.u_dram7.cmd_task: at time 11250.0 ps INFO: Load Mode 0 DLL Reset = Normal
+SAL_TB_TOP.u_rank1.u_dram7.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Write Recovery =           6
+SAL_TB_TOP.u_rank1.u_dram7.cmd_task: at time 11250.0 ps INFO: Load Mode 0 Power Down Mode = Fast Exit
+SAL_TB_TOP.u_rank1.u_dram7.cmd_task: at time 11250.0 ps INFO: Load Mode 1
+SAL_TB_TOP.u_rank1.u_dram7.cmd_task: at time 11250.0 ps INFO: Load Mode 1 DLL Enable = Enabled
+SAL_TB_TOP.u_rank1.u_dram7.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Output Drive Strength = Full
+SAL_TB_TOP.u_rank1.u_dram7.cmd_task: at time 11250.0 ps INFO: Load Mode 1 ODT Rtt = Disabled
+SAL_TB_TOP.u_rank1.u_dram7.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Additive Latency =           0
+SAL_TB_TOP.u_rank1.u_dram7.cmd_task: at time 11250.0 ps INFO: Load Mode 1 OCD Program = OCD Default
+SAL_TB_TOP.u_rank1.u_dram7.cmd_task: at time 11250.0 ps INFO: Load Mode 1 DQS_N Enable = Enabled
+SAL_TB_TOP.u_rank1.u_dram7.cmd_task: at time 11250.0 ps INFO: Load Mode 1 RDQS Enable = Disabled
+SAL_TB_TOP.u_rank1.u_dram7.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Output Enable = Enabled
+SAL_TB_TOP.u_rank1.u_dram7.cmd_task: at time 11250.0 ps INFO: Load Mode 1
+SAL_TB_TOP.u_rank1.u_dram7.cmd_task: at time 11250.0 ps INFO: Load Mode 1 DLL Enable = Enabled
+SAL_TB_TOP.u_rank1.u_dram7.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Output Drive Strength = Full
+SAL_TB_TOP.u_rank1.u_dram7.cmd_task: at time 11250.0 ps INFO: Load Mode 1 ODT Rtt = Disabled
+SAL_TB_TOP.u_rank1.u_dram7.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Additive Latency =           0
+SAL_TB_TOP.u_rank1.u_dram7.cmd_task: at time 11250.0 ps INFO: Load Mode 1 OCD Program = OCD Exit
+SAL_TB_TOP.u_rank1.u_dram7.cmd_task: at time 11250.0 ps INFO: Load Mode 1 DQS_N Enable = Enabled
+SAL_TB_TOP.u_rank1.u_dram7.cmd_task: at time 11250.0 ps INFO: Load Mode 1 RDQS Enable = Disabled
+SAL_TB_TOP.u_rank1.u_dram7.cmd_task: at time 11250.0 ps INFO: Load Mode 1 Output Enable = Enabled
+SAL_TB_TOP.u_rank1.u_dram7.cmd_task: at time 11250.0 ps INFO: Initialization Sequence is complete
+SAL_TB_TOP.u_rank1.u_dram7.cmd_task: at time 11250.0 ps INFO: Precharge Power Down Enter
+SAL_TB_TOP.u_rank0.u_dram0.cmd_task: at time 11250.0 ps INFO: Power Down Exit
+SAL_TB_TOP.u_rank0.u_dram1.cmd_task: at time 11250.0 ps INFO: Power Down Exit
+SAL_TB_TOP.u_rank0.u_dram2.cmd_task: at time 11250.0 ps INFO: Power Down Exit
+SAL_TB_TOP.u_rank0.u_dram3.cmd_task: at time 11250.0 ps INFO: Power Down Exit
+SAL_TB_TOP.u_rank0.u_dram4.cmd_task: at time 11250.0 ps INFO: Power Down Exit
+SAL_TB_TOP.u_rank0.u_dram5.cmd_task: at time 11250.0 ps INFO: Power Down Exit
+SAL_TB_TOP.u_rank0.u_dram6.cmd_task: at time 11250.0 ps INFO: Power Down Exit
+SAL_TB_TOP.u_rank0.u_dram7.cmd_task: at time 11250.0 ps INFO: Power Down Exit
+SAL_TB_TOP.u_rank1.u_dram0.cmd_task: at time 11250.0 ps INFO: Power Down Exit
+SAL_TB_TOP.u_rank1.u_dram1.cmd_task: at time 11250.0 ps INFO: Power Down Exit
+SAL_TB_TOP.u_rank1.u_dram2.cmd_task: at time 11250.0 ps INFO: Power Down Exit
+SAL_TB_TOP.u_rank1.u_dram3.cmd_task: at time 11250.0 ps INFO: Power Down Exit
+SAL_TB_TOP.u_rank1.u_dram4.cmd_task: at time 11250.0 ps INFO: Power Down Exit
+SAL_TB_TOP.u_rank1.u_dram5.cmd_task: at time 11250.0 ps INFO: Power Down Exit
+SAL_TB_TOP.u_rank1.u_dram6.cmd_task: at time 11250.0 ps INFO: Power Down Exit
+SAL_TB_TOP.u_rank1.u_dram7.cmd_task: at time 11250.0 ps INFO: Power Down Exit
+SAL_TB_TOP.u_rank0.u_dram0.cmd_task: at time 643750.0 ps INFO: Activate  bank 0 row 0000
+SAL_TB_TOP.u_rank0.u_dram1.cmd_task: at time 643750.0 ps INFO: Activate  bank 0 row 0000
+SAL_TB_TOP.u_rank0.u_dram2.cmd_task: at time 643750.0 ps INFO: Activate  bank 0 row 0000
+SAL_TB_TOP.u_rank0.u_dram3.cmd_task: at time 643750.0 ps INFO: Activate  bank 0 row 0000
+SAL_TB_TOP.u_rank0.u_dram4.cmd_task: at time 643750.0 ps INFO: Activate  bank 0 row 0000
+SAL_TB_TOP.u_rank0.u_dram5.cmd_task: at time 643750.0 ps INFO: Activate  bank 0 row 0000
+SAL_TB_TOP.u_rank0.u_dram6.cmd_task: at time 643750.0 ps INFO: Activate  bank 0 row 0000
+SAL_TB_TOP.u_rank0.u_dram7.cmd_task: at time 643750.0 ps INFO: Activate  bank 0 row 0000
+SAL_TB_TOP.u_rank0.u_dram0.cmd_task: at time 658750.0 ps INFO: Write     bank 0 col 3fc, auto precharge 0
+SAL_TB_TOP.u_rank0.u_dram1.cmd_task: at time 658750.0 ps INFO: Write     bank 0 col 3fc, auto precharge 0
+SAL_TB_TOP.u_rank0.u_dram2.cmd_task: at time 658750.0 ps INFO: Write     bank 0 col 3fc, auto precharge 0
+SAL_TB_TOP.u_rank0.u_dram3.cmd_task: at time 658750.0 ps INFO: Write     bank 0 col 3fc, auto precharge 0
+SAL_TB_TOP.u_rank0.u_dram4.cmd_task: at time 658750.0 ps INFO: Write     bank 0 col 3fc, auto precharge 0
+SAL_TB_TOP.u_rank0.u_dram5.cmd_task: at time 658750.0 ps INFO: Write     bank 0 col 3fc, auto precharge 0
+SAL_TB_TOP.u_rank0.u_dram6.cmd_task: at time 658750.0 ps INFO: Write     bank 0 col 3fc, auto precharge 0
+SAL_TB_TOP.u_rank0.u_dram7.cmd_task: at time 658750.0 ps INFO: Write     bank 0 col 3fc, auto precharge 0
+SAL_TB_TOP.u_rank0.u_dram0.cmd_task: at time 666250.0 ps INFO: Write     bank 0 col 001, auto precharge 0
+SAL_TB_TOP.u_rank0.u_dram1.cmd_task: at time 666250.0 ps INFO: Write     bank 0 col 001, auto precharge 0
+SAL_TB_TOP.u_rank0.u_dram2.cmd_task: at time 666250.0 ps INFO: Write     bank 0 col 001, auto precharge 0
+SAL_TB_TOP.u_rank0.u_dram3.cmd_task: at time 666250.0 ps INFO: Write     bank 0 col 001, auto precharge 0
+SAL_TB_TOP.u_rank0.u_dram4.cmd_task: at time 666250.0 ps INFO: Write     bank 0 col 001, auto precharge 0
+SAL_TB_TOP.u_rank0.u_dram5.cmd_task: at time 666250.0 ps INFO: Write     bank 0 col 001, auto precharge 0
+SAL_TB_TOP.u_rank0.u_dram6.cmd_task: at time 666250.0 ps INFO: Write     bank 0 col 001, auto precharge 0
+SAL_TB_TOP.u_rank0.u_dram7.cmd_task: at time 666250.0 ps INFO: Write     bank 0 col 001, auto precharge 0
+SAL_TB_TOP.u_rank0.u_dram0.cmd_task: at time 668750.0 ps INFO: Activate  bank 1 row 0000
+SAL_TB_TOP.u_rank0.u_dram1.cmd_task: at time 668750.0 ps INFO: Activate  bank 1 row 0000
+SAL_TB_TOP.u_rank0.u_dram2.cmd_task: at time 668750.0 ps INFO: Activate  bank 1 row 0000
+SAL_TB_TOP.u_rank0.u_dram3.cmd_task: at time 668750.0 ps INFO: Activate  bank 1 row 0000
+SAL_TB_TOP.u_rank0.u_dram4.cmd_task: at time 668750.0 ps INFO: Activate  bank 1 row 0000
+SAL_TB_TOP.u_rank0.u_dram5.cmd_task: at time 668750.0 ps INFO: Activate  bank 1 row 0000
+SAL_TB_TOP.u_rank0.u_dram6.cmd_task: at time 668750.0 ps INFO: Activate  bank 1 row 0000
+SAL_TB_TOP.u_rank0.u_dram7.cmd_task: at time 668750.0 ps INFO: Activate  bank 1 row 0000
+SAL_TB_TOP.u_rank0.u_dram0.data_task: at time 670000.0 ps INFO: WRITE @ DQS= bank = 0 row = 0000 col = 000003fc data = ef
+SAL_TB_TOP.u_rank0.u_dram1.data_task: at time 670000.0 ps INFO: WRITE @ DQS= bank = 0 row = 0000 col = 000003fc data = be
+SAL_TB_TOP.u_rank0.u_dram2.data_task: at time 670000.0 ps INFO: WRITE @ DQS= bank = 0 row = 0000 col = 000003fc data = ad
+SAL_TB_TOP.u_rank0.u_dram3.data_task: at time 670000.0 ps INFO: WRITE @ DQS= bank = 0 row = 0000 col = 000003fc data = de
+SAL_TB_TOP.u_rank0.u_dram4.data_task: at time 670000.0 ps INFO: WRITE @ DQS= bank = 0 row = 0000 col = 000003fc data = ef
+SAL_TB_TOP.u_rank0.u_dram5.data_task: at time 670000.0 ps INFO: WRITE @ DQS= bank = 0 row = 0000 col = 000003fc data = be
+SAL_TB_TOP.u_rank0.u_dram6.data_task: at time 670000.0 ps INFO: WRITE @ DQS= bank = 0 row = 0000 col = 000003fc data = ad
+SAL_TB_TOP.u_rank0.u_dram7.data_task: at time 670000.0 ps INFO: WRITE @ DQS= bank = 0 row = 0000 col = 000003fc data = de
+SAL_TB_TOP.u_rank0.u_dram0.data_task: at time 671250.0 ps INFO: WRITE @ DQS= bank = 0 row = 0000 col = 000003fd data = ef
+SAL_TB_TOP.u_rank0.u_dram1.data_task: at time 671250.0 ps INFO: WRITE @ DQS= bank = 0 row = 0000 col = 000003fd data = be
+SAL_TB_TOP.u_rank0.u_dram2.data_task: at time 671250.0 ps INFO: WRITE @ DQS= bank = 0 row = 0000 col = 000003fd data = ad
+SAL_TB_TOP.u_rank0.u_dram3.data_task: at time 671250.0 ps INFO: WRITE @ DQS= bank = 0 row = 0000 col = 000003fd data = de
+SAL_TB_TOP.u_rank0.u_dram4.data_task: at time 671250.0 ps INFO: WRITE @ DQS= bank = 0 row = 0000 col = 000003fd data = ef
+SAL_TB_TOP.u_rank0.u_dram5.data_task: at time 671250.0 ps INFO: WRITE @ DQS= bank = 0 row = 0000 col = 000003fd data = be
+SAL_TB_TOP.u_rank0.u_dram6.data_task: at time 671250.0 ps INFO: WRITE @ DQS= bank = 0 row = 0000 col = 000003fd data = ad
+SAL_TB_TOP.u_rank0.u_dram7.data_task: at time 671250.0 ps INFO: WRITE @ DQS= bank = 0 row = 0000 col = 000003fd data = de
+SAL_TB_TOP.u_rank0.u_dram0.data_task: at time 672500.0 ps INFO: WRITE @ DQS= bank = 0 row = 0000 col = 000003fe data = ef
+SAL_TB_TOP.u_rank0.u_dram1.data_task: at time 672500.0 ps INFO: WRITE @ DQS= bank = 0 row = 0000 col = 000003fe data = be
+SAL_TB_TOP.u_rank0.u_dram2.data_task: at time 672500.0 ps INFO: WRITE @ DQS= bank = 0 row = 0000 col = 000003fe data = ad
+SAL_TB_TOP.u_rank0.u_dram3.data_task: at time 672500.0 ps INFO: WRITE @ DQS= bank = 0 row = 0000 col = 000003fe data = de
+SAL_TB_TOP.u_rank0.u_dram4.data_task: at time 672500.0 ps INFO: WRITE @ DQS= bank = 0 row = 0000 col = 000003fe data = ef
+SAL_TB_TOP.u_rank0.u_dram5.data_task: at time 672500.0 ps INFO: WRITE @ DQS= bank = 0 row = 0000 col = 000003fe data = be
+SAL_TB_TOP.u_rank0.u_dram6.data_task: at time 672500.0 ps INFO: WRITE @ DQS= bank = 0 row = 0000 col = 000003fe data = ad
+SAL_TB_TOP.u_rank0.u_dram7.data_task: at time 672500.0 ps INFO: WRITE @ DQS= bank = 0 row = 0000 col = 000003fe data = de
+SAL_TB_TOP.u_rank0.u_dram0.data_task: at time 673750.0 ps INFO: WRITE @ DQS= bank = 0 row = 0000 col = 000003ff data = ef
+SAL_TB_TOP.u_rank0.u_dram1.data_task: at time 673750.0 ps INFO: WRITE @ DQS= bank = 0 row = 0000 col = 000003ff data = be
+SAL_TB_TOP.u_rank0.u_dram2.data_task: at time 673750.0 ps INFO: WRITE @ DQS= bank = 0 row = 0000 col = 000003ff data = ad
+SAL_TB_TOP.u_rank0.u_dram3.data_task: at time 673750.0 ps INFO: WRITE @ DQS= bank = 0 row = 0000 col = 000003ff data = de
+SAL_TB_TOP.u_rank0.u_dram4.data_task: at time 673750.0 ps INFO: WRITE @ DQS= bank = 0 row = 0000 col = 000003ff data = ef
+SAL_TB_TOP.u_rank0.u_dram5.data_task: at time 673750.0 ps INFO: WRITE @ DQS= bank = 0 row = 0000 col = 000003ff data = be
+SAL_TB_TOP.u_rank0.u_dram6.data_task: at time 673750.0 ps INFO: WRITE @ DQS= bank = 0 row = 0000 col = 000003ff data = ad
+SAL_TB_TOP.u_rank0.u_dram7.data_task: at time 673750.0 ps INFO: WRITE @ DQS= bank = 0 row = 0000 col = 000003ff data = de
+SAL_TB_TOP.u_rank0.u_dram0.cmd_task: at time 676250.0 ps INFO: Activate  bank 2 row 0000
+SAL_TB_TOP.u_rank0.u_dram1.cmd_task: at time 676250.0 ps INFO: Activate  bank 2 row 0000
+SAL_TB_TOP.u_rank0.u_dram2.cmd_task: at time 676250.0 ps INFO: Activate  bank 2 row 0000
+SAL_TB_TOP.u_rank0.u_dram3.cmd_task: at time 676250.0 ps INFO: Activate  bank 2 row 0000
+SAL_TB_TOP.u_rank0.u_dram4.cmd_task: at time 676250.0 ps INFO: Activate  bank 2 row 0000
+SAL_TB_TOP.u_rank0.u_dram5.cmd_task: at time 676250.0 ps INFO: Activate  bank 2 row 0000
+SAL_TB_TOP.u_rank0.u_dram6.cmd_task: at time 676250.0 ps INFO: Activate  bank 2 row 0000
+SAL_TB_TOP.u_rank0.u_dram7.cmd_task: at time 676250.0 ps INFO: Activate  bank 2 row 0000
+SAL_TB_TOP.u_rank0.u_dram0.data_task: at time 677500.0 ps INFO: WRITE @ DQS= bank = 0 row = 0000 col = 00000001 data = 22
+SAL_TB_TOP.u_rank0.u_dram1.data_task: at time 677500.0 ps INFO: WRITE @ DQS= bank = 0 row = 0000 col = 00000001 data = 22
+SAL_TB_TOP.u_rank0.u_dram2.data_task: at time 677500.0 ps INFO: WRITE @ DQS= bank = 0 row = 0000 col = 00000001 data = 22
+SAL_TB_TOP.u_rank0.u_dram3.data_task: at time 677500.0 ps INFO: WRITE @ DQS= bank = 0 row = 0000 col = 00000001 data = 22
+SAL_TB_TOP.u_rank0.u_dram4.data_task: at time 677500.0 ps INFO: WRITE @ DQS= bank = 0 row = 0000 col = 00000001 data = 11
+SAL_TB_TOP.u_rank0.u_dram5.data_task: at time 677500.0 ps INFO: WRITE @ DQS= bank = 0 row = 0000 col = 00000001 data = 11
+SAL_TB_TOP.u_rank0.u_dram6.data_task: at time 677500.0 ps INFO: WRITE @ DQS= bank = 0 row = 0000 col = 00000001 data = 11
+SAL_TB_TOP.u_rank0.u_dram7.data_task: at time 677500.0 ps INFO: WRITE @ DQS= bank = 0 row = 0000 col = 00000001 data = 11
+SAL_TB_TOP.u_rank0.u_dram0.data_task: at time 678750.0 ps INFO: WRITE @ DQS= bank = 0 row = 0000 col = 00000002 data = 44
+SAL_TB_TOP.u_rank0.u_dram1.data_task: at time 678750.0 ps INFO: WRITE @ DQS= bank = 0 row = 0000 col = 00000002 data = 44
+SAL_TB_TOP.u_rank0.u_dram2.data_task: at time 678750.0 ps INFO: WRITE @ DQS= bank = 0 row = 0000 col = 00000002 data = 44
+SAL_TB_TOP.u_rank0.u_dram3.data_task: at time 678750.0 ps INFO: WRITE @ DQS= bank = 0 row = 0000 col = 00000002 data = 44
+SAL_TB_TOP.u_rank0.u_dram4.data_task: at time 678750.0 ps INFO: WRITE @ DQS= bank = 0 row = 0000 col = 00000002 data = 33
+SAL_TB_TOP.u_rank0.u_dram5.data_task: at time 678750.0 ps INFO: WRITE @ DQS= bank = 0 row = 0000 col = 00000002 data = 33
+SAL_TB_TOP.u_rank0.u_dram6.data_task: at time 678750.0 ps INFO: WRITE @ DQS= bank = 0 row = 0000 col = 00000002 data = 33
+SAL_TB_TOP.u_rank0.u_dram7.data_task: at time 678750.0 ps INFO: WRITE @ DQS= bank = 0 row = 0000 col = 00000002 data = 33
+SAL_TB_TOP.u_rank0.u_dram0.data_task: at time 680000.0 ps INFO: WRITE @ DQS= bank = 0 row = 0000 col = 00000003 data = 66
+SAL_TB_TOP.u_rank0.u_dram1.data_task: at time 680000.0 ps INFO: WRITE @ DQS= bank = 0 row = 0000 col = 00000003 data = 66
+SAL_TB_TOP.u_rank0.u_dram2.data_task: at time 680000.0 ps INFO: WRITE @ DQS= bank = 0 row = 0000 col = 00000003 data = 66
+SAL_TB_TOP.u_rank0.u_dram3.data_task: at time 680000.0 ps INFO: WRITE @ DQS= bank = 0 row = 0000 col = 00000003 data = 66
+SAL_TB_TOP.u_rank0.u_dram4.data_task: at time 680000.0 ps INFO: WRITE @ DQS= bank = 0 row = 0000 col = 00000003 data = 55
+SAL_TB_TOP.u_rank0.u_dram5.data_task: at time 680000.0 ps INFO: WRITE @ DQS= bank = 0 row = 0000 col = 00000003 data = 55
+SAL_TB_TOP.u_rank0.u_dram6.data_task: at time 680000.0 ps INFO: WRITE @ DQS= bank = 0 row = 0000 col = 00000003 data = 55
+SAL_TB_TOP.u_rank0.u_dram7.data_task: at time 680000.0 ps INFO: WRITE @ DQS= bank = 0 row = 0000 col = 00000003 data = 55
+SAL_TB_TOP.u_rank0.u_dram0.data_task: at time 681250.0 ps INFO: WRITE @ DQS= bank = 0 row = 0000 col = 00000000 data = 88
+SAL_TB_TOP.u_rank0.u_dram1.data_task: at time 681250.0 ps INFO: WRITE @ DQS= bank = 0 row = 0000 col = 00000000 data = 88
+SAL_TB_TOP.u_rank0.u_dram2.data_task: at time 681250.0 ps INFO: WRITE @ DQS= bank = 0 row = 0000 col = 00000000 data = 88
+SAL_TB_TOP.u_rank0.u_dram3.data_task: at time 681250.0 ps INFO: WRITE @ DQS= bank = 0 row = 0000 col = 00000000 data = 88
+SAL_TB_TOP.u_rank0.u_dram4.data_task: at time 681250.0 ps INFO: WRITE @ DQS= bank = 0 row = 0000 col = 00000000 data = 77
+SAL_TB_TOP.u_rank0.u_dram5.data_task: at time 681250.0 ps INFO: WRITE @ DQS= bank = 0 row = 0000 col = 00000000 data = 77
+SAL_TB_TOP.u_rank0.u_dram6.data_task: at time 681250.0 ps INFO: WRITE @ DQS= bank = 0 row = 0000 col = 00000000 data = 77
+SAL_TB_TOP.u_rank0.u_dram7.data_task: at time 681250.0 ps INFO: WRITE @ DQS= bank = 0 row = 0000 col = 00000000 data = 77
+SAL_TB_TOP.u_rank0.u_dram0.cmd_task: at time 683750.0 ps INFO: Write     bank 1 col 000, auto precharge 0
+SAL_TB_TOP.u_rank0.u_dram1.cmd_task: at time 683750.0 ps INFO: Write     bank 1 col 000, auto precharge 0
+SAL_TB_TOP.u_rank0.u_dram2.cmd_task: at time 683750.0 ps INFO: Write     bank 1 col 000, auto precharge 0
+SAL_TB_TOP.u_rank0.u_dram3.cmd_task: at time 683750.0 ps INFO: Write     bank 1 col 000, auto precharge 0
+SAL_TB_TOP.u_rank0.u_dram4.cmd_task: at time 683750.0 ps INFO: Write     bank 1 col 000, auto precharge 0
+SAL_TB_TOP.u_rank0.u_dram5.cmd_task: at time 683750.0 ps INFO: Write     bank 1 col 000, auto precharge 0
+SAL_TB_TOP.u_rank0.u_dram6.cmd_task: at time 683750.0 ps INFO: Write     bank 1 col 000, auto precharge 0
+SAL_TB_TOP.u_rank0.u_dram7.cmd_task: at time 683750.0 ps INFO: Write     bank 1 col 000, auto precharge 0
+SAL_TB_TOP.u_rank0.u_dram0.cmd_task: at time 686250.0 ps INFO: Activate  bank 3 row 0000
+SAL_TB_TOP.u_rank0.u_dram1.cmd_task: at time 686250.0 ps INFO: Activate  bank 3 row 0000
+SAL_TB_TOP.u_rank0.u_dram2.cmd_task: at time 686250.0 ps INFO: Activate  bank 3 row 0000
+SAL_TB_TOP.u_rank0.u_dram3.cmd_task: at time 686250.0 ps INFO: Activate  bank 3 row 0000
+SAL_TB_TOP.u_rank0.u_dram4.cmd_task: at time 686250.0 ps INFO: Activate  bank 3 row 0000
+SAL_TB_TOP.u_rank0.u_dram5.cmd_task: at time 686250.0 ps INFO: Activate  bank 3 row 0000
+SAL_TB_TOP.u_rank0.u_dram6.cmd_task: at time 686250.0 ps INFO: Activate  bank 3 row 0000
+SAL_TB_TOP.u_rank0.u_dram7.cmd_task: at time 686250.0 ps INFO: Activate  bank 3 row 0000
+SAL_TB_TOP.u_rank0.u_dram0.cmd_task: at time 691250.0 ps INFO: Write     bank 2 col 002, auto precharge 0
+SAL_TB_TOP.u_rank0.u_dram1.cmd_task: at time 691250.0 ps INFO: Write     bank 2 col 002, auto precharge 0
+SAL_TB_TOP.u_rank0.u_dram2.cmd_task: at time 691250.0 ps INFO: Write     bank 2 col 002, auto precharge 0
+SAL_TB_TOP.u_rank0.u_dram3.cmd_task: at time 691250.0 ps INFO: Write     bank 2 col 002, auto precharge 0
+SAL_TB_TOP.u_rank0.u_dram4.cmd_task: at time 691250.0 ps INFO: Write     bank 2 col 002, auto precharge 0
+SAL_TB_TOP.u_rank0.u_dram5.cmd_task: at time 691250.0 ps INFO: Write     bank 2 col 002, auto precharge 0
+SAL_TB_TOP.u_rank0.u_dram6.cmd_task: at time 691250.0 ps INFO: Write     bank 2 col 002, auto precharge 0
+SAL_TB_TOP.u_rank0.u_dram7.cmd_task: at time 691250.0 ps INFO: Write     bank 2 col 002, auto precharge 0
+SAL_TB_TOP.u_rank0.u_dram0.data_task: at time 695000.0 ps INFO: WRITE @ DQS= bank = 1 row = 0000 col = 00000000 data = 22
+SAL_TB_TOP.u_rank0.u_dram1.data_task: at time 695000.0 ps INFO: WRITE @ DQS= bank = 1 row = 0000 col = 00000000 data = 22
+SAL_TB_TOP.u_rank0.u_dram2.data_task: at time 695000.0 ps INFO: WRITE @ DQS= bank = 1 row = 0000 col = 00000000 data = 22
+SAL_TB_TOP.u_rank0.u_dram3.data_task: at time 695000.0 ps INFO: WRITE @ DQS= bank = 1 row = 0000 col = 00000000 data = 22
+SAL_TB_TOP.u_rank0.u_dram4.data_task: at time 695000.0 ps INFO: WRITE @ DQS= bank = 1 row = 0000 col = 00000000 data = 11
+SAL_TB_TOP.u_rank0.u_dram5.data_task: at time 695000.0 ps INFO: WRITE @ DQS= bank = 1 row = 0000 col = 00000000 data = 11
+SAL_TB_TOP.u_rank0.u_dram6.data_task: at time 695000.0 ps INFO: WRITE @ DQS= bank = 1 row = 0000 col = 00000000 data = 11
+SAL_TB_TOP.u_rank0.u_dram7.data_task: at time 695000.0 ps INFO: WRITE @ DQS= bank = 1 row = 0000 col = 00000000 data = 11
+SAL_TB_TOP.u_rank0.u_dram0.data_task: at time 696250.0 ps INFO: WRITE @ DQS= bank = 1 row = 0000 col = 00000001 data = 44
+SAL_TB_TOP.u_rank0.u_dram0.cmd_task: at time 696250.0 ps INFO: Precharge bank 0
+SAL_TB_TOP.u_rank0.u_dram1.data_task: at time 696250.0 ps INFO: WRITE @ DQS= bank = 1 row = 0000 col = 00000001 data = 44
+SAL_TB_TOP.u_rank0.u_dram1.cmd_task: at time 696250.0 ps INFO: Precharge bank 0
+SAL_TB_TOP.u_rank0.u_dram2.data_task: at time 696250.0 ps INFO: WRITE @ DQS= bank = 1 row = 0000 col = 00000001 data = 44
+SAL_TB_TOP.u_rank0.u_dram2.cmd_task: at time 696250.0 ps INFO: Precharge bank 0
+SAL_TB_TOP.u_rank0.u_dram3.data_task: at time 696250.0 ps INFO: WRITE @ DQS= bank = 1 row = 0000 col = 00000001 data = 44
+SAL_TB_TOP.u_rank0.u_dram3.cmd_task: at time 696250.0 ps INFO: Precharge bank 0
+SAL_TB_TOP.u_rank0.u_dram4.data_task: at time 696250.0 ps INFO: WRITE @ DQS= bank = 1 row = 0000 col = 00000001 data = 33
+SAL_TB_TOP.u_rank0.u_dram4.cmd_task: at time 696250.0 ps INFO: Precharge bank 0
+SAL_TB_TOP.u_rank0.u_dram5.data_task: at time 696250.0 ps INFO: WRITE @ DQS= bank = 1 row = 0000 col = 00000001 data = 33
+SAL_TB_TOP.u_rank0.u_dram5.cmd_task: at time 696250.0 ps INFO: Precharge bank 0
+SAL_TB_TOP.u_rank0.u_dram6.data_task: at time 696250.0 ps INFO: WRITE @ DQS= bank = 1 row = 0000 col = 00000001 data = 33
+SAL_TB_TOP.u_rank0.u_dram6.cmd_task: at time 696250.0 ps INFO: Precharge bank 0
+SAL_TB_TOP.u_rank0.u_dram7.data_task: at time 696250.0 ps INFO: WRITE @ DQS= bank = 1 row = 0000 col = 00000001 data = 33
+SAL_TB_TOP.u_rank0.u_dram7.cmd_task: at time 696250.0 ps INFO: Precharge bank 0
+SAL_TB_TOP.u_rank0.u_dram0.data_task: at time 697500.0 ps INFO: WRITE @ DQS= bank = 1 row = 0000 col = 00000002 data = 66
+SAL_TB_TOP.u_rank0.u_dram1.data_task: at time 697500.0 ps INFO: WRITE @ DQS= bank = 1 row = 0000 col = 00000002 data = 66
+SAL_TB_TOP.u_rank0.u_dram2.data_task: at time 697500.0 ps INFO: WRITE @ DQS= bank = 1 row = 0000 col = 00000002 data = 66
+SAL_TB_TOP.u_rank0.u_dram3.data_task: at time 697500.0 ps INFO: WRITE @ DQS= bank = 1 row = 0000 col = 00000002 data = 66
+SAL_TB_TOP.u_rank0.u_dram4.data_task: at time 697500.0 ps INFO: WRITE @ DQS= bank = 1 row = 0000 col = 00000002 data = 55
+SAL_TB_TOP.u_rank0.u_dram5.data_task: at time 697500.0 ps INFO: WRITE @ DQS= bank = 1 row = 0000 col = 00000002 data = 55
+SAL_TB_TOP.u_rank0.u_dram6.data_task: at time 697500.0 ps INFO: WRITE @ DQS= bank = 1 row = 0000 col = 00000002 data = 55
+SAL_TB_TOP.u_rank0.u_dram7.data_task: at time 697500.0 ps INFO: WRITE @ DQS= bank = 1 row = 0000 col = 00000002 data = 55
+SAL_TB_TOP.u_rank0.u_dram0.data_task: at time 698750.0 ps INFO: WRITE @ DQS= bank = 1 row = 0000 col = 00000003 data = 88
+SAL_TB_TOP.u_rank0.u_dram1.data_task: at time 698750.0 ps INFO: WRITE @ DQS= bank = 1 row = 0000 col = 00000003 data = 88
+SAL_TB_TOP.u_rank0.u_dram2.data_task: at time 698750.0 ps INFO: WRITE @ DQS= bank = 1 row = 0000 col = 00000003 data = 88
+SAL_TB_TOP.u_rank0.u_dram3.data_task: at time 698750.0 ps INFO: WRITE @ DQS= bank = 1 row = 0000 col = 00000003 data = 88
+SAL_TB_TOP.u_rank0.u_dram4.data_task: at time 698750.0 ps INFO: WRITE @ DQS= bank = 1 row = 0000 col = 00000003 data = 77
+SAL_TB_TOP.u_rank0.u_dram5.data_task: at time 698750.0 ps INFO: WRITE @ DQS= bank = 1 row = 0000 col = 00000003 data = 77
+SAL_TB_TOP.u_rank0.u_dram6.data_task: at time 698750.0 ps INFO: WRITE @ DQS= bank = 1 row = 0000 col = 00000003 data = 77
+SAL_TB_TOP.u_rank0.u_dram7.data_task: at time 698750.0 ps INFO: WRITE @ DQS= bank = 1 row = 0000 col = 00000003 data = 77
+SAL_TB_TOP.u_rank0.u_dram0.cmd_task: at time 701250.0 ps INFO: Write     bank 3 col 003, auto precharge 0
+SAL_TB_TOP.u_rank0.u_dram1.cmd_task: at time 701250.0 ps INFO: Write     bank 3 col 003, auto precharge 0
+SAL_TB_TOP.u_rank0.u_dram2.cmd_task: at time 701250.0 ps INFO: Write     bank 3 col 003, auto precharge 0
+SAL_TB_TOP.u_rank0.u_dram3.cmd_task: at time 701250.0 ps INFO: Write     bank 3 col 003, auto precharge 0
+SAL_TB_TOP.u_rank0.u_dram4.cmd_task: at time 701250.0 ps INFO: Write     bank 3 col 003, auto precharge 0
+SAL_TB_TOP.u_rank0.u_dram5.cmd_task: at time 701250.0 ps INFO: Write     bank 3 col 003, auto precharge 0
+SAL_TB_TOP.u_rank0.u_dram6.cmd_task: at time 701250.0 ps INFO: Write     bank 3 col 003, auto precharge 0
+SAL_TB_TOP.u_rank0.u_dram7.cmd_task: at time 701250.0 ps INFO: Write     bank 3 col 003, auto precharge 0
+SAL_TB_TOP.u_rank0.u_dram0.data_task: at time 702500.0 ps INFO: WRITE @ DQS= bank = 2 row = 0000 col = 00000002 data = 99
+SAL_TB_TOP.u_rank0.u_dram1.data_task: at time 702500.0 ps INFO: WRITE @ DQS= bank = 2 row = 0000 col = 00000002 data = 99
+SAL_TB_TOP.u_rank0.u_dram2.data_task: at time 702500.0 ps INFO: WRITE @ DQS= bank = 2 row = 0000 col = 00000002 data = 99
+SAL_TB_TOP.u_rank0.u_dram3.data_task: at time 702500.0 ps INFO: WRITE @ DQS= bank = 2 row = 0000 col = 00000002 data = 99
+SAL_TB_TOP.u_rank0.u_dram4.data_task: at time 702500.0 ps INFO: WRITE @ DQS= bank = 2 row = 0000 col = 00000002 data = 99
+SAL_TB_TOP.u_rank0.u_dram5.data_task: at time 702500.0 ps INFO: WRITE @ DQS= bank = 2 row = 0000 col = 00000002 data = 99
+SAL_TB_TOP.u_rank0.u_dram6.data_task: at time 702500.0 ps INFO: WRITE @ DQS= bank = 2 row = 0000 col = 00000002 data = 99
+SAL_TB_TOP.u_rank0.u_dram7.data_task: at time 702500.0 ps INFO: WRITE @ DQS= bank = 2 row = 0000 col = 00000002 data = 99
+SAL_TB_TOP.u_rank0.u_dram0.data_task: at time 703750.0 ps INFO: WRITE @ DQS= bank = 2 row = 0000 col = 00000003 data = 99
+SAL_TB_TOP.u_rank0.u_dram1.data_task: at time 703750.0 ps INFO: WRITE @ DQS= bank = 2 row = 0000 col = 00000003 data = 99
+SAL_TB_TOP.u_rank0.u_dram2.data_task: at time 703750.0 ps INFO: WRITE @ DQS= bank = 2 row = 0000 col = 00000003 data = 99
+SAL_TB_TOP.u_rank0.u_dram3.data_task: at time 703750.0 ps INFO: WRITE @ DQS= bank = 2 row = 0000 col = 00000003 data = 99
+SAL_TB_TOP.u_rank0.u_dram4.data_task: at time 703750.0 ps INFO: WRITE @ DQS= bank = 2 row = 0000 col = 00000003 data = 99
+SAL_TB_TOP.u_rank0.u_dram5.data_task: at time 703750.0 ps INFO: WRITE @ DQS= bank = 2 row = 0000 col = 00000003 data = 99
+SAL_TB_TOP.u_rank0.u_dram6.data_task: at time 703750.0 ps INFO: WRITE @ DQS= bank = 2 row = 0000 col = 00000003 data = 99
+SAL_TB_TOP.u_rank0.u_dram7.data_task: at time 703750.0 ps INFO: WRITE @ DQS= bank = 2 row = 0000 col = 00000003 data = 99
+SAL_TB_TOP.u_rank0.u_dram0.data_task: at time 705000.0 ps INFO: WRITE @ DQS= bank = 2 row = 0000 col = 00000000 data = 99
+SAL_TB_TOP.u_rank0.u_dram1.data_task: at time 705000.0 ps INFO: WRITE @ DQS= bank = 2 row = 0000 col = 00000000 data = 99
+SAL_TB_TOP.u_rank0.u_dram2.data_task: at time 705000.0 ps INFO: WRITE @ DQS= bank = 2 row = 0000 col = 00000000 data = 99
+SAL_TB_TOP.u_rank0.u_dram3.data_task: at time 705000.0 ps INFO: WRITE @ DQS= bank = 2 row = 0000 col = 00000000 data = 99
+SAL_TB_TOP.u_rank0.u_dram4.data_task: at time 705000.0 ps INFO: WRITE @ DQS= bank = 2 row = 0000 col = 00000000 data = 99
+SAL_TB_TOP.u_rank0.u_dram5.data_task: at time 705000.0 ps INFO: WRITE @ DQS= bank = 2 row = 0000 col = 00000000 data = 99
+SAL_TB_TOP.u_rank0.u_dram6.data_task: at time 705000.0 ps INFO: WRITE @ DQS= bank = 2 row = 0000 col = 00000000 data = 99
+SAL_TB_TOP.u_rank0.u_dram7.data_task: at time 705000.0 ps INFO: WRITE @ DQS= bank = 2 row = 0000 col = 00000000 data = 99
+SAL_TB_TOP.u_rank0.u_dram0.data_task: at time 706250.0 ps INFO: WRITE @ DQS= bank = 2 row = 0000 col = 00000001 data = 99
+SAL_TB_TOP.u_rank0.u_dram1.data_task: at time 706250.0 ps INFO: WRITE @ DQS= bank = 2 row = 0000 col = 00000001 data = 99
+SAL_TB_TOP.u_rank0.u_dram2.data_task: at time 706250.0 ps INFO: WRITE @ DQS= bank = 2 row = 0000 col = 00000001 data = 99
+SAL_TB_TOP.u_rank0.u_dram3.data_task: at time 706250.0 ps INFO: WRITE @ DQS= bank = 2 row = 0000 col = 00000001 data = 99
+SAL_TB_TOP.u_rank0.u_dram4.data_task: at time 706250.0 ps INFO: WRITE @ DQS= bank = 2 row = 0000 col = 00000001 data = 99
+SAL_TB_TOP.u_rank0.u_dram5.data_task: at time 706250.0 ps INFO: WRITE @ DQS= bank = 2 row = 0000 col = 00000001 data = 99
+SAL_TB_TOP.u_rank0.u_dram6.data_task: at time 706250.0 ps INFO: WRITE @ DQS= bank = 2 row = 0000 col = 00000001 data = 99
+SAL_TB_TOP.u_rank0.u_dram7.data_task: at time 706250.0 ps INFO: WRITE @ DQS= bank = 2 row = 0000 col = 00000001 data = 99
+SAL_TB_TOP.u_rank0.u_dram0.cmd_task: at time 711250.0 ps INFO: Activate  bank 0 row 0001
+SAL_TB_TOP.u_rank0.u_dram1.cmd_task: at time 711250.0 ps INFO: Activate  bank 0 row 0001
+SAL_TB_TOP.u_rank0.u_dram2.cmd_task: at time 711250.0 ps INFO: Activate  bank 0 row 0001
+SAL_TB_TOP.u_rank0.u_dram3.cmd_task: at time 711250.0 ps INFO: Activate  bank 0 row 0001
+SAL_TB_TOP.u_rank0.u_dram4.cmd_task: at time 711250.0 ps INFO: Activate  bank 0 row 0001
+SAL_TB_TOP.u_rank0.u_dram5.cmd_task: at time 711250.0 ps INFO: Activate  bank 0 row 0001
+SAL_TB_TOP.u_rank0.u_dram6.cmd_task: at time 711250.0 ps INFO: Activate  bank 0 row 0001
+SAL_TB_TOP.u_rank0.u_dram7.cmd_task: at time 711250.0 ps INFO: Activate  bank 0 row 0001
+SAL_TB_TOP.u_rank0.u_dram0.data_task: at time 712500.0 ps INFO: WRITE @ DQS= bank = 3 row = 0000 col = 00000003 data = 88
+SAL_TB_TOP.u_rank0.u_dram1.data_task: at time 712500.0 ps INFO: WRITE @ DQS= bank = 3 row = 0000 col = 00000003 data = 88
+SAL_TB_TOP.u_rank0.u_dram2.data_task: at time 712500.0 ps INFO: WRITE @ DQS= bank = 3 row = 0000 col = 00000003 data = 88
+SAL_TB_TOP.u_rank0.u_dram3.data_task: at time 712500.0 ps INFO: WRITE @ DQS= bank = 3 row = 0000 col = 00000003 data = 88
+SAL_TB_TOP.u_rank0.u_dram4.data_task: at time 712500.0 ps INFO: WRITE @ DQS= bank = 3 row = 0000 col = 00000003 data = 88
+SAL_TB_TOP.u_rank0.u_dram5.data_task: at time 712500.0 ps INFO: WRITE @ DQS= bank = 3 row = 0000 col = 00000003 data = 88
+SAL_TB_TOP.u_rank0.u_dram6.data_task: at time 712500.0 ps INFO: WRITE @ DQS= bank = 3 row = 0000 col = 00000003 data = 88
+SAL_TB_TOP.u_rank0.u_dram7.data_task: at time 712500.0 ps INFO: WRITE @ DQS= bank = 3 row = 0000 col = 00000003 data = 88
+SAL_TB_TOP.u_rank0.u_dram0.data_task: at time 713750.0 ps INFO: WRITE @ DQS= bank = 3 row = 0000 col = 00000000 data = 88
+SAL_TB_TOP.u_rank0.u_dram0.cmd_task: at time 713750.0 ps INFO: Precharge bank 1
+SAL_TB_TOP.u_rank0.u_dram1.data_task: at time 713750.0 ps INFO: WRITE @ DQS= bank = 3 row = 0000 col = 00000000 data = 88
+SAL_TB_TOP.u_rank0.u_dram1.cmd_task: at time 713750.0 ps INFO: Precharge bank 1
+SAL_TB_TOP.u_rank0.u_dram2.data_task: at time 713750.0 ps INFO: WRITE @ DQS= bank = 3 row = 0000 col = 00000000 data = 88
+SAL_TB_TOP.u_rank0.u_dram2.cmd_task: at time 713750.0 ps INFO: Precharge bank 1
+SAL_TB_TOP.u_rank0.u_dram3.data_task: at time 713750.0 ps INFO: WRITE @ DQS= bank = 3 row = 0000 col = 00000000 data = 88
+SAL_TB_TOP.u_rank0.u_dram3.cmd_task: at time 713750.0 ps INFO: Precharge bank 1
+SAL_TB_TOP.u_rank0.u_dram4.data_task: at time 713750.0 ps INFO: WRITE @ DQS= bank = 3 row = 0000 col = 00000000 data = 88
+SAL_TB_TOP.u_rank0.u_dram4.cmd_task: at time 713750.0 ps INFO: Precharge bank 1
+SAL_TB_TOP.u_rank0.u_dram5.data_task: at time 713750.0 ps INFO: WRITE @ DQS= bank = 3 row = 0000 col = 00000000 data = 88
+SAL_TB_TOP.u_rank0.u_dram5.cmd_task: at time 713750.0 ps INFO: Precharge bank 1
+SAL_TB_TOP.u_rank0.u_dram6.data_task: at time 713750.0 ps INFO: WRITE @ DQS= bank = 3 row = 0000 col = 00000000 data = 88
+SAL_TB_TOP.u_rank0.u_dram6.cmd_task: at time 713750.0 ps INFO: Precharge bank 1
+SAL_TB_TOP.u_rank0.u_dram7.data_task: at time 713750.0 ps INFO: WRITE @ DQS= bank = 3 row = 0000 col = 00000000 data = 88
+SAL_TB_TOP.u_rank0.u_dram7.cmd_task: at time 713750.0 ps INFO: Precharge bank 1
+SAL_TB_TOP.u_rank0.u_dram0.data_task: at time 715000.0 ps INFO: WRITE @ DQS= bank = 3 row = 0000 col = 00000001 data = 88
+SAL_TB_TOP.u_rank0.u_dram1.data_task: at time 715000.0 ps INFO: WRITE @ DQS= bank = 3 row = 0000 col = 00000001 data = 88
+SAL_TB_TOP.u_rank0.u_dram2.data_task: at time 715000.0 ps INFO: WRITE @ DQS= bank = 3 row = 0000 col = 00000001 data = 88
+SAL_TB_TOP.u_rank0.u_dram3.data_task: at time 715000.0 ps INFO: WRITE @ DQS= bank = 3 row = 0000 col = 00000001 data = 88
+SAL_TB_TOP.u_rank0.u_dram4.data_task: at time 715000.0 ps INFO: WRITE @ DQS= bank = 3 row = 0000 col = 00000001 data = 88
+SAL_TB_TOP.u_rank0.u_dram5.data_task: at time 715000.0 ps INFO: WRITE @ DQS= bank = 3 row = 0000 col = 00000001 data = 88
+SAL_TB_TOP.u_rank0.u_dram6.data_task: at time 715000.0 ps INFO: WRITE @ DQS= bank = 3 row = 0000 col = 00000001 data = 88
+SAL_TB_TOP.u_rank0.u_dram7.data_task: at time 715000.0 ps INFO: WRITE @ DQS= bank = 3 row = 0000 col = 00000001 data = 88
+SAL_TB_TOP.u_rank0.u_dram0.data_task: at time 716250.0 ps INFO: WRITE @ DQS= bank = 3 row = 0000 col = 00000002 data = 88
+SAL_TB_TOP.u_rank0.u_dram1.data_task: at time 716250.0 ps INFO: WRITE @ DQS= bank = 3 row = 0000 col = 00000002 data = 88
+SAL_TB_TOP.u_rank0.u_dram2.data_task: at time 716250.0 ps INFO: WRITE @ DQS= bank = 3 row = 0000 col = 00000002 data = 88
+SAL_TB_TOP.u_rank0.u_dram3.data_task: at time 716250.0 ps INFO: WRITE @ DQS= bank = 3 row = 0000 col = 00000002 data = 88
+SAL_TB_TOP.u_rank0.u_dram4.data_task: at time 716250.0 ps INFO: WRITE @ DQS= bank = 3 row = 0000 col = 00000002 data = 88
+SAL_TB_TOP.u_rank0.u_dram5.data_task: at time 716250.0 ps INFO: WRITE @ DQS= bank = 3 row = 0000 col = 00000002 data = 88
+SAL_TB_TOP.u_rank0.u_dram6.data_task: at time 716250.0 ps INFO: WRITE @ DQS= bank = 3 row = 0000 col = 00000002 data = 88
+SAL_TB_TOP.u_rank0.u_dram7.data_task: at time 716250.0 ps INFO: WRITE @ DQS= bank = 3 row = 0000 col = 00000002 data = 88
+SAL_TB_TOP.u_rank0.u_dram0.cmd_task: at time 726250.0 ps INFO: Write     bank 0 col 004, auto precharge 0
+SAL_TB_TOP.u_rank0.u_dram1.cmd_task: at time 726250.0 ps INFO: Write     bank 0 col 004, auto precharge 0
+SAL_TB_TOP.u_rank0.u_dram2.cmd_task: at time 726250.0 ps INFO: Write     bank 0 col 004, auto precharge 0
+SAL_TB_TOP.u_rank0.u_dram3.cmd_task: at time 726250.0 ps INFO: Write     bank 0 col 004, auto precharge 0
+SAL_TB_TOP.u_rank0.u_dram4.cmd_task: at time 726250.0 ps INFO: Write     bank 0 col 004, auto precharge 0
+SAL_TB_TOP.u_rank0.u_dram5.cmd_task: at time 726250.0 ps INFO: Write     bank 0 col 004, auto precharge 0
+SAL_TB_TOP.u_rank0.u_dram6.cmd_task: at time 726250.0 ps INFO: Write     bank 0 col 004, auto precharge 0
+SAL_TB_TOP.u_rank0.u_dram7.cmd_task: at time 726250.0 ps INFO: Write     bank 0 col 004, auto precharge 0
+SAL_TB_TOP.u_rank0.u_dram0.cmd_task: at time 728750.0 ps INFO: Activate  bank 1 row 0001
+SAL_TB_TOP.u_rank0.u_dram1.cmd_task: at time 728750.0 ps INFO: Activate  bank 1 row 0001
+SAL_TB_TOP.u_rank0.u_dram2.cmd_task: at time 728750.0 ps INFO: Activate  bank 1 row 0001
+SAL_TB_TOP.u_rank0.u_dram3.cmd_task: at time 728750.0 ps INFO: Activate  bank 1 row 0001
+SAL_TB_TOP.u_rank0.u_dram4.cmd_task: at time 728750.0 ps INFO: Activate  bank 1 row 0001
+SAL_TB_TOP.u_rank0.u_dram5.cmd_task: at time 728750.0 ps INFO: Activate  bank 1 row 0001
+SAL_TB_TOP.u_rank0.u_dram6.cmd_task: at time 728750.0 ps INFO: Activate  bank 1 row 0001
+SAL_TB_TOP.u_rank0.u_dram7.cmd_task: at time 728750.0 ps INFO: Activate  bank 1 row 0001
+SAL_TB_TOP.u_rank0.u_dram0.data_task: at time 737500.0 ps INFO: WRITE @ DQS= bank = 0 row = 0001 col = 00000004 data = 77
+SAL_TB_TOP.u_rank0.u_dram1.data_task: at time 737500.0 ps INFO: WRITE @ DQS= bank = 0 row = 0001 col = 00000004 data = 77
+SAL_TB_TOP.u_rank0.u_dram2.data_task: at time 737500.0 ps INFO: WRITE @ DQS= bank = 0 row = 0001 col = 00000004 data = 77
+SAL_TB_TOP.u_rank0.u_dram3.data_task: at time 737500.0 ps INFO: WRITE @ DQS= bank = 0 row = 0001 col = 00000004 data = 77
+SAL_TB_TOP.u_rank0.u_dram4.data_task: at time 737500.0 ps INFO: WRITE @ DQS= bank = 0 row = 0001 col = 00000004 data = 77
+SAL_TB_TOP.u_rank0.u_dram5.data_task: at time 737500.0 ps INFO: WRITE @ DQS= bank = 0 row = 0001 col = 00000004 data = 77
+SAL_TB_TOP.u_rank0.u_dram6.data_task: at time 737500.0 ps INFO: WRITE @ DQS= bank = 0 row = 0001 col = 00000004 data = 77
+SAL_TB_TOP.u_rank0.u_dram7.data_task: at time 737500.0 ps INFO: WRITE @ DQS= bank = 0 row = 0001 col = 00000004 data = 77
+SAL_TB_TOP.u_rank0.u_dram0.data_task: at time 738750.0 ps INFO: WRITE @ DQS= bank = 0 row = 0001 col = 00000005 data = 77
+SAL_TB_TOP.u_rank0.u_dram1.data_task: at time 738750.0 ps INFO: WRITE @ DQS= bank = 0 row = 0001 col = 00000005 data = 77
+SAL_TB_TOP.u_rank0.u_dram2.data_task: at time 738750.0 ps INFO: WRITE @ DQS= bank = 0 row = 0001 col = 00000005 data = 77
+SAL_TB_TOP.u_rank0.u_dram3.data_task: at time 738750.0 ps INFO: WRITE @ DQS= bank = 0 row = 0001 col = 00000005 data = 77
+SAL_TB_TOP.u_rank0.u_dram4.data_task: at time 738750.0 ps INFO: WRITE @ DQS= bank = 0 row = 0001 col = 00000005 data = 77
+SAL_TB_TOP.u_rank0.u_dram5.data_task: at time 738750.0 ps INFO: WRITE @ DQS= bank = 0 row = 0001 col = 00000005 data = 77
+SAL_TB_TOP.u_rank0.u_dram6.data_task: at time 738750.0 ps INFO: WRITE @ DQS= bank = 0 row = 0001 col = 00000005 data = 77
+SAL_TB_TOP.u_rank0.u_dram7.data_task: at time 738750.0 ps INFO: WRITE @ DQS= bank = 0 row = 0001 col = 00000005 data = 77
+SAL_TB_TOP.u_rank0.u_dram0.data_task: at time 740000.0 ps INFO: WRITE @ DQS= bank = 0 row = 0001 col = 00000006 data = 77
+SAL_TB_TOP.u_rank0.u_dram1.data_task: at time 740000.0 ps INFO: WRITE @ DQS= bank = 0 row = 0001 col = 00000006 data = 77
+SAL_TB_TOP.u_rank0.u_dram2.data_task: at time 740000.0 ps INFO: WRITE @ DQS= bank = 0 row = 0001 col = 00000006 data = 77
+SAL_TB_TOP.u_rank0.u_dram3.data_task: at time 740000.0 ps INFO: WRITE @ DQS= bank = 0 row = 0001 col = 00000006 data = 77
+SAL_TB_TOP.u_rank0.u_dram4.data_task: at time 740000.0 ps INFO: WRITE @ DQS= bank = 0 row = 0001 col = 00000006 data = 77
+SAL_TB_TOP.u_rank0.u_dram5.data_task: at time 740000.0 ps INFO: WRITE @ DQS= bank = 0 row = 0001 col = 00000006 data = 77
+SAL_TB_TOP.u_rank0.u_dram6.data_task: at time 740000.0 ps INFO: WRITE @ DQS= bank = 0 row = 0001 col = 00000006 data = 77
+SAL_TB_TOP.u_rank0.u_dram7.data_task: at time 740000.0 ps INFO: WRITE @ DQS= bank = 0 row = 0001 col = 00000006 data = 77
+SAL_TB_TOP.u_rank0.u_dram0.data_task: at time 741250.0 ps INFO: WRITE @ DQS= bank = 0 row = 0001 col = 00000007 data = 77
+SAL_TB_TOP.u_rank0.u_dram1.data_task: at time 741250.0 ps INFO: WRITE @ DQS= bank = 0 row = 0001 col = 00000007 data = 77
+SAL_TB_TOP.u_rank0.u_dram2.data_task: at time 741250.0 ps INFO: WRITE @ DQS= bank = 0 row = 0001 col = 00000007 data = 77
+SAL_TB_TOP.u_rank0.u_dram3.data_task: at time 741250.0 ps INFO: WRITE @ DQS= bank = 0 row = 0001 col = 00000007 data = 77
+SAL_TB_TOP.u_rank0.u_dram4.data_task: at time 741250.0 ps INFO: WRITE @ DQS= bank = 0 row = 0001 col = 00000007 data = 77
+SAL_TB_TOP.u_rank0.u_dram5.data_task: at time 741250.0 ps INFO: WRITE @ DQS= bank = 0 row = 0001 col = 00000007 data = 77
+SAL_TB_TOP.u_rank0.u_dram6.data_task: at time 741250.0 ps INFO: WRITE @ DQS= bank = 0 row = 0001 col = 00000007 data = 77
+SAL_TB_TOP.u_rank0.u_dram7.data_task: at time 741250.0 ps INFO: WRITE @ DQS= bank = 0 row = 0001 col = 00000007 data = 77
+SAL_TB_TOP.u_rank0.u_dram0.cmd_task: at time 743750.0 ps INFO: Write     bank 1 col 005, auto precharge 0
+SAL_TB_TOP.u_rank0.u_dram1.cmd_task: at time 743750.0 ps INFO: Write     bank 1 col 005, auto precharge 0
+SAL_TB_TOP.u_rank0.u_dram2.cmd_task: at time 743750.0 ps INFO: Write     bank 1 col 005, auto precharge 0
+SAL_TB_TOP.u_rank0.u_dram3.cmd_task: at time 743750.0 ps INFO: Write     bank 1 col 005, auto precharge 0
+SAL_TB_TOP.u_rank0.u_dram4.cmd_task: at time 743750.0 ps INFO: Write     bank 1 col 005, auto precharge 0
+SAL_TB_TOP.u_rank0.u_dram5.cmd_task: at time 743750.0 ps INFO: Write     bank 1 col 005, auto precharge 0
+SAL_TB_TOP.u_rank0.u_dram6.cmd_task: at time 743750.0 ps INFO: Write     bank 1 col 005, auto precharge 0
+SAL_TB_TOP.u_rank0.u_dram7.cmd_task: at time 743750.0 ps INFO: Write     bank 1 col 005, auto precharge 0
+SAL_TB_TOP.u_rank0.u_dram0.data_task: at time 755000.0 ps INFO: WRITE @ DQS= bank = 1 row = 0001 col = 00000005 data = 11
+SAL_TB_TOP.u_rank0.u_dram1.data_task: at time 755000.0 ps INFO: WRITE @ DQS= bank = 1 row = 0001 col = 00000005 data = 11
+SAL_TB_TOP.u_rank0.u_dram2.data_task: at time 755000.0 ps INFO: WRITE @ DQS= bank = 1 row = 0001 col = 00000005 data = 11
+SAL_TB_TOP.u_rank0.u_dram3.data_task: at time 755000.0 ps INFO: WRITE @ DQS= bank = 1 row = 0001 col = 00000005 data = 11
+SAL_TB_TOP.u_rank0.u_dram4.data_task: at time 755000.0 ps INFO: WRITE @ DQS= bank = 1 row = 0001 col = 00000005 data = 11
+SAL_TB_TOP.u_rank0.u_dram5.data_task: at time 755000.0 ps INFO: WRITE @ DQS= bank = 1 row = 0001 col = 00000005 data = 11
+SAL_TB_TOP.u_rank0.u_dram6.data_task: at time 755000.0 ps INFO: WRITE @ DQS= bank = 1 row = 0001 col = 00000005 data = 11
+SAL_TB_TOP.u_rank0.u_dram7.data_task: at time 755000.0 ps INFO: WRITE @ DQS= bank = 1 row = 0001 col = 00000005 data = 11
+SAL_TB_TOP.u_rank0.u_dram0.data_task: at time 756250.0 ps INFO: WRITE @ DQS= bank = 1 row = 0001 col = 00000006 data = 11
+SAL_TB_TOP.u_rank0.u_dram0.cmd_task: at time 756250.0 ps INFO: Precharge bank 0
+SAL_TB_TOP.u_rank0.u_dram1.data_task: at time 756250.0 ps INFO: WRITE @ DQS= bank = 1 row = 0001 col = 00000006 data = 11
+SAL_TB_TOP.u_rank0.u_dram1.cmd_task: at time 756250.0 ps INFO: Precharge bank 0
+SAL_TB_TOP.u_rank0.u_dram2.data_task: at time 756250.0 ps INFO: WRITE @ DQS= bank = 1 row = 0001 col = 00000006 data = 11
+SAL_TB_TOP.u_rank0.u_dram2.cmd_task: at time 756250.0 ps INFO: Precharge bank 0
+SAL_TB_TOP.u_rank0.u_dram3.data_task: at time 756250.0 ps INFO: WRITE @ DQS= bank = 1 row = 0001 col = 00000006 data = 11
+SAL_TB_TOP.u_rank0.u_dram3.cmd_task: at time 756250.0 ps INFO: Precharge bank 0
+SAL_TB_TOP.u_rank0.u_dram4.data_task: at time 756250.0 ps INFO: WRITE @ DQS= bank = 1 row = 0001 col = 00000006 data = 11
+SAL_TB_TOP.u_rank0.u_dram4.cmd_task: at time 756250.0 ps INFO: Precharge bank 0
+SAL_TB_TOP.u_rank0.u_dram5.data_task: at time 756250.0 ps INFO: WRITE @ DQS= bank = 1 row = 0001 col = 00000006 data = 11
+SAL_TB_TOP.u_rank0.u_dram5.cmd_task: at time 756250.0 ps INFO: Precharge bank 0
+SAL_TB_TOP.u_rank0.u_dram6.data_task: at time 756250.0 ps INFO: WRITE @ DQS= bank = 1 row = 0001 col = 00000006 data = 11
+SAL_TB_TOP.u_rank0.u_dram6.cmd_task: at time 756250.0 ps INFO: Precharge bank 0
+SAL_TB_TOP.u_rank0.u_dram7.data_task: at time 756250.0 ps INFO: WRITE @ DQS= bank = 1 row = 0001 col = 00000006 data = 11
+SAL_TB_TOP.u_rank0.u_dram7.cmd_task: at time 756250.0 ps INFO: Precharge bank 0
+SAL_TB_TOP.u_rank0.u_dram0.data_task: at time 757500.0 ps INFO: WRITE @ DQS= bank = 1 row = 0001 col = 00000007 data = 11
+SAL_TB_TOP.u_rank0.u_dram1.data_task: at time 757500.0 ps INFO: WRITE @ DQS= bank = 1 row = 0001 col = 00000007 data = 11
+SAL_TB_TOP.u_rank0.u_dram2.data_task: at time 757500.0 ps INFO: WRITE @ DQS= bank = 1 row = 0001 col = 00000007 data = 11
+SAL_TB_TOP.u_rank0.u_dram3.data_task: at time 757500.0 ps INFO: WRITE @ DQS= bank = 1 row = 0001 col = 00000007 data = 11
+SAL_TB_TOP.u_rank0.u_dram4.data_task: at time 757500.0 ps INFO: WRITE @ DQS= bank = 1 row = 0001 col = 00000007 data = 11
+SAL_TB_TOP.u_rank0.u_dram5.data_task: at time 757500.0 ps INFO: WRITE @ DQS= bank = 1 row = 0001 col = 00000007 data = 11
+SAL_TB_TOP.u_rank0.u_dram6.data_task: at time 757500.0 ps INFO: WRITE @ DQS= bank = 1 row = 0001 col = 00000007 data = 11
+SAL_TB_TOP.u_rank0.u_dram7.data_task: at time 757500.0 ps INFO: WRITE @ DQS= bank = 1 row = 0001 col = 00000007 data = 11
+SAL_TB_TOP.u_rank0.u_dram0.data_task: at time 758750.0 ps INFO: WRITE @ DQS= bank = 1 row = 0001 col = 00000004 data = 11
+SAL_TB_TOP.u_rank0.u_dram1.data_task: at time 758750.0 ps INFO: WRITE @ DQS= bank = 1 row = 0001 col = 00000004 data = 11
+SAL_TB_TOP.u_rank0.u_dram2.data_task: at time 758750.0 ps INFO: WRITE @ DQS= bank = 1 row = 0001 col = 00000004 data = 11
+SAL_TB_TOP.u_rank0.u_dram3.data_task: at time 758750.0 ps INFO: WRITE @ DQS= bank = 1 row = 0001 col = 00000004 data = 11
+SAL_TB_TOP.u_rank0.u_dram4.data_task: at time 758750.0 ps INFO: WRITE @ DQS= bank = 1 row = 0001 col = 00000004 data = 11
+SAL_TB_TOP.u_rank0.u_dram5.data_task: at time 758750.0 ps INFO: WRITE @ DQS= bank = 1 row = 0001 col = 00000004 data = 11
+SAL_TB_TOP.u_rank0.u_dram6.data_task: at time 758750.0 ps INFO: WRITE @ DQS= bank = 1 row = 0001 col = 00000004 data = 11
+SAL_TB_TOP.u_rank0.u_dram7.data_task: at time 758750.0 ps INFO: WRITE @ DQS= bank = 1 row = 0001 col = 00000004 data = 11
+SAL_TB_TOP.u_rank0.u_dram0.cmd_task: at time 771250.0 ps INFO: Activate  bank 0 row 0000
+SAL_TB_TOP.u_rank0.u_dram1.cmd_task: at time 771250.0 ps INFO: Activate  bank 0 row 0000
+SAL_TB_TOP.u_rank0.u_dram2.cmd_task: at time 771250.0 ps INFO: Activate  bank 0 row 0000
+SAL_TB_TOP.u_rank0.u_dram3.cmd_task: at time 771250.0 ps INFO: Activate  bank 0 row 0000
+SAL_TB_TOP.u_rank0.u_dram4.cmd_task: at time 771250.0 ps INFO: Activate  bank 0 row 0000
+SAL_TB_TOP.u_rank0.u_dram5.cmd_task: at time 771250.0 ps INFO: Activate  bank 0 row 0000
+SAL_TB_TOP.u_rank0.u_dram6.cmd_task: at time 771250.0 ps INFO: Activate  bank 0 row 0000
+SAL_TB_TOP.u_rank0.u_dram7.cmd_task: at time 771250.0 ps INFO: Activate  bank 0 row 0000
+SAL_TB_TOP.u_rank0.u_dram0.cmd_task: at time 776250.0 ps INFO: Precharge bank 2
+SAL_TB_TOP.u_rank0.u_dram1.cmd_task: at time 776250.0 ps INFO: Precharge bank 2
+SAL_TB_TOP.u_rank0.u_dram2.cmd_task: at time 776250.0 ps INFO: Precharge bank 2
+SAL_TB_TOP.u_rank0.u_dram3.cmd_task: at time 776250.0 ps INFO: Precharge bank 2
+SAL_TB_TOP.u_rank0.u_dram4.cmd_task: at time 776250.0 ps INFO: Precharge bank 2
+SAL_TB_TOP.u_rank0.u_dram5.cmd_task: at time 776250.0 ps INFO: Precharge bank 2
+SAL_TB_TOP.u_rank0.u_dram6.cmd_task: at time 776250.0 ps INFO: Precharge bank 2
+SAL_TB_TOP.u_rank0.u_dram7.cmd_task: at time 776250.0 ps INFO: Precharge bank 2
+SAL_TB_TOP.u_rank0.u_dram0.cmd_task: at time 786250.0 ps INFO: Read      bank 0 col 000, auto precharge 0
+SAL_TB_TOP.u_rank0.u_dram1.cmd_task: at time 786250.0 ps INFO: Read      bank 0 col 000, auto precharge 0
+SAL_TB_TOP.u_rank0.u_dram2.cmd_task: at time 786250.0 ps INFO: Read      bank 0 col 000, auto precharge 0
+SAL_TB_TOP.u_rank0.u_dram3.cmd_task: at time 786250.0 ps INFO: Read      bank 0 col 000, auto precharge 0
+SAL_TB_TOP.u_rank0.u_dram4.cmd_task: at time 786250.0 ps INFO: Read      bank 0 col 000, auto precharge 0
+SAL_TB_TOP.u_rank0.u_dram5.cmd_task: at time 786250.0 ps INFO: Read      bank 0 col 000, auto precharge 0
+SAL_TB_TOP.u_rank0.u_dram6.cmd_task: at time 786250.0 ps INFO: Read      bank 0 col 000, auto precharge 0
+SAL_TB_TOP.u_rank0.u_dram7.cmd_task: at time 786250.0 ps INFO: Read      bank 0 col 000, auto precharge 0
+SAL_TB_TOP.u_rank0.u_dram0.cmd_task: at time 788750.0 ps INFO: Precharge bank 3
+SAL_TB_TOP.u_rank0.u_dram1.cmd_task: at time 788750.0 ps INFO: Precharge bank 3
+SAL_TB_TOP.u_rank0.u_dram2.cmd_task: at time 788750.0 ps INFO: Precharge bank 3
+SAL_TB_TOP.u_rank0.u_dram3.cmd_task: at time 788750.0 ps INFO: Precharge bank 3
+SAL_TB_TOP.u_rank0.u_dram4.cmd_task: at time 788750.0 ps INFO: Precharge bank 3
+SAL_TB_TOP.u_rank0.u_dram5.cmd_task: at time 788750.0 ps INFO: Precharge bank 3
+SAL_TB_TOP.u_rank0.u_dram6.cmd_task: at time 788750.0 ps INFO: Precharge bank 3
+SAL_TB_TOP.u_rank0.u_dram7.cmd_task: at time 788750.0 ps INFO: Precharge bank 3
+SAL_TB_TOP.u_rank0.u_dram0.data_task: at time 797500.0 ps INFO: READ @ DQS= bank = 0 row = 0000 col = 00000000 data = 88
+SAL_TB_TOP.u_rank0.u_dram1.data_task: at time 797500.0 ps INFO: READ @ DQS= bank = 0 row = 0000 col = 00000000 data = 88
+SAL_TB_TOP.u_rank0.u_dram2.data_task: at time 797500.0 ps INFO: READ @ DQS= bank = 0 row = 0000 col = 00000000 data = 88
+SAL_TB_TOP.u_rank0.u_dram3.data_task: at time 797500.0 ps INFO: READ @ DQS= bank = 0 row = 0000 col = 00000000 data = 88
+SAL_TB_TOP.u_rank0.u_dram4.data_task: at time 797500.0 ps INFO: READ @ DQS= bank = 0 row = 0000 col = 00000000 data = 77
+SAL_TB_TOP.u_rank0.u_dram5.data_task: at time 797500.0 ps INFO: READ @ DQS= bank = 0 row = 0000 col = 00000000 data = 77
+SAL_TB_TOP.u_rank0.u_dram6.data_task: at time 797500.0 ps INFO: READ @ DQS= bank = 0 row = 0000 col = 00000000 data = 77
+SAL_TB_TOP.u_rank0.u_dram7.data_task: at time 797500.0 ps INFO: READ @ DQS= bank = 0 row = 0000 col = 00000000 data = 77
+SAL_TB_TOP.u_rank0.u_dram0.data_task: at time 798750.0 ps INFO: READ @ DQS= bank = 0 row = 0000 col = 00000001 data = 22
+SAL_TB_TOP.u_rank0.u_dram1.data_task: at time 798750.0 ps INFO: READ @ DQS= bank = 0 row = 0000 col = 00000001 data = 22
+SAL_TB_TOP.u_rank0.u_dram2.data_task: at time 798750.0 ps INFO: READ @ DQS= bank = 0 row = 0000 col = 00000001 data = 22
+SAL_TB_TOP.u_rank0.u_dram3.data_task: at time 798750.0 ps INFO: READ @ DQS= bank = 0 row = 0000 col = 00000001 data = 22
+SAL_TB_TOP.u_rank0.u_dram4.data_task: at time 798750.0 ps INFO: READ @ DQS= bank = 0 row = 0000 col = 00000001 data = 11
+SAL_TB_TOP.u_rank0.u_dram5.data_task: at time 798750.0 ps INFO: READ @ DQS= bank = 0 row = 0000 col = 00000001 data = 11
+SAL_TB_TOP.u_rank0.u_dram6.data_task: at time 798750.0 ps INFO: READ @ DQS= bank = 0 row = 0000 col = 00000001 data = 11
+SAL_TB_TOP.u_rank0.u_dram7.data_task: at time 798750.0 ps INFO: READ @ DQS= bank = 0 row = 0000 col = 00000001 data = 11
+SAL_TB_TOP.u_rank0.u_dram0.data_task: at time 800000.0 ps INFO: READ @ DQS= bank = 0 row = 0000 col = 00000002 data = 44
+SAL_TB_TOP.u_rank0.u_dram1.data_task: at time 800000.0 ps INFO: READ @ DQS= bank = 0 row = 0000 col = 00000002 data = 44
+SAL_TB_TOP.u_rank0.u_dram2.data_task: at time 800000.0 ps INFO: READ @ DQS= bank = 0 row = 0000 col = 00000002 data = 44
+SAL_TB_TOP.u_rank0.u_dram3.data_task: at time 800000.0 ps INFO: READ @ DQS= bank = 0 row = 0000 col = 00000002 data = 44
+SAL_TB_TOP.u_rank0.u_dram4.data_task: at time 800000.0 ps INFO: READ @ DQS= bank = 0 row = 0000 col = 00000002 data = 33
+SAL_TB_TOP.u_rank0.u_dram5.data_task: at time 800000.0 ps INFO: READ @ DQS= bank = 0 row = 0000 col = 00000002 data = 33
+SAL_TB_TOP.u_rank0.u_dram6.data_task: at time 800000.0 ps INFO: READ @ DQS= bank = 0 row = 0000 col = 00000002 data = 33
+SAL_TB_TOP.u_rank0.u_dram7.data_task: at time 800000.0 ps INFO: READ @ DQS= bank = 0 row = 0000 col = 00000002 data = 33
+SAL_TB_TOP.u_rank0.u_dram0.data_task: at time 801250.0 ps INFO: READ @ DQS= bank = 0 row = 0000 col = 00000003 data = 66
+SAL_TB_TOP.u_rank0.u_dram1.data_task: at time 801250.0 ps INFO: READ @ DQS= bank = 0 row = 0000 col = 00000003 data = 66
+SAL_TB_TOP.u_rank0.u_dram2.data_task: at time 801250.0 ps INFO: READ @ DQS= bank = 0 row = 0000 col = 00000003 data = 66
+SAL_TB_TOP.u_rank0.u_dram3.data_task: at time 801250.0 ps INFO: READ @ DQS= bank = 0 row = 0000 col = 00000003 data = 66
+SAL_TB_TOP.u_rank0.u_dram4.data_task: at time 801250.0 ps INFO: READ @ DQS= bank = 0 row = 0000 col = 00000003 data = 55
+SAL_TB_TOP.u_rank0.u_dram5.data_task: at time 801250.0 ps INFO: READ @ DQS= bank = 0 row = 0000 col = 00000003 data = 55
+SAL_TB_TOP.u_rank0.u_dram6.data_task: at time 801250.0 ps INFO: READ @ DQS= bank = 0 row = 0000 col = 00000003 data = 55
+SAL_TB_TOP.u_rank0.u_dram7.data_task: at time 801250.0 ps INFO: READ @ DQS= bank = 0 row = 0000 col = 00000003 data = 55
+[804000.0 ps] DFI rddata_valid=1 rddata=11111111222222223333333344444444
+[806000.0 ps] DFI rddata_valid=1 rddata=11111111222222223333333344444444
+SAL_TB_TOP.u_rank0.u_dram0.cmd_task: at time 818750.0 ps INFO: Precharge bank 1
+SAL_TB_TOP.u_rank0.u_dram1.cmd_task: at time 818750.0 ps INFO: Precharge bank 1
+SAL_TB_TOP.u_rank0.u_dram2.cmd_task: at time 818750.0 ps INFO: Precharge bank 1
+SAL_TB_TOP.u_rank0.u_dram3.cmd_task: at time 818750.0 ps INFO: Precharge bank 1
+SAL_TB_TOP.u_rank0.u_dram4.cmd_task: at time 818750.0 ps INFO: Precharge bank 1
+SAL_TB_TOP.u_rank0.u_dram5.cmd_task: at time 818750.0 ps INFO: Precharge bank 1
+SAL_TB_TOP.u_rank0.u_dram6.cmd_task: at time 818750.0 ps INFO: Precharge bank 1
+SAL_TB_TOP.u_rank0.u_dram7.cmd_task: at time 818750.0 ps INFO: Precharge bank 1
+SAL_TB_TOP.u_rank0.u_dram0.cmd_task: at time 833750.0 ps INFO: Activate  bank 1 row 0000
+SAL_TB_TOP.u_rank0.u_dram1.cmd_task: at time 833750.0 ps INFO: Activate  bank 1 row 0000
+SAL_TB_TOP.u_rank0.u_dram2.cmd_task: at time 833750.0 ps INFO: Activate  bank 1 row 0000
+SAL_TB_TOP.u_rank0.u_dram3.cmd_task: at time 833750.0 ps INFO: Activate  bank 1 row 0000
+SAL_TB_TOP.u_rank0.u_dram4.cmd_task: at time 833750.0 ps INFO: Activate  bank 1 row 0000
+SAL_TB_TOP.u_rank0.u_dram5.cmd_task: at time 833750.0 ps INFO: Activate  bank 1 row 0000
+SAL_TB_TOP.u_rank0.u_dram6.cmd_task: at time 833750.0 ps INFO: Activate  bank 1 row 0000
+SAL_TB_TOP.u_rank0.u_dram7.cmd_task: at time 833750.0 ps INFO: Activate  bank 1 row 0000
+SAL_TB_TOP.u_rank0.u_dram0.cmd_task: at time 848750.0 ps INFO: Read      bank 1 col 000, auto precharge 0
+SAL_TB_TOP.u_rank0.u_dram1.cmd_task: at time 848750.0 ps INFO: Read      bank 1 col 000, auto precharge 0
+SAL_TB_TOP.u_rank0.u_dram2.cmd_task: at time 848750.0 ps INFO: Read      bank 1 col 000, auto precharge 0
+SAL_TB_TOP.u_rank0.u_dram3.cmd_task: at time 848750.0 ps INFO: Read      bank 1 col 000, auto precharge 0
+SAL_TB_TOP.u_rank0.u_dram4.cmd_task: at time 848750.0 ps INFO: Read      bank 1 col 000, auto precharge 0
+SAL_TB_TOP.u_rank0.u_dram5.cmd_task: at time 848750.0 ps INFO: Read      bank 1 col 000, auto precharge 0
+SAL_TB_TOP.u_rank0.u_dram6.cmd_task: at time 848750.0 ps INFO: Read      bank 1 col 000, auto precharge 0
+SAL_TB_TOP.u_rank0.u_dram7.cmd_task: at time 848750.0 ps INFO: Read      bank 1 col 000, auto precharge 0
+SAL_TB_TOP.u_rank0.u_dram0.data_task: at time 860000.0 ps INFO: READ @ DQS= bank = 1 row = 0000 col = 00000000 data = 22
+SAL_TB_TOP.u_rank0.u_dram1.data_task: at time 860000.0 ps INFO: READ @ DQS= bank = 1 row = 0000 col = 00000000 data = 22
+SAL_TB_TOP.u_rank0.u_dram2.data_task: at time 860000.0 ps INFO: READ @ DQS= bank = 1 row = 0000 col = 00000000 data = 22
+SAL_TB_TOP.u_rank0.u_dram3.data_task: at time 860000.0 ps INFO: READ @ DQS= bank = 1 row = 0000 col = 00000000 data = 22
+SAL_TB_TOP.u_rank0.u_dram4.data_task: at time 860000.0 ps INFO: READ @ DQS= bank = 1 row = 0000 col = 00000000 data = 11
+SAL_TB_TOP.u_rank0.u_dram5.data_task: at time 860000.0 ps INFO: READ @ DQS= bank = 1 row = 0000 col = 00000000 data = 11
+SAL_TB_TOP.u_rank0.u_dram6.data_task: at time 860000.0 ps INFO: READ @ DQS= bank = 1 row = 0000 col = 00000000 data = 11
+SAL_TB_TOP.u_rank0.u_dram7.data_task: at time 860000.0 ps INFO: READ @ DQS= bank = 1 row = 0000 col = 00000000 data = 11
+SAL_TB_TOP.u_rank0.u_dram0.data_task: at time 861250.0 ps INFO: READ @ DQS= bank = 1 row = 0000 col = 00000001 data = 44
+SAL_TB_TOP.u_rank0.u_dram1.data_task: at time 861250.0 ps INFO: READ @ DQS= bank = 1 row = 0000 col = 00000001 data = 44
+SAL_TB_TOP.u_rank0.u_dram2.data_task: at time 861250.0 ps INFO: READ @ DQS= bank = 1 row = 0000 col = 00000001 data = 44
+SAL_TB_TOP.u_rank0.u_dram3.data_task: at time 861250.0 ps INFO: READ @ DQS= bank = 1 row = 0000 col = 00000001 data = 44
+SAL_TB_TOP.u_rank0.u_dram4.data_task: at time 861250.0 ps INFO: READ @ DQS= bank = 1 row = 0000 col = 00000001 data = 33
+SAL_TB_TOP.u_rank0.u_dram5.data_task: at time 861250.0 ps INFO: READ @ DQS= bank = 1 row = 0000 col = 00000001 data = 33
+SAL_TB_TOP.u_rank0.u_dram6.data_task: at time 861250.0 ps INFO: READ @ DQS= bank = 1 row = 0000 col = 00000001 data = 33
+SAL_TB_TOP.u_rank0.u_dram7.data_task: at time 861250.0 ps INFO: READ @ DQS= bank = 1 row = 0000 col = 00000001 data = 33
+SAL_TB_TOP.u_rank0.u_dram0.data_task: at time 862500.0 ps INFO: READ @ DQS= bank = 1 row = 0000 col = 00000002 data = 66
+SAL_TB_TOP.u_rank0.u_dram1.data_task: at time 862500.0 ps INFO: READ @ DQS= bank = 1 row = 0000 col = 00000002 data = 66
+SAL_TB_TOP.u_rank0.u_dram2.data_task: at time 862500.0 ps INFO: READ @ DQS= bank = 1 row = 0000 col = 00000002 data = 66
+SAL_TB_TOP.u_rank0.u_dram3.data_task: at time 862500.0 ps INFO: READ @ DQS= bank = 1 row = 0000 col = 00000002 data = 66
+SAL_TB_TOP.u_rank0.u_dram4.data_task: at time 862500.0 ps INFO: READ @ DQS= bank = 1 row = 0000 col = 00000002 data = 55
+SAL_TB_TOP.u_rank0.u_dram5.data_task: at time 862500.0 ps INFO: READ @ DQS= bank = 1 row = 0000 col = 00000002 data = 55
+SAL_TB_TOP.u_rank0.u_dram6.data_task: at time 862500.0 ps INFO: READ @ DQS= bank = 1 row = 0000 col = 00000002 data = 55
+SAL_TB_TOP.u_rank0.u_dram7.data_task: at time 862500.0 ps INFO: READ @ DQS= bank = 1 row = 0000 col = 00000002 data = 55
+SAL_TB_TOP.u_rank0.u_dram0.data_task: at time 863750.0 ps INFO: READ @ DQS= bank = 1 row = 0000 col = 00000003 data = 88
+SAL_TB_TOP.u_rank0.u_dram1.data_task: at time 863750.0 ps INFO: READ @ DQS= bank = 1 row = 0000 col = 00000003 data = 88
+SAL_TB_TOP.u_rank0.u_dram2.data_task: at time 863750.0 ps INFO: READ @ DQS= bank = 1 row = 0000 col = 00000003 data = 88
+SAL_TB_TOP.u_rank0.u_dram3.data_task: at time 863750.0 ps INFO: READ @ DQS= bank = 1 row = 0000 col = 00000003 data = 88
+SAL_TB_TOP.u_rank0.u_dram4.data_task: at time 863750.0 ps INFO: READ @ DQS= bank = 1 row = 0000 col = 00000003 data = 77
+SAL_TB_TOP.u_rank0.u_dram5.data_task: at time 863750.0 ps INFO: READ @ DQS= bank = 1 row = 0000 col = 00000003 data = 77
+SAL_TB_TOP.u_rank0.u_dram6.data_task: at time 863750.0 ps INFO: READ @ DQS= bank = 1 row = 0000 col = 00000003 data = 77
+SAL_TB_TOP.u_rank0.u_dram7.data_task: at time 863750.0 ps INFO: READ @ DQS= bank = 1 row = 0000 col = 00000003 data = 77
+[866000.0 ps] DFI rddata_valid=1 rddata=33333333444444445555555566666666
+[869000.0 ps] DFI rddata_valid=1 rddata=33333333444444445555555566666666
+SAL_TB_TOP.u_rank0.u_dram0.cmd_task: at time 871250.0 ps INFO: Precharge bank 0
+SAL_TB_TOP.u_rank0.u_dram1.cmd_task: at time 871250.0 ps INFO: Precharge bank 0
+SAL_TB_TOP.u_rank0.u_dram2.cmd_task: at time 871250.0 ps INFO: Precharge bank 0
+SAL_TB_TOP.u_rank0.u_dram3.cmd_task: at time 871250.0 ps INFO: Precharge bank 0
+SAL_TB_TOP.u_rank0.u_dram4.cmd_task: at time 871250.0 ps INFO: Precharge bank 0
+SAL_TB_TOP.u_rank0.u_dram5.cmd_task: at time 871250.0 ps INFO: Precharge bank 0
+SAL_TB_TOP.u_rank0.u_dram6.cmd_task: at time 871250.0 ps INFO: Precharge bank 0
+SAL_TB_TOP.u_rank0.u_dram7.cmd_task: at time 871250.0 ps INFO: Precharge bank 0
+Read data mismatch @0x00002000
+  expected(256b): 1111111122222222333333334444444455555555666666667777777788888888
+  received(256b): 3333333344444444555555556666666633333333444444445555555566666666
+  expected beat0(128b): 11111111222222223333333344444444
+  expected beat1(128b): 55555555666666667777777788888888
+  received beat0(128b): 33333333444444445555555566666666
+  received beat1(128b): 33333333444444445555555566666666
+$finish called from file "/home/urp03/lju/dojun_1/DDR_for/script/../STEP2/SIM/TB/SAL_TB_TOP.sv", line 254.
+$finish at simulation time 873750.0 ps
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 873750 ps
+CPU Time:      0.300 seconds;       Data structure size:   0.9Mb
+Sun Jan 18 08:46:33 2026

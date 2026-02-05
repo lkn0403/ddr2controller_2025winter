@@ -1,0 +1,16 @@
+Command Line: /usr/synopsys/verdi/V-2023.12-SP2-1/platform/LINUXAMD64/bin/Novas -sverilog -f /home/urp03/lkn/DDR2_Memory_Controller/script/../script/filelist_step2.f
+uname(Linux ubuntu 5.15.0-164-generic #174-Ubuntu SMP Fri Nov 14 20:25:16 UTC 2025 x86_64)
+type= DS_SCOPE element= 2 field= 1
+VERILOG SAL_TB_TOP
+VERILOG u_dram_ctrl
+VERILOG u_sched
+-----
+second field= DebussyLib
+third field= SAL_SCHED
+VERILOG SAL_TB_TOP
+VERILOG u_dram_ctrl
+VERILOG BK[0]
+-----
+second field= DebussyLib
+third field= BK[0]
+au time 4199.850793 29.955739 53.052289 delta 216215552 216215552 total 843808768 843808768

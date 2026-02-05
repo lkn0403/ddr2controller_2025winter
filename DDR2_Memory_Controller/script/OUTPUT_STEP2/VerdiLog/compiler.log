@@ -1,0 +1,58 @@
+*design* DebussyLib (btIdent Verdi_V-2023.12-SP2-1)
+Command arguments:
+    +define+verilog
+    -sverilog
+    -f /home/urp03/lkn/DDR2_Memory_Controller/script/../script/filelist_step2.f
+        +incdir+/home/urp03/lkn/DDR2_Memory_Controller/script/../STEP2/RTL
+        -sverilog
+        /home/urp03/lkn/DDR2_Memory_Controller/script/../STEP2/RTL/AMBA_INTF.sv
+        -sverilog
+        /home/urp03/lkn/DDR2_Memory_Controller/script/../STEP2/RTL/ddr2_model_parameters.vh
+        -sverilog
+        /home/urp03/lkn/DDR2_Memory_Controller/script/../STEP2/RTL/DDR_INTF.sv
+        -sverilog
+        /home/urp03/lkn/DDR2_Memory_Controller/script/../STEP2/RTL/DFI_INTF.sv
+        -sverilog
+        /home/urp03/lkn/DDR2_Memory_Controller/script/../STEP2/RTL/MC_INTF.sv
+        -sverilog
+        /home/urp03/lkn/DDR2_Memory_Controller/script/../STEP2/RTL/SAL_ADDR_DECODER.sv
+        -sverilog
+        /home/urp03/lkn/DDR2_Memory_Controller/script/../STEP2/RTL/SAL_BK_CTRL.sv
+        -sverilog
+        /home/urp03/lkn/DDR2_Memory_Controller/script/../STEP2/RTL/SAL_CFG.sv
+        -sverilog
+        /home/urp03/lkn/DDR2_Memory_Controller/script/../STEP2/RTL/SAL_CTRL_ENCODER.sv
+        -sverilog
+        /home/urp03/lkn/DDR2_Memory_Controller/script/../STEP2/RTL/SAL_DDR_CTRL.sv
+        -sverilog
+        /home/urp03/lkn/DDR2_Memory_Controller/script/../STEP2/RTL/SAL_DDR_PARAMS.svh
+        -sverilog
+        /home/urp03/lkn/DDR2_Memory_Controller/script/../STEP2/RTL/SAL_FIFO.sv
+        -sverilog
+        /home/urp03/lkn/DDR2_Memory_Controller/script/../STEP2/RTL/SAL_RD_CTRL.sv
+        -sverilog
+        /home/urp03/lkn/DDR2_Memory_Controller/script/../STEP2/RTL/SAL_SCHED.sv
+        -sverilog
+        /home/urp03/lkn/DDR2_Memory_Controller/script/../STEP2/RTL/SAL_TIMING_CNTR.sv
+        -sverilog
+        /home/urp03/lkn/DDR2_Memory_Controller/script/../STEP2/RTL/SAL_WR_CTRL.sv
+        -sverilog
+        /home/urp03/lkn/DDR2_Memory_Controller/script/../STEP2/RTL/sead32nm_simple.v
+        -sverilog
+        /home/urp03/lkn/DDR2_Memory_Controller/script/../STEP2/RTL/TIME_SCALE.svh
+        -sverilog
+        /home/urp03/lkn/DDR2_Memory_Controller/script/../STEP2/SIM/DDRPHY/DDRPHY.sv
+        -sverilog
+        /home/urp03/lkn/DDR2_Memory_Controller/script/../STEP2/SIM/DRAM/ddr2_dimm.sv
+        -sverilog
+        /home/urp03/lkn/DDR2_Memory_Controller/script/../STEP2/SIM/DRAM/ddr2_model.v
+        -sverilog
+        /home/urp03/lkn/DDR2_Memory_Controller/script/../STEP2/SIM/TB/SAL_TB_TOP.sv
+
+Highest level modules:
+SAL_TIMING_CNTR
+XOR3
+XNOR3
+SAL_TB_TOP
+
+Total	0 error(s),   0 warning(s)
